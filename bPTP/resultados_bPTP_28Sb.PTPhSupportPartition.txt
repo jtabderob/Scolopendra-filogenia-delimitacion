@@ -1,0 +1,34 @@
+# Most supported partition found by simple heuristic search
+Species 1 (support = 1.000)
+     Outgroup_Rhysida_longipes_MF167897
+
+Species 2 (support = 0.658)
+     AF000782_Scolopendra_cingulata,HM453275_Scolopendra_cingulata
+
+Species 3 (support = 0.466)
+     JN003951_Scolopendra_morsitans,JN003954_Scolopendra_morsitans,JN003952_Scolopendra_morsitans,JN003953_Scolopendra_morsitans,JN003955_Scolopendra_morsitans,JN003956_Scolopendra_amazonica,JN003957_Scolopendra_amazonica,KF676381_Scolopendra_hardwickei,MK273466_Scolopendra_hardwickei,KF676382_Scolopendra_laeta,KF676402_Scolopendra_leki
+
+Species 4 (support = 0.888)
+     KF676380_Scolopendra_subspinipes_dehaani
+
+Species 5 (support = 0.792)
+     KF676378_Scolopendra_afer
+
+Species 6 (support = 0.792)
+     KF676379_Scolopendra_canidens
+
+Species 7 (support = 0.788)
+     KF676383_Scolopendra_mirabilis
+
+Species 8 (support = 0.441)
+     DQ201421_Scolopendra_viridis,DQ222134_Scolopendra_viridis
+
+Species 9 (support = 0.864)
+     KF676384_Scolopendra_polymorpha
+
+Species 10 (support = 0.269)
+     DQ666181_Scolopendra_mutilans,KF676386_Scolopendra_mutilans
+
+Species 11 (support = 0.522)
+     KF676385_Scolopendra_mutilans
+
