@@ -1,0 +1,799 @@
+IQ-TREE 2.0.7 built Nov 30 2024
+
+Input file name: 16S_trim.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 489537
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 149 sequences with 392 nucleotide sites
+Number of constant sites: 129 (= 32.9082% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 129 (= 32.9082% of all sites)
+Number of parsimony informative sites: 212
+Number of distinct site patterns: 283
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+I+G4        -7712.208   16014.417 - 0.000487   17833.584 - 1.33e-12   17185.939 +    0.579
+GTR+F+R4          -7700.726   15999.451 +    0.865   17949.451 - 9.21e-38   17186.859 +    0.366
+GTR+F+R3          -7708.796   16011.592 -    0.002   17894.698 - 7.14e-26   17191.057 -   0.0449
+TVM+F+R4          -7708.215   16012.431 -  0.00131   17928.603 -  3.1e-33   17195.867 -  0.00405
+TVM+F+I+G4        -7720.900   16029.799 - 2.22e-07   17818.047 - 3.15e-09   17197.350 -  0.00193
+TIM3+F+I+G4       -7723.919   16033.838 - 2.95e-08   17791.838 -  0.00155   17197.418 -  0.00186
+GTR+F+R5          -7700.610   16003.219 +    0.131   18023.264 - 8.63e-54   17198.569 -  0.00105
+GTR+F+G4          -7722.608   16033.216 - 4.03e-08   17821.463 - 5.71e-10   17200.767 - 0.000349
+TIM3+F+R4         -7713.861   16021.722 - 1.26e-05   17904.828 - 4.51e-28   17201.186 - 0.000283
+TVM+F+R3          -7717.089   16026.178 - 1.36e-06   17876.957 - 5.08e-22   17201.672 - 0.000222
+TIM3+F+R3         -7723.392   16036.784 - 6.77e-09   17855.950 - 1.85e-17   17208.306 - 8.06e-06
+TPM3+F+I+G4       -7733.940   16051.880 - 3.57e-12   17780.284 +    0.499   17211.489 - 1.64e-06
+TPM3u+F+I+G4      -7733.940   16051.880 - 3.57e-12   17780.284 +    0.499   17211.489 - 1.64e-06
+TPM3+F+R4         -7723.079   16038.157 -  3.4e-09   17888.936 - 1.27e-24   17213.651 - 5.57e-07
+TPM3u+F+R4        -7723.079   16038.157 -  3.4e-09   17888.936 - 1.27e-24   17213.651 - 5.57e-07
+TPM3u+F+R3        -7731.836   16051.672 - 3.96e-12   17839.919 - 5.61e-14   17219.223 - 3.43e-08
+TPM3+F+R3         -7731.836   16051.672 - 3.96e-12   17839.919 - 5.61e-14   17219.223 - 3.43e-08
+TIM+F+R4          -7730.748   16055.496 - 5.85e-13   17938.602 - 2.09e-35   17234.960 - 1.31e-11
+TIM+F+I+G4        -7743.243   16072.487 -  1.2e-16   17830.487 - 6.27e-12   17236.066 - 7.55e-12
+K3Pu+F+R4         -7735.000   16061.999 - 2.26e-14   17912.778 - 8.46e-30   17237.493 -  3.7e-12
+K3Pu+F+I+G4       -7748.868   16081.735 - 1.17e-18   17810.139 - 1.64e-07   17241.344 -  5.4e-13
+TIM+F+R3          -7742.068   16074.135 - 5.24e-17   17893.302 - 1.43e-25   17245.657 - 6.24e-14
+K3Pu+F+R3         -7746.763   16081.526 -  1.3e-18   17869.774 - 1.84e-20   17249.077 - 1.13e-14
+TIM2+F+R4         -7746.125   16086.250 - 1.23e-19   17969.356 - 4.38e-42   17265.715 - 2.75e-18
+TIM2+F+I+G4       -7758.495   16102.989 - 2.84e-23   17860.989 - 1.49e-18   17266.569 -  1.8e-18
+TPM2u+F+R4        -7749.730   16091.459 - 9.07e-21   17942.238 - 3.39e-36   17266.953 - 1.48e-18
+TPM2+F+R4         -7749.730   16091.459 - 9.07e-21   17942.238 - 3.39e-36   17266.953 - 1.48e-18
+TPM2+F+I+G4       -7762.921   16109.842 - 9.25e-25   17838.246 - 1.29e-13   17269.450 - 4.25e-19
+TPM2u+F+I+G4      -7762.921   16109.842 - 9.25e-25   17838.246 - 1.29e-13   17269.450 - 4.25e-19
+TN+F+I+G4         -7766.672   16117.344 - 2.17e-26   17845.748 - 3.04e-15   17276.953 - 9.99e-21
+TIM2+F+R3         -7758.066   16106.132 - 5.91e-24   17925.299 - 1.62e-32   17277.654 - 7.04e-21
+TPM2u+F+R3        -7761.387   16110.774 -  5.8e-25   17899.021 - 8.22e-27   17278.325 - 5.03e-21
+TPM2+F+R3         -7761.387   16110.774 -  5.8e-25   17899.021 - 8.22e-27   17278.325 - 5.03e-21
+TN+F+R4           -7755.915   16103.830 - 1.87e-23   17954.609 - 6.98e-39   17279.324 - 3.05e-21
+HKY+F+I+G4        -7771.572   16125.144 -  4.4e-28   17824.584 -  1.2e-10   17280.781 - 1.47e-21
+HKY+F+R4          -7760.052   16110.105 - 8.11e-25   17929.271 - 2.22e-33   17281.627 - 9.65e-22
+TN+F+R3           -7769.003   16126.006 - 2.86e-28   17914.253 - 4.05e-30   17293.557 - 2.48e-24
+HKY+F+R3          -7772.402   16130.803 -  2.6e-29   17888.803 - 1.36e-24   17294.383 - 1.64e-24
+SYM+R4            -7800.472   16192.944 - 8.33e-43   18043.723 - 3.11e-58   17368.438 - 1.36e-40
+SYM+R3            -7808.441   16204.882 - 2.13e-45   17993.129 - 3.02e-47   17372.433 - 1.85e-41
+SYM+I+G4          -7814.762   16213.524 - 2.83e-47   17941.928 - 3.96e-36   17373.132 -  1.3e-41
+GTR+F+R2          -7809.217   16208.435 -  3.6e-46   18027.601 - 9.86e-55   17379.957 - 4.29e-43
+TIM3e+R4          -7854.574   16297.149 - 1.96e-65   18085.396 - 2.78e-67   17464.700 -  1.7e-61
+TIM3e+R3          -7863.386   16310.771 - 2.16e-68   18039.176 - 3.03e-57   17470.380 - 9.94e-63
+TIM3e+I+G4        -7869.864   16319.727 - 2.45e-70   17990.816 - 9.59e-47   17471.393 - 5.99e-63
+TVMe+R3           -7866.428   16318.855 - 3.79e-70   18076.855 - 1.99e-65   17482.435 -  2.4e-65
+TVMe+I+G4         -7872.450   16326.901 - 6.79e-72   18026.341 - 1.85e-54   17482.538 - 2.28e-65
+TVMe+R4           -7861.953   16313.907 - 4.51e-69   18133.074 - 1.23e-77   17485.429 - 5.37e-66
+TIMe+I+G4         -7946.807   16473.614 - 9.41e-104   18144.703 - 3.68e-80   17625.280 -  2.3e-96
+TIMe+R4           -7935.396   16458.792 - 1.56e-100   18247.039 - 2.21e-102   17626.343 - 1.35e-96
+TIMe+R3           -7941.518   16467.036 - 2.52e-102   18195.440 - 3.53e-91   17626.645 - 1.16e-96
+TIM2e+I+G4        -7997.405   16574.811 - 9.98e-126   18245.900 - 3.9e-102   17726.477 - 2.44e-118
+TIM2e+R4          -7986.337   16560.674 - 1.17e-122   18348.922 - 1.66e-124   17728.225 - 1.02e-118
+TIM2e+R3          -7993.112   16570.224 - 9.89e-125   18298.628 - 1.38e-113   17729.832 - 4.55e-119
+K3P+I+G4          -8010.594   16599.189 - 5.08e-131   18242.522 - 2.11e-101   17746.883 - 9.03e-123
+K3P+R3            -8005.623   16593.246 - 9.91e-130   18292.686 - 2.7e-112   17748.883 - 3.32e-123
+K3P+R4            -8004.547   16595.093 - 3.94e-130   18353.093 - 2.06e-125   17758.673 - 2.49e-125
+TNe+I+G4          -8034.788   16647.575 - 1.58e-141   18290.909 - 6.57e-112   17795.270 - 2.81e-133
+TNe+R4            -8023.555   16633.110 - 2.19e-138   18391.110 - 1.15e-133   17796.690 - 1.38e-133
+TNe+R3            -8030.321   16642.643 - 1.86e-140   18342.083 - 5.07e-123   17798.280 - 6.24e-134
+K2P+I+G4          -8102.217   16780.435 - 2.23e-170   18396.590 - 7.4e-135   17924.158 - 2.89e-161
+K2P+R3            -8098.061   16776.121 - 1.93e-169   18447.210 - 7.54e-146   17927.787 - 4.71e-162
+K2P+R4            -8096.869   16777.738 - 8.59e-170   18506.142 - 1.2e-158   17937.347 - 3.95e-164
+F81+F+R4          -8118.146   16824.293 - 6.68e-180   18612.540 - 9.47e-182   17991.844 - 5.8e-176
+F81+F+I+G4        -8130.338   16840.677 - 1.85e-183   18511.766 - 7.23e-160   17992.343 - 4.52e-176
+F81+F+R3          -8127.826   16839.652 - 3.09e-183   18568.056 - 4.32e-172   17999.261 - 1.42e-177
+GTR+F+I           -8133.172   16854.345 - 1.99e-186   18642.592 - 2.82e-188   18021.896 - 1.73e-182
+JC+I+G4           -8318.739   17211.478 - 5.6e-264   18801.017 - 1.12e-222   18351.231 - 5.29e-254
+JC+R3             -8315.036   17208.072 - 3.08e-263   18851.405 - 1.28e-233   18355.766 - 5.47e-255
+JC+R4             -8313.881   17209.762 - 1.32e-263   18909.202 - 3.6e-246   18365.399 - 4.43e-257
+GTR+F             -8589.615   17765.230 -        0   19523.230 -        0   18928.810 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+I+G4
+
+Rate parameter R:
+
+  A-C: 0.2376
+  A-G: 7.0929
+  A-T: 1.9513
+  C-G: 0.4341
+  C-T: 4.9209
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.3293
+  pi(C) = 0.1028
+  pi(G) = 0.2099
+  pi(T) = 0.358
+
+Rate matrix Q:
+
+  A    -1.113   0.01229    0.7489    0.3514
+  C   0.03936   -0.9714   0.04583    0.8862
+  G     1.175   0.02245    -1.378    0.1801
+  T    0.3232    0.2545    0.1056   -0.6833
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.216
+Gamma shape alpha: 0.7065
+
+ Category  Relative_rate  Proportion
+  0         0              0.216
+  1         0.09641        0.196
+  2         0.4676         0.196
+  3         1.183          0.196
+  4         3.355          0.196
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7684.4014 (s.e. 370.5482)
+Unconstrained log-likelihood (without tree): -2010.8755
+Number of free parameters (#branches + #model parameters): 295
+Akaike information criterion (AIC) score: 15958.8027
+Corrected Akaike information criterion (AICc) score: 17777.9694
+Bayesian information criterion (BIC) score: 17130.3250
+
+Total tree length (sum of branch lengths): 7.0013
+Sum of internal branch lengths: 3.0204 (43.1403% of tree length)
+
+WARNING: 28 near-zero internal branches (<0.0026) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Outgroup_Rhysida' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+                                             +--HM453220_Scolopendra_cingulata
+                                          +--| (98.2/100)
+                                          |  +**KJ812064_Scolopendra_cingulata
+                                       +--| (84.8/84)
+                                       |  |                    +**KJ812046_Scolopendra_cingulata
+                                       |  |                 +**| (0/21)
+                                       |  |                 |  |  +**KJ812049_Scolopendra_cingulata
+                                       |  |                 |  +--| (0/28)
+                                       |  |                 |     |  +--KJ812056_Scolopendra_cingulata
+                                       |  |                 |     +**| (0/89)
+                                       |  |                 |        +**KJ812059_Scolopendra_cingulata
+                                       |  |              +**| (0/25)
+                                       |  |              |  +**KJ812047_Scolopendra_cingulata
+                                       |  |           +**| (0/45)
+                                       |  |           |  +**KJ812055_Scolopendra_cingulata
+                                       |  |        +**| (0/17)
+                                       |  |        |  |  +**KJ812048_Scolopendra_cingulata
+                                       |  |        |  +**| (0/38)
+                                       |  |        |     +**KJ812050_Scolopendra_cingulata
+                                       |  |     +--| (83.1/90)
+                                       |  |     |  |        +--KJ812051_Scolopendra_cingulata
+                                       |  |     |  |     +**| (0/26)
+                                       |  |     |  |     |  +**KJ812053_Scolopendra_cingulata
+                                       |  |     |  |  +**| (0/18)
+                                       |  |     |  |  |  +**KJ812054_Scolopendra_cingulata
+                                       |  |     |  +**| (0/45)
+                                       |  |     |     +**KJ812052_Scolopendra_cingulata
+                                       |  |  +--| (79/68)
+                                       |  |  |  |     +**KJ812060_Scolopendra_cingulata
+                                       |  |  |  |  +--| (75.9/100)
+                                       |  |  |  |  |  +**KJ812061_Scolopendra_cingulata
+                                       |  |  |  +--| (21.8/58)
+                                       |  |  |     +--KJ812063_Scolopendra_cingulata
+                                       |  +--| (80.4/88)
+                                       |     +**KJ812065_Scolopendra_cingulata
+                                  +----| (98.9/100)
+                                  |    +**KJ812062_Scolopendra_cingulata
+                               +--| (80.8/66)
+                               |  |        +**KR705608_Scolopendra_japonica_CladoB
+                               |  |     +--| (93.8/100)
+                               |  |     |  +**KR705609_Scolopendra_japonica_CladoB
+                               |  |  +--| (93.9/100)
+                               |  |  |  |   +**KR705612_Scolopendra_japonica_CladoB
+                               |  |  |  +---| (97.4/100)
+                               |  |  |      +**KR705613_Scolopendra_subspinipes_japonica_CladoB
+                               |  +--| (45.5/65)
+                               |     |     +--KR705617_Scolopendra_subspinipes_japonica_CladoB
+                               |     +-----| (98.9/66)
+                               |           |                +**LC628685_Scolopendra_japonica_CladoA
+                               |           |             +**| (0/24)
+                               |           |             |  +**LC628690_Scolopendra_japonica_CladoA
+                               |           |          +**| (0/8)
+                               |           |          |  |     +**LC628688_Scolopendra_japonica_CladoA
+                               |           |          |  |  +--| (82.2/56)
+                               |           |          |  |  |  |     +**LC628691_Scolopendra_japonica_CladoA
+                               |           |          |  |  |  |  +**| (0/90)
+                               |           |          |  |  |  |  |  +--LC628697_Scolopendra_japonica_CladoA
+                               |           |          |  |  |  +--| (99.3/66)
+                               |           |          |  |  |     |           +**LC628693_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |        +--| (58.9/100)
+                               |           |          |  |  |     |        |  +--LC628703_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |     +--| (83.9/99)
+                               |           |          |  |  |     |     |  +--LC628704_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |  +--| (68.6/47)
+                               |           |          |  |  |     |  |  |  +--LC628698_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |  |  +--| (87.7/94)
+                               |           |          |  |  |     |  |     |  +**LC628711_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |  |     +--| (79.6/77)
+                               |           |          |  |  |     |  |        |  +**LC628713_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     |  |        +--| (64.7/55)
+                               |           |          |  |  |     |  |           +--LC628714_Scolopendra_japonica_CladoA
+                               |           |          |  |  |     +--| (81.7/58)
+                               |           |          |  |  |        |  +--LC628695_Scolopendra_japonica_CladoA
+                               |           |          |  |  |        +--| (86.3/52)
+                               |           |          |  |  |           |  +--LC628715_Scolopendra_japonica_CladoA
+                               |           |          |  |  |           +--| (92.3/87)
+                               |           |          |  |  |              +**LC628716_Scolopendra_japonica_CladoA
+                               |           |          |  +**| (0/5)
+                               |           |          |     |     +**LC628712_Scolopendra_japonica_CladoA
+                               |           |          |     |  +**| (0/54)
+                               |           |          |     |  |  +**LC628717_Scolopendra_japonica_CladoA
+                               |           |          |     +--| (84.2/99)
+                               |           |          |        +--LC628718_Scolopendra_japonica_CladoA
+                               |           |       +**| (0/19)
+                               |           |       |  |  +--LC628686_Scolopendra_japonica_CladoA
+                               |           |       |  +**| (0/12)
+                               |           |       |     +--LC628687_Scolopendra_japonica_CladoA
+                               |           +-------| (99.9/68)
+                               |                   +--LC628700_Scolopendra_japonica_CladoA
+                          +----| (95/66)
+                          |    |    +----KF676485_Scolopendra_multidens
+                          |    +----| (96.8/100)
+                          |         |      +**KR705572_Scolopendra_dawydoffi
+                          |         |   +--| (73.6/100)
+                          |         |   |  +**KR705573_Scolopendra_dawydoffi
+                          |         +---| (96.3/100)
+                          |             +--KR705618_Scolopendra_dawydoffi
+                       +--| (70.7/63)
+                       |  |                   +**HQ402502_Scolopendra_subspinipes_subspinipes_CladoB
+                       |  |               +---| (95.5/99)
+                       |  |               |   |  +**LC504079_Scolopendra_subspinipes_CladoB
+                       |  |               |   +**| (0/50)
+                       |  |               |      +**LC504080_Scolopendra_subspinipes_CladoB
+                       |  |        +------| (98.4/100)
+                       |  |        |      +--KR705574_Scolopendra_subspinipes_CladoB
+                       |  |     +--| (80.4/97)
+                       |  |     |  +--------KF676488_Scolopendra_subspinipes_subspinipes_CladoC
+                       |  |  +--| (81.8/91)
+                       |  |  |  +---KU512634_Scolopendra_calcarata_CladoB
+                       |  +--| (85.9/98)
+                       |     |                +**KF676482_Scolopendra_hardwickei
+                       |     +----------------| (100/100)
+                       |                      |  +--MK273341_Scolopendra_hardwickei_isolate
+                       |                      +--| (41.6/86)
+                       |                         +**MK273356_Scolopendra_hardwickei_isolate
+                  +----| (87.6/100)
+                  |    |             +**LC504077_Scolopendra_subspinipes_CladoA
+                  |    |          +--| (93.1/100)
+                  |    |          |  +--LC504078_Scolopendra_subspinipes_CladoA
+                  |    |       +--| (44.4/65)
+                  |    |       |  |                         +**LC628684_Scolopendra_mutilans
+                  |    |       |  |                      +--| (76.7/72)
+                  |    |       |  |                      |  +--LC628723_Scolopendra_mutilans
+                  |    |       |  |                   +--| (69.6/99)
+                  |    |       |  |                   |  |     +**LC628689_Scolopendra_mutilans
+                  |    |       |  |                   |  |  +--| (77.8/100)
+                  |    |       |  |                   |  |  |  +**LC628692_Scolopendra_mutilans
+                  |    |       |  |                   |  +--| (85.6/81)
+                  |    |       |  |                   |     |  +--LC628699_Scolopendra_mutilans
+                  |    |       |  |                   |     +--| (78.3/73)
+                  |    |       |  |                   |        +--LC628722_Scolopendra_mutilans
+                  |    |       |  |             +-----| (99.9/100)
+                  |    |       |  |             |     |     +**LC628701_Scolopendra_mutilans
+                  |    |       |  |             |     |  +--| (82.2/100)
+                  |    |       |  |             |     |  |  +**LC628702_Scolopendra_mutilans
+                  |    |       |  |             |     +--| (97.4/100)
+                  |    |       |  |             |        +**LC628705_Scolopendra_mutilans
+                  |    |       |  |          +**| (58.4/63)
+                  |    |       |  |          |  |  +--LC628708_Scolopendra_mutilans
+                  |    |       |  |          |  +--| (81.4/76)
+                  |    |       |  |          |     +--LC628710_Scolopendra_mutilans
+                  |    |       |  +----------| (100/100)
+                  |    |       |             |  +--LC628694_Scolopendra_mutilans
+                  |    |       |             +**| (0/71)
+                  |    |       |                +**LC628696_Scolopendra_mutilans
+                  |    |  +----| (99/66)
+                  |    |  |    +--LC504082_Scolopendra_subspinipes_CladoA
+                  |    +--| (87.8/66)
+                  |       |  +--KF676481_Scolopendra_subspinipes_dehaani
+                  |       +--| (97.4/100)
+                  |          |                          +--KR705566_Scolopendra_subspinipes_dehaani
+                  |          |                       +--| (91.5/100)
+                  |          |                       |  +**KR705575_Scolopendra_subspinipes_dehaani
+                  |          |                    +**| (0/54)
+                  |          |                    |  +--KR705576_Scolopendra_subspinipes_dehaani
+                  |          |                 +--| (96/100)
+                  |          |                 |  +--KR705578_Scolopendra_subspinipes_dehaani
+                  |          |              +--| (77.1/94)
+                  |          |              |  +**KR705577_Scolopendra_subspinipes_dehaani
+                  |          |           +--| (76.3/95)
+                  |          |           |  |  +--KR705605_Scolopendra_subspinipes_dehaani
+                  |          |           |  +--| (96.9/100)
+                  |          |           |     |  +**KR705606_Scolopendra_subspinipes_dehaani
+                  |          |           |     +**| (61.8/100)
+                  |          |           |        +--KR705607_Scolopendra_subspinipes_dehaani
+                  |          |        +--| (89.3/95)
+                  |          |        |  +--KR705579_Scolopendra_subspinipes_dehaani
+                  |          |     +--| (44.8/51)
+                  |          |     |  +----KR705619_Scolopendra_subspinipes_dehaani
+                  |          |  +--| (72.9/66)
+                  |          |  |  |                    +**KR705589_Scolopendra_subspinipes_dehaani
+                  |          |  |  |                 +**| (0/60)
+                  |          |  |  |                 |  +--KR705591_Scolopendra_subspinipes_dehaani
+                  |          |  |  |              +--| (89.3/89)
+                  |          |  |  |              |  +--KR705593_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           +--| (88/89)
+                  |          |  |  |           |  |  +--KR705611_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           |  +--| (75.9/99)
+                  |          |  |  |           |     |  +**KR705614_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           |     +--| (88.3/100)
+                  |          |  |  |           |        +--KR705615_Scolopendra_subspinipes_dehaani
+                  |          |  |  |        +**| (0/78)
+                  |          |  |  |        |  |  +--KR705620_Scolopendra_subspinipes_dehaani
+                  |          |  |  |        |  +--| (33/88)
+                  |          |  |  |        |     +--KR705621_Scolopendra_subspinipes_dehaani
+                  |          |  |  |     +--| (75/50)
+                  |          |  |  |     |  +--KR705616_Scolopendra_subspinipes_dehaani
+                  |          |  |  |  +--| (88/43)
+                  |          |  |  |  |  +--KR705624_Scolopendra_subspinipes_dehaani
+                  |          |  |  +**| (0/32)
+                  |          |  |     |  +**KR705590_Scolopendra_subspinipes_dehaani
+                  |          |  |     +--| (83.3/60)
+                  |          |  |        |  +---------KR705622_Scolopendra_subspinipes_dehaani
+                  |          |  |        +--| (98.2/99)
+                  |          |  |           +--KR705625_Scolopendra_subspinipes_dehaani
+                  |          +--| (75.6/86)
+                  |             |        +**KR705567_Scolopendra_subspinipes_dehaani
+                  |             |     +--| (79.2/90)
+                  |             |     |  +--KR705569_Scolopendra_subspinipes_dehaani
+                  |             |  +--| (91.1/98)
+                  |             |  |  |     +--KR705568_Scolopendra_subspinipes_dehaani
+                  |             |  |  |  +--| (46.3/66)
+                  |             |  |  |  |  +--KR705627_Scolopendra_subspinipes_dehaani
+                  |             |  |  +--| (79.6/71)
+                  |             |  |     |  +--KR705570_Scolopendra_subspinipes_dehaani
+                  |             |  |     +**| (0/74)
+                  |             |  |        +**KR705626_Scolopendra_subspinipes_dehaani
+                  |             +--| (99.6/100)
+                  |                |     +--KR705594_Scolopendra_subspinipes_dehaani
+                  |                |  +--| (80.4/98)
+                  |                |  |  +--KR705595_Scolopendra_subspinipes_dehaani
+                  |                +--| (79.2/98)
+                  |                   |  +**KR705596_Scolopendra_subspinipes_dehaani
+                  |                   +**| (0/76)
+                  |                      +--KR705597_Scolopendra_subspinipes_dehaani
+             +----| (86.9/98)
+             |    +---------------------HQ402501_Scolopendra_morsitans_CladoC
+         +---| (21.1/78)
+         |   |                              +---------KR705580_Scolopendra_pinguis_CladoA
+         |   |                           +--| (83.8/93)
+         |   |                           |  +----KR705581_Scolopendra_pinguis_CladoA
+         |   |                        +--| (91.7/91)
+         |   |                        |  |   +-----KR705584_Scolopendra_pinguis_CladoB
+         |   |                        |  +---| (95.9/100)
+         |   |                        |      +--KR705587_Scolopendra_pinguis_CladoB
+         |   |                     +--| (83.1/88)
+         |   |                     |  |     +--KR705583_Scolopendra_pinguis_CladoB
+         |   |                     |  +-----| (98.8/100)
+         |   |                     |        +-----KR705586_Scolopendra_pinguis_CladoB
+         |   |                  +--| (72.7/86)
+         |   |                  |  +---KR705585_Scolopendra_pinguis_CladoB
+         |   |       +----------| (99.5/100)
+         |   |       |          +--KR705582_Scolopendra_pinguis_CladoB
+         |   +-------| (96.9/100)
+         |           |      +-----KU512632_Scolopendra_calcarata_CladoA
+         |           +------| (84.1/97)
+         |                  +---KU512633_Scolopendra_calcarata_CladoA
+      +--| (87.9/99)
+      |  |                        +--JN003895_Scolopendra_morsitans_CladoB
+      |  |                    +---| (97.4/100)
+      |  |                    |   +---JN003896_Scolopendra_morsitans_CladoB
+      |  |                 +--| (75.3/88)
+      |  |                 |  |     +--JN003897_Scolopendra_morsitans_CladoB
+      |  |                 |  +-----| (99.3/100)
+      |  |                 |        +--JN003898_Scolopendra_morsitans_CladoB
+      |  |              +--| (86.2/87)
+      |  |              |  |     +-------JN003899_Scolopendra_morsitans_CladoB
+      |  |              |  |  +--| (50.1/90)
+      |  |              |  |  |  |        +--KP292816_Scolopendra_morsitans_CladoA
+      |  |              |  |  |  |    +---| (91.1/100)
+      |  |              |  |  |  |    |   +--KR705603_Scolopendra_morsitans_CladoA
+      |  |              |  |  |  +----| (96.6/100)
+      |  |              |  |  |       +--KR705599_Scolopendra_morsitans_CladoA
+      |  |              |  +--| (77.7/84)
+      |  |              |     |        +**JN003900_Scolopendra_amazonica
+      |  |              |     +--------| (99.9/100)
+      |  |              |              +**JN003901_Scolopendra_amazonica
+      |  |          +---| (89.8/100)
+      |  |          |   |   +--KR705598_Scolopendra_morsitans_CladoB
+      |  |          |   +---| (96.8/100)
+      |  |          |       |        +--KR705600_Scolopendra_morsitans_CladoB
+      |  |          |       |     +**| (0/52)
+      |  |          |       |     |  +--KR705604_Scolopendra_morsitans_CladoB
+      |  |          |       |  +**| (0/70)
+      |  |          |       |  |  +**KR705601_Scolopendra_morsitans_CladoB
+      |  |          |       +--| (91.9/98)
+      |  |          |          +--KR705602_Scolopendra_morsitans_CladoB
+      |  +----------| (98.1/100)
+      |             |      +-------------------KF676483_Scolopendra_laeta
+      |             +------| (92.1/100)
+      |                    +------KF676484_Scolopendra_leki
+   +--| (85/91)
+   |  +--------------------------DQ201425_Scolopendra_viridis
++--| (43.6/79)
+|  |      +---------------------------------KF676478_Scolopendra_afer
+|  +------| (85.6/97)
+|         |       +------------------------------------KF676480_Scolopendra_canidens
+|         +-------| (81.8/98)
+|                 |                   +---------KF676486_Scolopendra_oraniensis_CladoA
+|                 +-------------------| (98.9/100)
+|                                     +----------KJ812066_Scolopendra_oraniensis_CladoB
+|
+|          +-----------------------KF676479_Scolopendra_alternans
++----------| (92.6/99)
+|          +--------------KF676487_Scolopendra_polymorpha
+|
++-------------------------------------Outgroup_Rhysida
+
+Tree in newick format:
+
+(((((((((((((HM453220_Scolopendra_cingulata:0.0095473919,KJ812064_Scolopendra_cingulata:0.0000009996)98.2/100:0.0207034252,(((((((KJ812046_Scolopendra_cingulata:0.0000009996,(KJ812049_Scolopendra_cingulata:0.0000009996,(KJ812056_Scolopendra_cingulata:0.0062678294,KJ812059_Scolopendra_cingulata:0.0000009996)0/89:0.0000025834)0/28:0.0028890095)0/21:0.0000016348,KJ812047_Scolopendra_cingulata:0.0000009996)0/25:0.0000018764,KJ812055_Scolopendra_cingulata:0.0000009996)0/45:0.0002331030,(KJ812048_Scolopendra_cingulata:0.0000009996,KJ812050_Scolopendra_cingulata:0.0000009996)0/38:0.0000009996)0/17:0.0000009996,(((KJ812051_Scolopendra_cingulata:0.0031601517,KJ812053_Scolopendra_cingulata:0.0000009996)0/26:0.0000024607,KJ812054_Scolopendra_cingulata:0.0000009996)0/18:0.0000013026,KJ812052_Scolopendra_cingulata:0.0000009996)0/45:0.0000020590)83.1/90:0.0060352359,((KJ812060_Scolopendra_cingulata:0.0000009996,KJ812061_Scolopendra_cingulata:0.0000009996)75.9/100:0.0035902596,KJ812063_Scolopendra_cingulata:0.0227953796)21.8/58:0.0030716169)79/68:0.0035438780,KJ812065_Scolopendra_cingulata:0.0000009996)80.4/88:0.0055651482)84.8/84:0.0069209173,KJ812062_Scolopendra_cingulata:0.0000026591)98.9/100:0.0515068484,(((KR705608_Scolopendra_japonica_CladoB:0.0000009996,KR705609_Scolopendra_japonica_CladoB:0.0000009996)93.8/100:0.0272378651,(KR705612_Scolopendra_japonica_CladoB:0.0000009996,KR705613_Scolopendra_subspinipes_japonica_CladoB:0.0000009996)97.4/100:0.0390735246)93.9/100:0.0310128596,(KR705617_Scolopendra_subspinipes_japonica_CladoB:0.0101439980,((((LC628685_Scolopendra_japonica_CladoA:0.0000009996,LC628690_Scolopendra_japonica_CladoA:0.0000009996)0/24:0.0000009996,((LC628688_Scolopendra_japonica_CladoA:0.0000028945,((LC628691_Scolopendra_japonica_CladoA:0.0000022355,LC628697_Scolopendra_japonica_CladoA:0.0095553527)0/90:0.0000025279,((((LC628693_Scolopendra_japonica_CladoA:0.0000019997,LC628703_Scolopendra_japonica_CladoA:0.0129905150)58.9/100:0.0064410700,LC628704_Scolopendra_japonica_CladoA:0.0306739007)83.9/99:0.0180490581,(LC628698_Scolopendra_japonica_CladoA:0.0069274230,(LC628711_Scolopendra_japonica_CladoA:0.0021189636,(LC628713_Scolopendra_japonica_CladoA:0.0000009996,LC628714_Scolopendra_japonica_CladoA:0.0096748839)64.7/55:0.0075809205)79.6/77:0.0137912237)87.7/94:0.0126269900)68.6/47:0.0032077217,(LC628695_Scolopendra_japonica_CladoA:0.0211224176,(LC628715_Scolopendra_japonica_CladoA:0.0064073004,LC628716_Scolopendra_japonica_CladoA:0.0000009996)92.3/87:0.0135526103)86.3/52:0.0092604795)81.7/58:0.0069662187)99.3/66:0.0228308980)82.2/56:0.0031617266,((LC628712_Scolopendra_japonica_CladoA:0.0000009996,LC628717_Scolopendra_japonica_CladoA:0.0000009996)0/54:0.0000009996,LC628718_Scolopendra_japonica_CladoA:0.0031560774)84.2/99:0.0031601688)0/5:0.0000009996)0/8:0.0000009996,(LC628686_Scolopendra_japonica_CladoA:0.0031683844,LC628687_Scolopendra_japonica_CladoA:0.0130485119)0/12:0.0000021263)0/19:0.0000009996,LC628700_Scolopendra_japonica_CladoA:0.0031665495)99.9/68:0.0796988143)98.9/66:0.0627941823)45.5/65:0.0196745011)80.8/66:0.0192258820,(KF676485_Scolopendra_multidens:0.0513406600,((KR705572_Scolopendra_dawydoffi:0.0000009996,KR705573_Scolopendra_dawydoffi:0.0000009996)73.6/100:0.0040896822,KR705618_Scolopendra_dawydoffi:0.0168869835)96.3/100:0.0396038799)96.8/100:0.0521129589)95/66:0.0464199152,(((((HQ402502_Scolopendra_subspinipes_subspinipes_CladoB:0.0000009996,(LC504079_Scolopendra_subspinipes_CladoB:0.0000009996,LC504080_Scolopendra_subspinipes_CladoB:0.0000009996)0/50:0.0000009996)95.5/99:0.0396464312,KR705574_Scolopendra_subspinipes_CladoB:0.0263189870)98.4/100:0.0668533888,KF676488_Scolopendra_subspinipes_subspinipes_CladoC:0.0845034803)80.4/97:0.0218909031,KU512634_Scolopendra_calcarata_CladoB:0.0428361082)81.8/91:0.0188353852,(KF676482_Scolopendra_hardwickei:0.0000023204,(MK273341_Scolopendra_hardwickei_isolate:0.0164948580,MK273356_Scolopendra_hardwickei_isolate:0.0000009996)41.6/86:0.0032252419)100/100:0.1618260734)85.9/98:0.0197664416)70.7/63:0.0206315599,((((LC504077_Scolopendra_subspinipes_CladoA:0.0000009996,LC504078_Scolopendra_subspinipes_CladoA:0.0031365016)93.1/100:0.0175317953,(((((LC628684_Scolopendra_mutilans:0.0000009996,LC628723_Scolopendra_mutilans:0.0066749093)76.7/72:0.0031498546,((LC628689_Scolopendra_mutilans:0.0000009996,LC628692_Scolopendra_mutilans:0.0000009996)77.8/100:0.0034718126,(LC628699_Scolopendra_mutilans:0.0068866635,LC628722_Scolopendra_mutilans:0.0102159454)78.3/73:0.0033283329)85.6/81:0.0070439528)69.6/99:0.0047879196,((LC628701_Scolopendra_mutilans:0.0000009996,LC628702_Scolopendra_mutilans:0.0000009996)82.2/100:0.0033350173,LC628705_Scolopendra_mutilans:0.0000009996)97.4/100:0.0275213418)99.9/100:0.0638568106,(LC628708_Scolopendra_mutilans:0.0207103845,LC628710_Scolopendra_mutilans:0.0100000572)81.4/76:0.0081595076)58.4/63:0.0018485003,(LC628694_Scolopendra_mutilans:0.0032616998,LC628696_Scolopendra_mutilans:0.0000009996)0/71:0.0000023330)100/100:0.1085517294)44.4/65:0.0029914936,LC504082_Scolopendra_subspinipes_CladoA:0.0123047798)99/66:0.0537637756,(KF676481_Scolopendra_subspinipes_dehaani:0.0033722863,(((((((((KR705566_Scolopendra_subspinipes_dehaani:0.0064153212,KR705575_Scolopendra_subspinipes_dehaani:0.0000009996)91.5/100:0.0064206256,KR705576_Scolopendra_subspinipes_dehaani:0.0032029813)0/54:0.0000009996,KR705578_Scolopendra_subspinipes_dehaani:0.0032030486)96/100:0.0096870239,KR705577_Scolopendra_subspinipes_dehaani:0.0000024017)77.1/94:0.0031503054,(KR705605_Scolopendra_subspinipes_dehaani:0.0156695799,(KR705606_Scolopendra_subspinipes_dehaani:0.0000009996,KR705607_Scolopendra_subspinipes_dehaani:0.0031652692)61.8/100:0.0015204321)96.9/100:0.0190559788)76.3/95:0.0032725112,KR705579_Scolopendra_subspinipes_dehaani:0.0032346868)89.3/95:0.0102649862,KR705619_Scolopendra_subspinipes_dehaani:0.0473880620)44.8/51:0.0060560584,(((((((KR705589_Scolopendra_subspinipes_dehaani:0.0000009996,KR705591_Scolopendra_subspinipes_dehaani:0.0031789564)0/60:0.0000009996,KR705593_Scolopendra_subspinipes_dehaani:0.0064344802)89.3/89:0.0064516735,(KR705611_Scolopendra_subspinipes_dehaani:0.0097111188,(KR705614_Scolopendra_subspinipes_dehaani:0.0000009996,KR705615_Scolopendra_subspinipes_dehaani:0.0031890254)88.3/100:0.0064665520)75.9/99:0.0032524216)88/89:0.0063104104,(KR705620_Scolopendra_subspinipes_dehaani:0.0032285498,KR705621_Scolopendra_subspinipes_dehaani:0.0128645203)33/88:0.0031428708)0/78:0.0000020164,KR705616_Scolopendra_subspinipes_dehaani:0.0330401375)75/50:0.0032017794,KR705624_Scolopendra_subspinipes_dehaani:0.0064686172)88/43:0.0064582081,(KR705590_Scolopendra_subspinipes_dehaani:0.0000023665,(KR705622_Scolopendra_subspinipes_dehaani:0.0929408618,KR705625_Scolopendra_subspinipes_dehaani:0.0035930600)98.2/99:0.0298219878)83.3/60:0.0065385435)0/32:0.0000020873)72.9/66:0.0041819290,(((KR705567_Scolopendra_subspinipes_dehaani:0.0000009996,KR705569_Scolopendra_subspinipes_dehaani:0.0031839014)79.2/90:0.0032528138,((KR705568_Scolopendra_subspinipes_dehaani:0.0032032168,KR705627_Scolopendra_subspinipes_dehaani:0.0096695561)46.3/66:0.0032048045,(KR705570_Scolopendra_subspinipes_dehaani:0.0031838124,KR705626_Scolopendra_subspinipes_dehaani:0.0000009996)0/74:0.0000022355)79.6/71:0.0031651057)91.1/98:0.0106432659,((KR705594_Scolopendra_subspinipes_dehaani:0.0032524744,KR705595_Scolopendra_subspinipes_dehaani:0.0064475204)80.4/98:0.0032265921,(KR705596_Scolopendra_subspinipes_dehaani:0.0000009996,KR705597_Scolopendra_subspinipes_dehaani:0.0032202183)0/76:0.0000009996)79.2/98:0.0062198080)99.6/100:0.0309311529)75.6/86:0.0039341026)97.4/100:0.0356065993)87.8/66:0.0285231119)87.6/100:0.0493722385,HQ402501_Scolopendra_morsitans_CladoC:0.2073048561)86.9/98:0.0504257829,((((((KR705580_Scolopendra_pinguis_CladoA:0.0940549890,KR705581_Scolopendra_pinguis_CladoA:0.0484354193)83.8/93:0.0202150186,(KR705584_Scolopendra_pinguis_CladoB:0.0625584223,KR705587_Scolopendra_pinguis_CladoB:0.0271667723)95.9/100:0.0376934504)91.7/91:0.0240055889,(KR705583_Scolopendra_pinguis_CladoB:0.0115897426,KR705586_Scolopendra_pinguis_CladoB:0.0548967550)98.8/100:0.0573686319)83.1/88:0.0102069223,KR705585_Scolopendra_pinguis_CladoB:0.0418597079)72.7/86:0.0083672353,KR705582_Scolopendra_pinguis_CladoB:0.0223722418)99.5/100:0.1074949526,(KU512632_Scolopendra_calcarata_CladoA:0.0556366920,KU512633_Scolopendra_calcarata_CladoA:0.0381398880)84.1/97:0.0642251893)96.9/100:0.0811114415)21.1/78:0.0384294511,(((((JN003895_Scolopendra_morsitans_CladoB:0.0276134339,JN003896_Scolopendra_morsitans_CladoB:0.0420132913)97.4/100:0.0404960002,(JN003897_Scolopendra_morsitans_CladoB:0.0120640944,JN003898_Scolopendra_morsitans_CladoB:0.0098138075)99.3/100:0.0622087522)75.3/88:0.0103553910,((JN003899_Scolopendra_morsitans_CladoB:0.0757957081,((KP292816_Scolopendra_morsitans_CladoA:0.0192244311,KR705603_Scolopendra_morsitans_CladoA:0.0058896384)91.1/100:0.0397194626,KR705599_Scolopendra_morsitans_CladoA:0.0359123708)96.6/100:0.0501612858)50.1/90:0.0173832744,(JN003900_Scolopendra_amazonica:0.0000009996,JN003901_Scolopendra_amazonica:0.0000009996)99.9/100:0.0873101319)77.7/84:0.0111804411)86.2/87:0.0164432585,(KR705598_Scolopendra_morsitans_CladoB:0.0033908658,(((KR705600_Scolopendra_morsitans_CladoB:0.0067691914,KR705604_Scolopendra_morsitans_CladoB:0.0033674591)0/52:0.0000009996,KR705601_Scolopendra_morsitans_CladoB:0.0000009996)0/70:0.0000009996,KR705602_Scolopendra_morsitans_CladoB:0.0033648378)91.9/98:0.0103622158)96.8/100:0.0411453935)89.8/100:0.0454956496,(KF676483_Scolopendra_laeta:0.1869757442,KF676484_Scolopendra_leki:0.0684570105)92.1/100:0.0645584985)98.1/100:0.1025034872)87.9/99:0.0320608522,DQ201425_Scolopendra_viridis:0.2472657036)85/91:0.0306921987,(KF676478_Scolopendra_afer:0.3199401476,(KF676480_Scolopendra_canidens:0.3436635418,(KF676486_Scolopendra_oraniensis_CladoA:0.0926940381,KJ812066_Scolopendra_oraniensis_CladoB:0.1044158254)98.9/100:0.1882069089)81.8/98:0.0737948076)85.6/97:0.0676479864)43.6/79:0.0145768805,(KF676479_Scolopendra_alternans:0.2207091474,KF676487_Scolopendra_polymorpha:0.1459282196)92.6/99:0.1012896143,Outgroup_Rhysida:0.3558697911);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7684.425300
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                             +--HM453220_Scolopendra_cingulata
+                                          +--| (100)
+                                          |  +--KJ812064_Scolopendra_cingulata
+                                       +--| (84)
+                                       |  |                    +--KJ812046_Scolopendra_cingulata
+                                       |  |                 +--| (33)
+                                       |  |                 |  |  +--KJ812056_Scolopendra_cingulata
+                                       |  |                 |  +--| (89)
+                                       |  |                 |     +--KJ812059_Scolopendra_cingulata
+                                       |  |              +--| (21)
+                                       |  |              |  +--KJ812049_Scolopendra_cingulata
+                                       |  |           +--| (25)
+                                       |  |           |  +--KJ812047_Scolopendra_cingulata
+                                       |  |        +--| (45)
+                                       |  |        |  +--KJ812055_Scolopendra_cingulata
+                                       |  |     +--| (90)
+                                       |  |     |  |           +**KJ812048_Scolopendra_cingulata
+                                       |  |     |  |        +**|
+                                       |  |     |  |        |  +**KJ812058_Scolopendra_cingulata
+                                       |  |     |  |     +--|
+                                       |  |     |  |     |  +**KJ812057_Scolopendra_cingulata
+                                       |  |     |  |  +--| (38)
+                                       |  |     |  |  |  +--KJ812050_Scolopendra_cingulata
+                                       |  |     |  +--| (21)
+                                       |  |     |     |        +--KJ812051_Scolopendra_cingulata
+                                       |  |     |     |     +--| (26)
+                                       |  |     |     |     |  +--KJ812052_Scolopendra_cingulata
+                                       |  |     |     |  +--| (20)
+                                       |  |     |     |  |  +--KJ812054_Scolopendra_cingulata
+                                       |  |     |     +--| (45)
+                                       |  |     |        +--KJ812053_Scolopendra_cingulata
+                                       |  |  +--| (68)
+                                       |  |  |  |     +--KJ812060_Scolopendra_cingulata
+                                       |  |  |  |  +--| (100)
+                                       |  |  |  |  |  +--KJ812061_Scolopendra_cingulata
+                                       |  |  |  +--| (58)
+                                       |  |  |     +--KJ812063_Scolopendra_cingulata
+                                       |  +--| (88)
+                                       |     +--KJ812065_Scolopendra_cingulata
+                                  +----| (100)
+                                  |    +--KJ812062_Scolopendra_cingulata
+                               +--| (66)
+                               |  |        +--KR705608_Scolopendra_japonica_CladoB
+                               |  |     +--| (100)
+                               |  |     |  +--KR705609_Scolopendra_japonica_CladoB
+                               |  |  +--| (100)
+                               |  |  |  |   +--KR705612_Scolopendra_japonica_CladoB
+                               |  |  |  +---| (100)
+                               |  |  |      +--KR705613_Scolopendra_subspinipes_japonica_CladoB
+                               |  +--| (65)
+                               |     |     +--KR705617_Scolopendra_subspinipes_japonica_CladoB
+                               |     +-----| (66)
+                               |           |                      +**LC628685_Scolopendra_japonica_CladoA
+                               |           |                   +--|
+                               |           |                   |  +**LC628720_Scolopendra_japonica_CladoA
+                               |           |                +--| (24)
+                               |           |                |  +--LC628690_Scolopendra_japonica_CladoA
+                               |           |             +--| (3)
+                               |           |             |  +--LC628686_Scolopendra_japonica_CladoA
+                               |           |          +--| (12)
+                               |           |          |  |  +--LC628687_Scolopendra_japonica_CladoA
+                               |           |          |  +--| (14)
+                               |           |          |     |        +**LC628712_Scolopendra_japonica_CladoA
+                               |           |          |     |     +--|
+                               |           |          |     |     |  +**LC628719_Scolopendra_japonica_CladoA
+                               |           |          |     |  +--| (54)
+                               |           |          |     |  |  +--LC628717_Scolopendra_japonica_CladoA
+                               |           |          |     +--| (99)
+                               |           |          |        +--LC628718_Scolopendra_japonica_CladoA
+                               |           |       +--| (19)
+                               |           |       |  |  +--LC628688_Scolopendra_japonica_CladoA
+                               |           |       |  +--| (56)
+                               |           |       |     |     +--LC628691_Scolopendra_japonica_CladoA
+                               |           |       |     |  +--| (90)
+                               |           |       |     |  |  +--LC628697_Scolopendra_japonica_CladoA
+                               |           |       |     +--| (66)
+                               |           |       |        |           +--LC628693_Scolopendra_japonica_CladoA
+                               |           |       |        |        +--| (100)
+                               |           |       |        |        |  +--LC628703_Scolopendra_japonica_CladoA
+                               |           |       |        |     +--| (99)
+                               |           |       |        |     |  +--LC628704_Scolopendra_japonica_CladoA
+                               |           |       |        |  +--| (47)
+                               |           |       |        |  |  |  +--LC628698_Scolopendra_japonica_CladoA
+                               |           |       |        |  |  +--| (94)
+                               |           |       |        |  |     |  +--LC628711_Scolopendra_japonica_CladoA
+                               |           |       |        |  |     +--| (77)
+                               |           |       |        |  |        |  +--LC628713_Scolopendra_japonica_CladoA
+                               |           |       |        |  |        +--| (55)
+                               |           |       |        |  |           +--LC628714_Scolopendra_japonica_CladoA
+                               |           |       |        +--| (58)
+                               |           |       |           |  +--LC628695_Scolopendra_japonica_CladoA
+                               |           |       |           +--| (52)
+                               |           |       |              |  +--LC628715_Scolopendra_japonica_CladoA
+                               |           |       |              +--| (87)
+                               |           |       |                 +--LC628716_Scolopendra_japonica_CladoA
+                               |           +-------| (68)
+                               |                   +--LC628700_Scolopendra_japonica_CladoA
+                          +----| (66)
+                          |    |    +----KF676485_Scolopendra_multidens
+                          |    +----| (100)
+                          |         |         +**KR705572_Scolopendra_dawydoffi
+                          |         |      +--|
+                          |         |      |  +**KR705592_Scolopendra_dawydoffi
+                          |         |   +--| (100)
+                          |         |   |  +--KR705573_Scolopendra_dawydoffi
+                          |         +---| (100)
+                          |             +--KR705618_Scolopendra_dawydoffi
+                       +--| (63)
+                       |  |                   +--HQ402502_Scolopendra_subspinipes_subspinipes_CladoB
+                       |  |               +---| (99)
+                       |  |               |   |  +--LC504079_Scolopendra_subspinipes_CladoB
+                       |  |               |   +--| (50)
+                       |  |               |      +--LC504080_Scolopendra_subspinipes_CladoB
+                       |  |        +------| (100)
+                       |  |        |      +--KR705574_Scolopendra_subspinipes_CladoB
+                       |  |     +--| (97)
+                       |  |     |  +--------KF676488_Scolopendra_subspinipes_subspinipes_CladoC
+                       |  |  +--| (91)
+                       |  |  |  +---KU512634_Scolopendra_calcarata_CladoB
+                       |  +--| (98)
+                       |     |                +--KF676482_Scolopendra_hardwickei
+                       |     +----------------| (100)
+                       |                      |  +--MK273341_Scolopendra_hardwickei_isolate
+                       |                      +--| (86)
+                       |                         +--MK273356_Scolopendra_hardwickei_isolate
+                  +----| (100)
+                  |    |             +--LC504077_Scolopendra_subspinipes_CladoA
+                  |    |          +--| (100)
+                  |    |          |  +--LC504078_Scolopendra_subspinipes_CladoA
+                  |    |       +--| (65)
+                  |    |       |  |                         +--LC628684_Scolopendra_mutilans
+                  |    |       |  |                      +--| (72)
+                  |    |       |  |                      |  +--LC628723_Scolopendra_mutilans
+                  |    |       |  |                   +--| (99)
+                  |    |       |  |                   |  |     +--LC628689_Scolopendra_mutilans
+                  |    |       |  |                   |  |  +--| (100)
+                  |    |       |  |                   |  |  |  +--LC628692_Scolopendra_mutilans
+                  |    |       |  |                   |  +--| (81)
+                  |    |       |  |                   |     |  +--LC628699_Scolopendra_mutilans
+                  |    |       |  |                   |     +--| (73)
+                  |    |       |  |                   |        +--LC628722_Scolopendra_mutilans
+                  |    |       |  |             +-----| (100)
+                  |    |       |  |             |     |     +--LC628701_Scolopendra_mutilans
+                  |    |       |  |             |     |  +--| (100)
+                  |    |       |  |             |     |  |  +--LC628702_Scolopendra_mutilans
+                  |    |       |  |             |     +--| (100)
+                  |    |       |  |             |        +--LC628705_Scolopendra_mutilans
+                  |    |       |  |          +--| (63)
+                  |    |       |  |          |  |  +--LC628708_Scolopendra_mutilans
+                  |    |       |  |          |  +--| (76)
+                  |    |       |  |          |     +--LC628710_Scolopendra_mutilans
+                  |    |       |  +----------| (100)
+                  |    |       |             |  +--LC628694_Scolopendra_mutilans
+                  |    |       |             +--| (71)
+                  |    |       |                +--LC628696_Scolopendra_mutilans
+                  |    |  +----| (66)
+                  |    |  |    +--LC504082_Scolopendra_subspinipes_CladoA
+                  |    +--| (66)
+                  |       |  +--KF676481_Scolopendra_subspinipes_dehaani
+                  |       +--| (100)
+                  |          |                          +--KR705566_Scolopendra_subspinipes_dehaani
+                  |          |                       +--| (100)
+                  |          |                       |  +--KR705575_Scolopendra_subspinipes_dehaani
+                  |          |                    +--| (54)
+                  |          |                    |  +--KR705576_Scolopendra_subspinipes_dehaani
+                  |          |                 +--| (100)
+                  |          |                 |  +--KR705578_Scolopendra_subspinipes_dehaani
+                  |          |              +--| (94)
+                  |          |              |  +--KR705577_Scolopendra_subspinipes_dehaani
+                  |          |           +--| (95)
+                  |          |           |  |  +--KR705605_Scolopendra_subspinipes_dehaani
+                  |          |           |  +--| (100)
+                  |          |           |     |  +--KR705606_Scolopendra_subspinipes_dehaani
+                  |          |           |     +--| (100)
+                  |          |           |        +--KR705607_Scolopendra_subspinipes_dehaani
+                  |          |        +--| (95)
+                  |          |        |  +--KR705579_Scolopendra_subspinipes_dehaani
+                  |          |     +--| (51)
+                  |          |     |  +----KR705619_Scolopendra_subspinipes_dehaani
+                  |          |  +--| (66)
+                  |          |  |  |                    +--KR705589_Scolopendra_subspinipes_dehaani
+                  |          |  |  |                 +--| (60)
+                  |          |  |  |                 |  +--KR705591_Scolopendra_subspinipes_dehaani
+                  |          |  |  |              +--| (89)
+                  |          |  |  |              |  +--KR705593_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           +--| (89)
+                  |          |  |  |           |  |  +--KR705611_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           |  +--| (99)
+                  |          |  |  |           |     |  +--KR705614_Scolopendra_subspinipes_dehaani
+                  |          |  |  |           |     +--| (100)
+                  |          |  |  |           |        +--KR705615_Scolopendra_subspinipes_dehaani
+                  |          |  |  |        +--| (78)
+                  |          |  |  |        |  |  +--KR705620_Scolopendra_subspinipes_dehaani
+                  |          |  |  |        |  +--| (88)
+                  |          |  |  |        |     +--KR705621_Scolopendra_subspinipes_dehaani
+                  |          |  |  |     +--| (50)
+                  |          |  |  |     |  +--KR705616_Scolopendra_subspinipes_dehaani
+                  |          |  |  |  +--| (43)
+                  |          |  |  |  |  +--KR705624_Scolopendra_subspinipes_dehaani
+                  |          |  |  +--| (32)
+                  |          |  |     |  +--KR705590_Scolopendra_subspinipes_dehaani
+                  |          |  |     +--| (60)
+                  |          |  |        |  +---------KR705622_Scolopendra_subspinipes_dehaani
+                  |          |  |        +--| (99)
+                  |          |  |           +--KR705625_Scolopendra_subspinipes_dehaani
+                  |          +--| (86)
+                  |             |        +--KR705567_Scolopendra_subspinipes_dehaani
+                  |             |     +--| (90)
+                  |             |     |  +--KR705569_Scolopendra_subspinipes_dehaani
+                  |             |  +--| (98)
+                  |             |  |  |     +--KR705568_Scolopendra_subspinipes_dehaani
+                  |             |  |  |  +--| (66)
+                  |             |  |  |  |  +--KR705627_Scolopendra_subspinipes_dehaani
+                  |             |  |  +--| (71)
+                  |             |  |     |  +--KR705570_Scolopendra_subspinipes_dehaani
+                  |             |  |     +--| (74)
+                  |             |  |        +--KR705626_Scolopendra_subspinipes_dehaani
+                  |             +--| (100)
+                  |                |     +--KR705594_Scolopendra_subspinipes_dehaani
+                  |                |  +--| (98)
+                  |                |  |  +--KR705595_Scolopendra_subspinipes_dehaani
+                  |                +--| (98)
+                  |                   |  +--KR705596_Scolopendra_subspinipes_dehaani
+                  |                   +--| (76)
+                  |                      +--KR705597_Scolopendra_subspinipes_dehaani
+             +----| (98)
+             |    +---------------------HQ402501_Scolopendra_morsitans_CladoC
+         +---| (78)
+         |   |                              +---------KR705580_Scolopendra_pinguis_CladoA
+         |   |                           +--| (93)
+         |   |                           |  +----KR705581_Scolopendra_pinguis_CladoA
+         |   |                        +--| (91)
+         |   |                        |  |   +-----KR705584_Scolopendra_pinguis_CladoB
+         |   |                        |  +---| (100)
+         |   |                        |      +--KR705587_Scolopendra_pinguis_CladoB
+         |   |                     +--| (88)
+         |   |                     |  |     +--KR705583_Scolopendra_pinguis_CladoB
+         |   |                     |  +-----| (100)
+         |   |                     |        +-----KR705586_Scolopendra_pinguis_CladoB
+         |   |                  +--| (86)
+         |   |                  |  +---KR705585_Scolopendra_pinguis_CladoB
+         |   |       +----------| (100)
+         |   |       |          +--KR705582_Scolopendra_pinguis_CladoB
+         |   +-------| (100)
+         |           |      +-----KU512632_Scolopendra_calcarata_CladoA
+         |           +------| (97)
+         |                  +---KU512633_Scolopendra_calcarata_CladoA
+      +--| (99)
+      |  |                        +--JN003895_Scolopendra_morsitans_CladoB
+      |  |                    +---| (100)
+      |  |                    |   +---JN003896_Scolopendra_morsitans_CladoB
+      |  |                 +--| (88)
+      |  |                 |  |     +--JN003897_Scolopendra_morsitans_CladoB
+      |  |                 |  +-----| (100)
+      |  |                 |        +--JN003898_Scolopendra_morsitans_CladoB
+      |  |              +--| (87)
+      |  |              |  |     +-------JN003899_Scolopendra_morsitans_CladoB
+      |  |              |  |  +--| (90)
+      |  |              |  |  |  |        +--KP292816_Scolopendra_morsitans_CladoA
+      |  |              |  |  |  |    +---| (100)
+      |  |              |  |  |  |    |   +--KR705603_Scolopendra_morsitans_CladoA
+      |  |              |  |  |  +----| (100)
+      |  |              |  |  |       +--KR705599_Scolopendra_morsitans_CladoA
+      |  |              |  +--| (84)
+      |  |              |     |        +--JN003900_Scolopendra_amazonica
+      |  |              |     +--------| (100)
+      |  |              |              +--JN003901_Scolopendra_amazonica
+      |  |          +---| (100)
+      |  |          |   |   +--KR705598_Scolopendra_morsitans_CladoB
+      |  |          |   +---| (100)
+      |  |          |       |        +--KR705600_Scolopendra_morsitans_CladoB
+      |  |          |       |     +--| (52)
+      |  |          |       |     |  +--KR705604_Scolopendra_morsitans_CladoB
+      |  |          |       |  +--| (70)
+      |  |          |       |  |  +--KR705601_Scolopendra_morsitans_CladoB
+      |  |          |       +--| (98)
+      |  |          |          +--KR705602_Scolopendra_morsitans_CladoB
+      |  +----------| (100)
+      |             |      +-------------------KF676483_Scolopendra_laeta
+      |             +------| (100)
+      |                    +------KF676484_Scolopendra_leki
+   +--| (91)
+   |  +--------------------------DQ201425_Scolopendra_viridis
++--| (79)
+|  |      +---------------------------------KF676478_Scolopendra_afer
+|  +------| (97)
+|         |       +------------------------------------KF676480_Scolopendra_canidens
+|         +-------| (98)
+|                 |                   +---------KF676486_Scolopendra_oraniensis_CladoA
+|                 +-------------------| (100)
+|                                     +----------KJ812066_Scolopendra_oraniensis_CladoB
+|
+|          +-----------------------KF676479_Scolopendra_alternans
++----------| (99)
+|          +--------------KF676487_Scolopendra_polymorpha
+|
++-------------------------------------Outgroup_Rhysida
+
+
+Consensus tree in newick format: 
+
+(((((((((((((HM453220_Scolopendra_cingulata:0.0095480388,KJ812064_Scolopendra_cingulata:0.0000022506)100:0.0207059088,(((((((KJ812046_Scolopendra_cingulata:0.0000022506,(KJ812056_Scolopendra_cingulata:0.0062686173,KJ812059_Scolopendra_cingulata:0.0000022506)89:0.0027170263)33:0.0004025877,KJ812049_Scolopendra_cingulata:0.0000022506)21:0.0000022506,KJ812047_Scolopendra_cingulata:0.0000022506)25:0.0000022506,KJ812055_Scolopendra_cingulata:0.0000022506)45:0.0000037106,((((KJ812048_Scolopendra_cingulata:0.0000000000,KJ812058_Scolopendra_cingulata:0.0000000000):0.0000000000,KJ812057_Scolopendra_cingulata:0.0000000000):0.0000022506,KJ812050_Scolopendra_cingulata:0.0000022506)38:0.0000022506,(((KJ812051_Scolopendra_cingulata:0.0030437646,KJ812052_Scolopendra_cingulata:0.0000022506)26:0.0001170798,KJ812054_Scolopendra_cingulata:0.0000022506)20:0.0000022506,KJ812053_Scolopendra_cingulata:0.0000022506)45:0.0000029037)21:0.0000022506)90:0.0060349337,((KJ812060_Scolopendra_cingulata:0.0000022506,KJ812061_Scolopendra_cingulata:0.0000022506)100:0.0035906360,KJ812063_Scolopendra_cingulata:0.0227981671)58:0.0030717161)68:0.0035450413,KJ812065_Scolopendra_cingulata:0.0000022506)88:0.0055660457)84:0.0069219603,KJ812062_Scolopendra_cingulata:0.0000022506)100:0.0515147855,(((KR705608_Scolopendra_japonica_CladoB:0.0000022506,KR705609_Scolopendra_japonica_CladoB:0.0000022506)100:0.0272406459,(KR705612_Scolopendra_japonica_CladoB:0.0000022506,KR705613_Scolopendra_subspinipes_japonica_CladoB:0.0000022506)100:0.0390800359)100:0.0310172035,(KR705617_Scolopendra_subspinipes_japonica_CladoB:0.0101438263,((((((LC628685_Scolopendra_japonica_CladoA:0.0000000000,LC628720_Scolopendra_japonica_CladoA:0.0000000000):0.0000022506,LC628690_Scolopendra_japonica_CladoA:0.0000022506)24:0.0000022506,LC628686_Scolopendra_japonica_CladoA:0.0031693817)3:0.0000022506,(LC628687_Scolopendra_japonica_CladoA:0.0130493982,(((LC628712_Scolopendra_japonica_CladoA:0.0000000000,LC628719_Scolopendra_japonica_CladoA:0.0000000000):0.0000022506,LC628717_Scolopendra_japonica_CladoA:0.0000022506)54:0.0000022506,LC628718_Scolopendra_japonica_CladoA:0.0031570146)99:0.0031610590)14:0.0000022506)12:0.0000022506,(LC628688_Scolopendra_japonica_CladoA:0.0000022506,((LC628691_Scolopendra_japonica_CladoA:0.0000022506,LC628697_Scolopendra_japonica_CladoA:0.0095560004)90:0.0000024274,((((LC628693_Scolopendra_japonica_CladoA:0.0000020544,LC628703_Scolopendra_japonica_CladoA:0.0129914407)100:0.0064468388,LC628704_Scolopendra_japonica_CladoA:0.0306714464)99:0.0180436060,(LC628698_Scolopendra_japonica_CladoA:0.0069527922,(LC628711_Scolopendra_japonica_CladoA:0.0020963457,(LC628713_Scolopendra_japonica_CladoA:0.0000022506,LC628714_Scolopendra_japonica_CladoA:0.0096754807)55:0.0076163613)77:0.0137825484)94:0.0126018686)47:0.0032123610,(LC628695_Scolopendra_japonica_CladoA:0.0211249912,(LC628715_Scolopendra_japonica_CladoA:0.0064081425,LC628716_Scolopendra_japonica_CladoA:0.0000022506)87:0.0135542976)52:0.0092632019)58:0.0069655422)66:0.0228338680)56:0.0031626628)19:0.0000022506,LC628700_Scolopendra_japonica_CladoA:0.0031670833)68:0.0797107504)66:0.0628033180)65:0.0196755048)66:0.0192275579,(KF676485_Scolopendra_multidens:0.0513468009,(((KR705572_Scolopendra_dawydoffi:0.0000000000,KR705592_Scolopendra_dawydoffi:0.0000000000):0.0000022506,KR705573_Scolopendra_dawydoffi:0.0000022506)100:0.0040896360,KR705618_Scolopendra_dawydoffi:0.0168893676)100:0.0396097748)100:0.0521196256)66:0.0464250037,(((((HQ402502_Scolopendra_subspinipes_subspinipes_CladoB:0.0000022506,(LC504079_Scolopendra_subspinipes_CladoB:0.0000022506,LC504080_Scolopendra_subspinipes_CladoB:0.0000022506)50:0.0000022506)99:0.0396516524,KR705574_Scolopendra_subspinipes_CladoB:0.0263218117)100:0.0668620816,KF676488_Scolopendra_subspinipes_subspinipes_CladoC:0.0845145526)97:0.0218919610,KU512634_Scolopendra_calcarata_CladoB:0.0428420630)91:0.0188380106,(KF676482_Scolopendra_hardwickei:0.0000022563,(MK273341_Scolopendra_hardwickei_isolate:0.0164959858,MK273356_Scolopendra_hardwickei_isolate:0.0000022563)86:0.0032253010)100:0.1618474980)98:0.0197673532)63:0.0206344357,((((LC504077_Scolopendra_subspinipes_CladoA:0.0000022506,LC504078_Scolopendra_subspinipes_CladoA:0.0031372227)100:0.0175331789,(((((LC628684_Scolopendra_mutilans:0.0000022506,LC628723_Scolopendra_mutilans:0.0066753524)72:0.0031497787,((LC628689_Scolopendra_mutilans:0.0000022506,LC628692_Scolopendra_mutilans:0.0000022506)100:0.0034726617,(LC628699_Scolopendra_mutilans:0.0068871197,LC628722_Scolopendra_mutilans:0.0102169712)73:0.0033282753)81:0.0070444089)99:0.0047874971,((LC628701_Scolopendra_mutilans:0.0000022506,LC628702_Scolopendra_mutilans:0.0000022506)100:0.0033357728,LC628705_Scolopendra_mutilans:0.0000022506)100:0.0275238232)100:0.0638632499,(LC628708_Scolopendra_mutilans:0.0207117490,LC628710_Scolopendra_mutilans:0.0100010592)76:0.0081596945)63:0.0018496752,(LC628694_Scolopendra_mutilans:0.0032624284,LC628696_Scolopendra_mutilans:0.0000022506)71:0.0000022506)100:0.1085638010)65:0.0029911890,LC504082_Scolopendra_subspinipes_CladoA:0.0123059235)66:0.0537692363,(KF676481_Scolopendra_subspinipes_dehaani:0.0033727048,(((((((((KR705566_Scolopendra_subspinipes_dehaani:0.0064157376,KR705575_Scolopendra_subspinipes_dehaani:0.0000022506)100:0.0064210372,KR705576_Scolopendra_subspinipes_dehaani:0.0032037686)54:0.0000022506,KR705578_Scolopendra_subspinipes_dehaani:0.0032038223)100:0.0096870331,KR705577_Scolopendra_subspinipes_dehaani:0.0000022506)94:0.0031498837,(KR705605_Scolopendra_subspinipes_dehaani:0.0156704684,(KR705606_Scolopendra_subspinipes_dehaani:0.0000022506,KR705607_Scolopendra_subspinipes_dehaani:0.0031660724)100:0.0015210445)100:0.0190570153)95:0.0032734810,KR705579_Scolopendra_subspinipes_dehaani:0.0032347363)95:0.0102649104,KR705619_Scolopendra_subspinipes_dehaani:0.0473932029)51:0.0060565787,(((((((KR705589_Scolopendra_subspinipes_dehaani:0.0000022506,KR705591_Scolopendra_subspinipes_dehaani:0.0031789942)60:0.0000022506,KR705593_Scolopendra_subspinipes_dehaani:0.0064355605)89:0.0064520589,(KR705611_Scolopendra_subspinipes_dehaani:0.0097110849,(KR705614_Scolopendra_subspinipes_dehaani:0.0000022506,KR705615_Scolopendra_subspinipes_dehaani:0.0031890856)100:0.0064669229)99:0.0032525628)89:0.0063107703,(KR705620_Scolopendra_subspinipes_dehaani:0.0032285473,KR705621_Scolopendra_subspinipes_dehaani:0.0128657020)88:0.0031428953)78:0.0000022563,KR705616_Scolopendra_subspinipes_dehaani:0.0330432351)50:0.0032018410,KR705624_Scolopendra_subspinipes_dehaani:0.0064690411)43:0.0064585920,(KR705590_Scolopendra_subspinipes_dehaani:0.0000022563,(KR705622_Scolopendra_subspinipes_dehaani:0.0929503878,KR705625_Scolopendra_subspinipes_dehaani:0.0035937123)99:0.0298247851)60:0.0065389730)32:0.0000022506)66:0.0041818557,(((KR705567_Scolopendra_subspinipes_dehaani:0.0000022506,KR705569_Scolopendra_subspinipes_dehaani:0.0031846677)90:0.0032529803,((KR705568_Scolopendra_subspinipes_dehaani:0.0032040000,KR705627_Scolopendra_subspinipes_dehaani:0.0096695125)66:0.0032055897,(KR705570_Scolopendra_subspinipes_dehaani:0.0031845876,KR705626_Scolopendra_subspinipes_dehaani:0.0000022506)74:0.0000022506)71:0.0031655782)98:0.0106442796,((KR705594_Scolopendra_subspinipes_dehaani:0.0032532409,KR705595_Scolopendra_subspinipes_dehaani:0.0064479329)98:0.0032273579,(KR705596_Scolopendra_subspinipes_dehaani:0.0000022506,KR705597_Scolopendra_subspinipes_dehaani:0.0032209842)76:0.0000022506)98:0.0062211996)100:0.0309343374)86:0.0039342218)100:0.0356108804)66:0.0285249233)100:0.0493803272,HQ402501_Scolopendra_morsitans_CladoC:0.2073329426)98:0.0504339893,((((((KR705580_Scolopendra_pinguis_CladoA:0.0940668013,KR705581_Scolopendra_pinguis_CladoA:0.0484414022)93:0.0202157185,(KR705584_Scolopendra_pinguis_CladoB:0.0625646733,KR705587_Scolopendra_pinguis_CladoB:0.0271698639)100:0.0376980116)91:0.0240079986,(KR705583_Scolopendra_pinguis_CladoB:0.0115897865,KR705586_Scolopendra_pinguis_CladoB:0.0549035928)100:0.0573763198)88:0.0102065107,KR705585_Scolopendra_pinguis_CladoB:0.0418647845)86:0.0083684084,KR705582_Scolopendra_pinguis_CladoB:0.0223737767)100:0.1075109684,(KU512632_Scolopendra_calcarata_CladoA:0.0556420344,KU512633_Scolopendra_calcarata_CladoA:0.0381457431)97:0.0642328353)100:0.0811238563)78:0.0384329937,(((((JN003895_Scolopendra_morsitans_CladoB:0.0276161340,JN003896_Scolopendra_morsitans_CladoB:0.0420176009)100:0.0405005896,(JN003897_Scolopendra_morsitans_CladoB:0.0120652205,JN003898_Scolopendra_morsitans_CladoB:0.0098148871)100:0.0622157348)88:0.0103555156,((JN003899_Scolopendra_morsitans_CladoB:0.0758043314,((KP292816_Scolopendra_morsitans_CladoA:0.0192258484,KR705603_Scolopendra_morsitans_CladoA:0.0058898186)100:0.0397241106,KR705599_Scolopendra_morsitans_CladoA:0.0359150677)100:0.0501672388)90:0.0173838799,(JN003900_Scolopendra_amazonica:0.0000022506,JN003901_Scolopendra_amazonica:0.0000022506)100:0.0873210772)84:0.0111801337)87:0.0164444299,(KR705598_Scolopendra_morsitans_CladoB:0.0033904984,(((KR705600_Scolopendra_morsitans_CladoB:0.0067691957,KR705604_Scolopendra_morsitans_CladoB:0.0033672344)52:0.0000022506,KR705601_Scolopendra_morsitans_CladoB:0.0000022506)70:0.0000022506,KR705602_Scolopendra_morsitans_CladoB:0.0033645240)98:0.0103642512)100:0.0411500225)100:0.0455049756,(KF676483_Scolopendra_laeta:0.1869989776,KF676484_Scolopendra_leki:0.0684630681)100:0.0645602107)100:0.1025158937)99:0.0320667829,DQ201425_Scolopendra_viridis:0.2473031721)91:0.0306965380,(KF676478_Scolopendra_afer:0.3199870269,(KF676480_Scolopendra_canidens:0.3437161379,(KF676486_Scolopendra_oraniensis_CladoA:0.0927093618,KJ812066_Scolopendra_oraniensis_CladoB:0.1044279797)100:0.1882251018)98:0.0738112817)97:0.0676605339)79:0.0145821208,(KF676479_Scolopendra_alternans:0.2207430548,KF676487_Scolopendra_polymorpha:0.1459498329)99:0.1013029259,Outgroup_Rhysida:0.3559187009);
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec  2 17:07:41 2026
+Total CPU time used: 60.003388 seconds (0h:1m:0s)
+Total wall-clock time used: 31.75942958 seconds (0h:0m:31s)
+
