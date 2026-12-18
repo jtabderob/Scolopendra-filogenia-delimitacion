@@ -53,6 +53,7 @@ DEMO=""
 INSTALAR=1
 SIN_R=0
 ARGS_MOTOR=()
+MARCADORES_LISTA="16S,28S,COI"
 while [[ $# -gt 0 ]]; do
   case "$1" in
     -i|--entrada) ENTRADA="$2"; shift 2 ;;
@@ -60,7 +61,8 @@ while [[ $# -gt 0 ]]; do
     --demo) if [[ "${2:-}" =~ ^(normal|bajo_solapamiento)$ ]]; then DEMO="$2"; shift 2; else DEMO="normal"; shift; fi ;;
     --sin-instalar) INSTALAR=0; shift ;;
     --sin-R) SIN_R=1; ARGS_MOTOR+=("--sin-R"); shift ;;
-    --marcadores|--grupo-externo|--umbral-soporte|--min-solapamiento|--bootstrap-mrp|--replicas-puente|--iqtree|--hilos|--semilla|--max-cuartetos|--mrp-soporte-min)
+    --marcadores) MARCADORES_LISTA="$2"; ARGS_MOTOR+=("$1" "$2"); shift 2 ;;
+    --grupo-externo|--umbral-soporte|--min-solapamiento|--bootstrap-mrp|--replicas-puente|--iqtree|--hilos|--semilla|--max-cuartetos|--mrp-soporte-min)
       ARGS_MOTOR+=("$1" "$2"); shift 2 ;;
     --mrp-sin-ponderar) ARGS_MOTOR+=("$1"); shift ;;
     -h|--help) sed -n '2,45p' "$0"; exit 0 ;;
@@ -173,7 +175,8 @@ else
   ENTRADA="$(cd "$ENTRADA" && pwd)"
   existe_alguno() { local f; for f in "$@"; do [[ -s "$f" ]] && return 0; done; return 1; }
   n=0
-  for m in 16S 28S COI; do
+  IFS=',' read -r -a _MARC <<< "$MARCADORES_LISTA"
+  for m in "${_MARC[@]}"; do
     if existe_alguno "$ENTRADA/$m".{fa,fasta,fas,fna,aln} && existe_alguno "$ENTRADA/$m".{nwk,tre,tree,treefile,newick}; then
       n=$((n+1))
     else
@@ -2372,14 +2375,16 @@ def guardar_figura(C, constructor, nombre, escalas=(1.0, 1.3, 1.7, 2.3)):
             dpi = int(32000 / max(w, h))
             autocorreccion(f"Figura {nombre}: lienzo grande ({w:.0f}x{h:.0f} in); PNG a {dpi} dpi "
                            f"(el PDF vectorial conserva resolución completa)")
-        png, pdf = os.path.join(D, nombre + ".png"), os.path.join(D, nombre + ".pdf")
+        png, pdf, svg = (os.path.join(D, nombre + ".png"), os.path.join(D, nombre + ".pdf"),
+                         os.path.join(D, nombre + ".svg"))
         extra = {} if LEYENDA_FUERA else {"bbox_inches": "tight"}
         fig.savefig(png, dpi=dpi, **extra)
         fig.savefig(pdf, **extra)
+        fig.savefig(svg, **extra)  # texto editable (svg.fonttype=none)
         plt.close(fig)
         ok = validar_archivo(png, 1000, nombre) and validar_archivo(pdf, 500, nombre)
         if ok:
-            log(f"Figura guardada: {nombre} (.png {dpi} dpi, .pdf) lienzo {w:.1f}x{h:.1f} in")
+            log(f"Figura guardada: {nombre} (.png {dpi} dpi, .pdf, .svg editable) lienzo {w:.1f}x{h:.1f} in")
         return png
     return None
 
@@ -2445,6 +2450,69 @@ def fig_saturacion(C):
             axs[j // nc][j % nc].remove()          # nunca paneles vacíos
         return fig
     return guardar_figura(C, build, "F02_saturacion_Ts_Tv")
+
+
+def _suavizar(x, y, n=200, frac=0.08):
+    """Regresión kernel gaussiana (Nadaraya-Watson): curva media y banda ±1 DE."""
+    x = np.asarray(x, float); y = np.asarray(y, float)
+    lo, hi = float(np.nanmin(x)), float(np.nanmax(x))
+    if not np.isfinite(lo) or hi <= lo:
+        return None
+    xs = np.linspace(lo, hi, n)
+    bw = max(frac * (hi - lo), 1e-6)
+    m = np.empty(n); sd = np.empty(n); w_tot = np.empty(n)
+    for i, x0 in enumerate(xs):
+        w = np.exp(-0.5 * ((x - x0) / bw) ** 2)
+        sw = w.sum(); w_tot[i] = sw
+        m[i] = (w * y).sum() / max(sw, 1e-12)
+        sd[i] = np.sqrt((w * (y - m[i]) ** 2).sum() / max(sw, 1e-12))
+    ok = w_tot > 3          # no extrapolar donde casi no hay pares
+    return xs[ok], m[ok], sd[ok]
+
+
+def fig_saturacion_suavizada(C):
+    """Misma prueba que F02, como curvas suavizadas: transiciones y
+    transversiones (media ± 1 DE) por marcador, y un panel final que compara
+    el cociente Ts/Tv suavizado entre marcadores."""
+    S = {k: v for k, v in C["saturacion"].items() if v and len(v["datos"]) >= 10}
+    if not S:
+        return None
+    ks = list(S)
+    colores = COLORES_MARCADOR if "COLORES_MARCADOR" in globals() else ["#1f77b4", "#d62728", "#2ca02c", "#9467bd"]
+
+    def build(e):
+        npan = len(ks) + 1
+        nc = min(3, npan); nr = math.ceil(npan / nc)
+        fig, axs = plt.subplots(nr, nc, figsize=(4.3 * nc * e, 3.8 * nr * e), **LAYOUT, squeeze=False)
+        for i, k in enumerate(ks):
+            ax = axs[i // nc][i % nc]
+            X = S[k]["datos"]
+            for col, et, c in ((1, "transiciones", "#2166ac"), (2, "transversiones", "#f46d43")):
+                r = _suavizar(X[:, 0], X[:, col])
+                if r is None:
+                    continue
+                xs, m, sd = r
+                ax.fill_between(xs, np.clip(m - sd, 0, None), m + sd, color=c, alpha=0.18, lw=0)
+                ax.plot(xs, m, color=c, lw=2.2, label=et, solid_capstyle="round")
+            ax.set_xlabel("distancia p"); ax.set_ylabel("proporción de sitios")
+            ax.set_title(f"{k}{'  (indicio de saturación)' if S[k]['indicio_saturacion'] else ''}", fontsize=10)
+            [ax.spines[_l].set_visible(False) for _l in ("top", "right")]
+            ax.legend(fontsize=8, loc="upper left", frameon=False)
+        ax = axs[len(ks) // nc][len(ks) % nc]
+        for j, k in enumerate(ks):
+            X = S[k]["datos"]
+            rt = _suavizar(X[:, 0], X[:, 1]); rv = _suavizar(X[:, 0], X[:, 2])
+            if rt is None or rv is None or len(rt[0]) != len(rv[0]):
+                continue
+            ax.plot(rt[0], rt[1] / np.maximum(rv[1], 1e-6), lw=2.2, color=colores[j % len(colores)], label=k)
+        ax.set_xlabel("distancia p"); ax.set_ylabel("Ts/Tv (suavizado)")
+        ax.set_title("Cociente Ts/Tv: un descenso con la distancia indica saturación", fontsize=9)
+        [ax.spines[_l].set_visible(False) for _l in ("top", "right")]
+        ax.legend(fontsize=8, frameon=False)
+        for j in range(npan, nr * nc):
+            axs[j // nc][j % nc].remove()
+        return fig
+    return guardar_figura(C, build, "F02b_saturacion_Ts_Tv_suavizada")
 
 
 def fig_presencia(C):
@@ -2639,19 +2707,30 @@ def reenraizar_en(raiz, objetivo):
 
 
 def enraizar_para_figura(C, arbol, nivel):
-    """Raíz SÓLO gráfica: grupo externo del usuario (taxones, géneros o
-    linajes) o, por defecto, la división Scolopendridae | resto. Si no aplica,
-    se dibuja con raíz arbitraria y se declara."""
+    """Raíz SÓLO gráfica. Prioridad: (1) --grupo-externo del usuario (nombre,
+    género, linaje o fragmento de etiqueta); (2) hojas cuya etiqueta contiene
+    'Outgroup'; (3) un linaje no escolopendromorfo; (4) la división
+    Scolopendridae | resto. Si nada aplica, raíz arbitraria declarada."""
     t = copiar_arbol(arbol)
     L = nombres_hojas(t)
     def grupo_de(x):
         return {x, clave_de(C, x, "genero") if nivel == "terminal" else x.split("_")[0],
                 LINAJES_SCOLOPENDROMORPHA.get(x.split("_")[0], ""), clave_de(C, x, "linaje")}
+    O = []
     if C["grupo_externo"]:
         ge = set(s.strip() for s in C["grupo_externo"].split(",") if s.strip())
-        O = [x for x in L if grupo_de(x) & ge]
+        ge_low = {g.lower() for g in ge}
+        # coincide por nombre exacto, género, linaje o como subcadena de la etiqueta
+        O = [x for x in L if (grupo_de(x) & ge) or any(g in x.lower() for g in ge_low)]
         txt = f"grupo externo indicado por el usuario ({C['grupo_externo']})"
-    else:
+        if not O:
+            advertencia(f"--grupo-externo '{C['grupo_externo']}' no coincide con ninguna hoja de este árbol; "
+                        f"se intenta la detección automática")
+    if not O:
+        # 1) etiquetas marcadas explícitamente como grupo externo (p. ej. 'Outgroup_Rhysida')
+        O = [x for x in L if re.search(r"outgroup|grupo_?externo", x, re.I)]
+        txt = "grupo externo detectado por su etiqueta ('Outgroup')"
+    if not O:
         externos = {"Lithobiomorpha", "Scutigeromorpha", "Craterostigmomorpha", "Geophilomorpha"}
         O = [x for x in L if grupo_de(x) & externos]
         txt = "grupo externo no escolopendromorfo detectado automáticamente"
@@ -2859,9 +2938,9 @@ def fig_rogues(C):
 
 
 def etapa6_figuras(C):
-    etapa("6. Figuras (PNG 300 dpi + PDF vectorial)")
-    plt.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42, "axes.titlesize": 10})
-    for f in (fig_composicion, fig_saturacion, fig_presencia, fig_generos, fig_solapamiento,
+    etapa("6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)")
+    plt.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42, "svg.fonttype": "none", "axes.titlesize": 10})
+    for f in (fig_composicion, fig_saturacion, fig_saturacion_suavizada, fig_presencia, fig_generos, fig_solapamiento,
               fig_congruencia, fig_monofilia, fig_superarbol, fig_tanglegramas, fig_rogues):
         try:
             f(C)
