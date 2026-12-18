@@ -1,0 +1,16 @@
+Result of GMYC species delimitation
+
+	method:	single
+	likelihood of null model:	134.67
+	maximum likelihood of GMYC model:	148.4304
+	likelihood ratio:	27.52073
+	result of LR test:	4.578436e-06***
+
+	number of ML clusters:	2
+	confidence interval:	2-2
+
+	number of ML entities:	3
+	confidence interval:	3-3
+
+	threshold time:	-0.05058207
+

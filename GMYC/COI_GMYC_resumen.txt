@@ -1,0 +1,21 @@
+Result of GMYC species delimitation
+
+	method:	single
+	likelihood of null model:	2534.767
+	maximum likelihood of GMYC model:	2626.148
+	likelihood ratio:	182.7638
+	result of LR test:	0***
+
+	number of ML clusters:	22
+	confidence interval:	21-22
+
+	number of ML entities:	404
+	confidence interval:	404-406
+
+	threshold time:	-0.000320414
+
+GMYC de COI no es informativo. El umbral cae a 0.032% de la altura, es decir, prácticamente en las puntas (en 16S quedó cerca de 1%), y GMYC dio 404 especies para 431 haplotipos, casi una por haplotipo. La prueba LR sale significativa, pero sólo porque separa haplotipos casi idénticos, no porque detecte especies.
+
+Como la altura del árbol es 1, el ultramétrico ya lo hizo chronos, no mpl, así que el problema no está en ese paso. Es una limitación conocida de GMYC con muchos haplotipos por especie y muy poca divergencia entre ellos.
+
+Decisión: excluir GMYC en COI y reconciliarlo con bPTP y ASAP, que con 520 secuencias tienen buena información
