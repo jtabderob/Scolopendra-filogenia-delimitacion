@@ -1,0 +1,103 @@
+[2026-12-04 11:22:30] [INFO   ] [orquestador] Inicio del análisis filogenético comparativo e integrador
+[2026-12-04 11:22:30] [INFO   ] [orquestador] Sistema: Ubuntu 26.04.1 LTS
+[2026-12-04 11:22:30] [INFO   ] [orquestador] Salida: /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3
+[2026-12-04 11:22:30] [INFO   ] [orquestador] Gestores: conda=no | apt=sí | pip=sí
+[2026-12-04 11:22:30] [INFO   ] [orquestador] Python: /usr/bin/python3 (Python 3.14.4)
+[2026-12-04 11:22:31] [INFO   ] [orquestador] Motor escrito y validado: /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/motor_filogenetico.py
+[2026-12-04 11:22:32] [INFO   ] ==============================================================================
+[2026-12-04 11:22:32] [INFO   ] ETAPA: 0. Configuracion
+[2026-12-04 11:22:32] [INFO   ] ==============================================================================
+[2026-12-04 11:22:32] [INFO   ] [0. Configuracion] Python 3.14.4 | numpy 2.3.5 | pandas 2.3.3 | matplotlib 3.10.7+dfsg1 | scipy sí
+[2026-12-04 11:22:32] [INFO   ] [0. Configuracion] R + phangorn: disponible; IQ-TREE: iqtree2
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [INFO   ] ETAPA: 1. Curaduria taxonomica y QC pre-filogenetico
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] Mapa de taxones del usuario cargado: 752 entradas
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] DECISIÓN METODOLÓGICA: 16S: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] 16S: 149 secuencias, 149 hojas, AT=68.6%, huecos=2.4%, RCFV=0.0471
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] DECISIÓN METODOLÓGICA: 28Sa: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] 28Sa: 65 secuencias, 65 hojas, AT=30.6%, huecos=0.0%, RCFV=0.0158
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] DECISIÓN METODOLÓGICA: 28Sb: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] 28Sb: 24 secuencias, 24 hojas, AT=36.6%, huecos=0.2%, RCFV=0.0174
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] DECISIÓN METODOLÓGICA: COI: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] DECISIÓN METODOLÓGICA: COI: traducción con código genético mitocondrial de invertebrados (tabla 5); marco global del alineamiento = 3
+[2026-12-04 11:22:33] [WARNING] [1. Curaduria taxonomica y QC pre-filogenetico] ADVERTENCIA: COI: 1 secuencias con anomalías de marco/paros (candidatas a NUMT o error); se marcan pero NO se eliminan automáticamente (decisión del curador). Ver COI_marco_lectura_tabla5.tsv
+[2026-12-04 11:22:33] [INFO   ] [1. Curaduria taxonomica y QC pre-filogenetico] COI: 515 secuencias, 515 hojas, AT=65.0%, huecos=2.6%, RCFV=0.0736
+[2026-12-04 11:22:33] [WARNING] [1. Curaduria taxonomica y QC pre-filogenetico] ADVERTENCIA: Heterogeneidad composicional marcada entre marcadores (A+T: 16S=68.6%, 28Sa=30.6%, 28Sb=36.6%, COI=65.0%; rango 38.0 pp). Refuerza la decisión de NO concatenar y de comparar señales por separado (riesgo de atracción composicional en análisis combinados).
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [INFO   ] ETAPA: 2. Solapamiento de taxones y poda controlada
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [INFO   ] [2. Solapamiento de taxones y poda controlada] Unión de terminales = 752; núcleo común = 0; 16S∩28Sa=0; 16S∩28Sb=0; 16S∩COI=1; 28Sa∩28Sb=0; 28Sa∩COI=0; 28Sb∩COI=0
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto nucleo_comun: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 16S_28Sa: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 16S_28Sb: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 16S_COI: sólo 1 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 28Sa_28Sb: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 28Sa_COI: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [WARNING] [2. Solapamiento de taxones y poda controlada] ADVERTENCIA: Subconjunto 28Sb_COI: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+[2026-12-04 11:22:33] [INFO   ] [2. Solapamiento de taxones y poda controlada] Árboles podados generados: 0
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [INFO   ] ETAPA: 3. Diagnostico de congruencia topologica
+[2026-12-04 11:22:33] [INFO   ] ==============================================================================
+[2026-12-04 11:22:33] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 16S-28Sa: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:33] [WARNING] [3. Diagnostico de congruencia topologica] AUTOCORRECCIÓN: 16S-28Sa: congruencia evaluada a nivel 'especie' (n=8, 100 réplicas de representante) -> nRF medio=0.394 ± 0.131
+[2026-12-04 11:22:33] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 16S-28Sb: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:33] [WARNING] [3. Diagnostico de congruencia topologica] AUTOCORRECCIÓN: 16S-28Sb: congruencia evaluada a nivel 'especie' (n=13, 100 réplicas de representante) -> nRF medio=0.608 ± 0.027
+[2026-12-04 11:22:33] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 16S-COI: sólo 1 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] AUTOCORRECCIÓN: 16S-COI: congruencia evaluada a nivel 'especie' (n=19, 100 réplicas de representante) -> nRF medio=0.642 ± 0.096
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 28Sa-28Sb: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 28Sa-28Sb: ni a nivel de linaje hay >= 4 unidades compartidas; sólo se reportan índices de Jaccard y monofilia
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 28Sa-COI: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] AUTOCORRECCIÓN: 28Sa-COI: congruencia evaluada a nivel 'especie' (n=9, 100 réplicas de representante) -> nRF medio=0.798 ± 0.159
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: 28Sb-COI: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] AUTOCORRECCIÓN: 28Sb-COI: congruencia evaluada a nivel 'especie' (n=11, 100 réplicas de representante) -> nRF medio=0.875 ± 0.000
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: Núcleo común exacto = 0 (<4); se evalúa a nivel puente
+[2026-12-04 11:22:34] [INFO   ] [3. Diagnostico de congruencia topologica] DECISIÓN METODOLÓGICA: Inestabilidad estimada por unidad puente (fracción media de cuartetos discordantes a través de las réplicas de representante)
+[2026-12-04 11:22:34] [INFO   ] [3. Diagnostico de congruencia topologica] Monofilia aparente de géneros (no enraizada): no_evaluable=1, consistente_monofiletico=1
+[2026-12-04 11:22:34] [WARNING] [3. Diagnostico de congruencia topologica] ADVERTENCIA: Núcleo común exacto insuficiente: se omiten pruebas AU/SH
+[2026-12-04 11:22:34] [INFO   ] ==============================================================================
+[2026-12-04 11:22:34] [INFO   ] ETAPA: 4. Reconstruccion integradora (superarbol / hipotesis integradora)
+[2026-12-04 11:22:34] [INFO   ] ==============================================================================
+[2026-12-04 11:22:34] [WARNING] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] AUTOCORRECCIÓN: Solapamiento exacto insuficiente para encadenar los árboles: el superárbol se construye al nivel 'especie' (identificador puente)
+[2026-12-04 11:22:34] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] DECISIÓN METODOLÓGICA: Hipótesis integradora sobre la UNIÓN de unidades al nivel 'especie'. Se construye por representación matricial (MRP, ponderada por soporte) y NO por consenso estricto/mayoría (inválido con conjuntos de hojas distintos).
+[2026-12-04 11:22:34] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/03_congruencia_y_supertree/hipotesis_integradora_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/03_congruencia_y_supertree/hipotesis_integradora 100 12345
+[2026-12-04 11:22:52] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Consenso promedio: 50 pares de unidades sin co-muestreo imputados por camino más corto
+[2026-12-04 11:22:52] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Hipótesis integradora: 36 unidades (especie); método: MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos; resolución 0.36 (12/33 biparticiones posibles)
+[2026-12-04 11:22:52] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] MRP: longitud=82, árboles igualmente parsimoniosos=25
+[2026-12-04 11:22:52] [INFO   ] [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Sensibilidad al método de síntesis (MRP_estricto vs consenso_promedio_NJ): RF=29, nRF=0.439
+[2026-12-04 11:22:52] [INFO   ] ==============================================================================
+[2026-12-04 11:22:52] [INFO   ] ETAPA: 5. Sensibilidad y deteccion de taxones inestables
+[2026-12-04 11:22:52] [INFO   ] ==============================================================================
+[2026-12-04 11:22:52] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] DECISIÓN METODOLÓGICA: Taxón 'rogue' candidato: índice combinado (z de ΔnRF al retirarlo y z de fracción de cuartetos discordantes) >= 1.71 y efecto real (ΔnRF>0 o >20% cuartetos discordantes)
+[2026-12-04 11:22:52] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_16S_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_16S 0 12345
+[2026-12-04 11:22:54] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_28Sa_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_28Sa 0 12345
+[2026-12-04 11:22:56] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_28Sb_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_28Sb 0 12345
+[2026-12-04 11:22:57] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_COI_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/jackknife_sin_COI 0 12345
+[2026-12-04 11:22:59] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Jackknife de marcador: sin 16S -> nRF respecto a la hipótesis completa = 0.182 (n=36)
+[2026-12-04 11:22:59] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Jackknife de marcador: sin 28Sa -> nRF respecto a la hipótesis completa = 0.045 (n=36)
+[2026-12-04 11:22:59] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Jackknife de marcador: sin 28Sb -> nRF respecto a la hipótesis completa = 0.125 (n=35)
+[2026-12-04 11:22:59] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Jackknife de marcador: sin COI -> nRF respecto a la hipótesis completa = 0.125 (n=23)
+[2026-12-04 11:22:59] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Ejecutando: Rscript /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/mrp_phangorn.R /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/sin_rogues_matriz_MRP.tsv /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/00_bitacora/sin_rogues 0 12345
+[2026-12-04 11:23:00] [INFO   ] [5. Sensibilidad y deteccion de taxones inestables] Retirar 3 candidatos rogue: resolución del superárbol 0.36 -> 0.40; nRF medio entre pares nan -> nan
+[2026-12-04 11:23:00] [INFO   ] ==============================================================================
+[2026-12-04 11:23:00] [INFO   ] ETAPA: 6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)
+[2026-12-04 11:23:00] [INFO   ] ==============================================================================
+[2026-12-04 11:23:01] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F01_composicion_nucleotidica_y_huecos (.png 300 dpi, .pdf, .svg editable) lienzo 13.6x4.2 in
+[2026-12-04 11:23:05] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F02_saturacion_Ts_Tv (.png 300 dpi, .pdf, .svg editable) lienzo 12.9x7.6 in
+[2026-12-04 11:23:06] [DEBUG  ] F02b_saturacion_Ts_Tv_suavizada escala 1.0: fuera del lienzo: 'Cociente Ts/Tv: un descenso co'
+[2026-12-04 11:23:06] [WARNING] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] AUTOCORRECCIÓN: Figura F02b_saturacion_Ts_Tv_suavizada: 1 superposiciones de texto detectadas; se regenera con lienzo x1.3
+[2026-12-04 11:23:08] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F02b_saturacion_Ts_Tv_suavizada (.png 300 dpi, .pdf, .svg editable) lienzo 16.8x9.9 in
+[2026-12-04 11:23:11] [WARNING] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] AUTOCORRECCIÓN: Figura F03_presencia_ausencia_terminales: lienzo grande (8x122 in); PNG a 262 dpi (el PDF vectorial conserva resolución completa)
+[2026-12-04 11:23:23] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F03_presencia_ausencia_terminales (.png 262 dpi, .pdf, .svg editable) lienzo 8.2x121.9 in
+[2026-12-04 11:23:23] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F04_muestreo_por_genero (.png 300 dpi, .pdf, .svg editable) lienzo 5.9x2.0 in
+[2026-12-04 11:23:24] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F05_solapamiento_tipo_upset (.png 300 dpi, .pdf, .svg editable) lienzo 11.0x5.2 in
+[2026-12-04 11:23:24] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F06_congruencia_nRF_cuartetos (.png 300 dpi, .pdf, .svg editable) lienzo 11.0x6.0 in
+[2026-12-04 11:23:25] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F07_monofilia_generos (.png 300 dpi, .pdf, .svg editable) lienzo 6.7x2.1 in
+[2026-12-04 11:23:25] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F08_hipotesis_integradora_trazabilidad (.png 300 dpi, .pdf, .svg editable) lienzo 8.2x11.2 in
+[2026-12-04 11:23:26] [INFO   ] [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura guardada: F10_taxones_inestables (.png 300 dpi, .pdf, .svg editable) lienzo 5.8x7.1 in
+[2026-12-04 11:23:26] [INFO   ] ==============================================================================
+[2026-12-04 11:23:26] [INFO   ] ETAPA: 7. Resumen de hallazgos
+[2026-12-04 11:23:26] [INFO   ] ==============================================================================
+[2026-12-04 11:23:28] [INFO   ] [7. Resumen de hallazgos] Análisis completado.
+[2026-12-04 11:23:28] [INFO   ] [orquestador] Validación final: 12 árboles Newick en 03/, 10 PNG y 10 PDF en 04/, 0 archivos vacíos
+[2026-12-04 11:23:28] [INFO   ] [orquestador] Análisis completado. Resumen: /home/jvdith/GoogleDrive/POSDOC/mis_datos/resultados_filogenia_v3/05_resumen/resumen_hallazgos.txt

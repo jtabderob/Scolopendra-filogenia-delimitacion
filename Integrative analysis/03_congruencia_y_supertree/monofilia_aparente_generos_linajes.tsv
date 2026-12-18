@@ -1,0 +1,4 @@
+nivel	grupo	16S	16S_soporte	28Sa	28Sa_soporte	28Sb	28Sb_soporte	COI	COI_soporte	consistencia_entre_marcadores
+genero	Rhysida	unico_terminal	NA	ausente	NA	unico_terminal	NA	unico_terminal	NA	no_evaluable
+genero	Scolopendra	monofiletico	NA	monofiletico	NA	monofiletico	NA	monofiletico	NA	consistente_monofiletico
+linaje	Scolopendridae	monofiletico	NA	monofiletico	NA	monofiletico	NA	monofiletico	NA	consistente_monofiletico

@@ -1,0 +1,5 @@
+marcador	n_secuencias	n_hojas_arbol	longitud_alineamiento	alineado	pct_AT_media	pct_AT_sd	pct_GC_media	pct_huecos_media	RCFV	n_composicion_heterogenea	AT_3a_pos_COI	n_alertas_codificantes	soportes	umbral_soporte	indicio_saturacion	hojas_sin_secuencia	secuencias_sin_hoja
+16S	149	149	392	True	68.64	1.99	31.36	2.36	0.0471	1	NA	0	si	95.0	False	0	0
+28Sa	65	65	288	True	30.63	1.08	69.37	0.01	0.0158	0	NA	0	si	95.0	False	0	0
+28Sb	24	24	280	True	36.65	0.78	63.35	0.21	0.0174	0	NA	0	si	95.0	False	0	0
+COI	515	515	617	True	65.02	3.42	34.98	2.57	0.0736	144	81.98	1	si	95.0	False	0	0

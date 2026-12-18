@@ -1,0 +1,13 @@
+nivel	par	n_A	n_B	compartidos	jaccard
+genero	16S-28Sa	2	1	1	0.5
+genero	16S-28Sb	2	2	2	1.0
+genero	16S-COI	2	2	2	1.0
+genero	28Sa-28Sb	1	2	1	0.5
+genero	28Sa-COI	1	2	1	0.5
+genero	28Sb-COI	2	2	2	1.0
+linaje	16S-28Sa	1	1	1	1.0
+linaje	16S-28Sb	1	1	1	1.0
+linaje	16S-COI	1	1	1	1.0
+linaje	28Sa-28Sb	1	1	1	1.0
+linaje	28Sa-COI	1	1	1	1.0
+linaje	28Sb-COI	1	1	1	1.0
