@@ -1,0 +1,4 @@
+metodo_A	metodo_B	n_secuencias_comunes	indice_Rand
+bPTP	ASAP	148	0.954
+bPTP	GMYC	148	0.952
+ASAP	GMYC	148	0.906
