@@ -1,6 +1,0 @@
-par	subconjunto	nivel	n_taxones	RF	nRF	nRF_conflicto_soportado	biparticiones_A	biparticiones_B	cuartetos_concordantes	cuartetos_discordantes	cuartetos_no_resueltos	compatibilidad_cuartetos	distancia_cuartetos_norm	cuartetos_muestreados	nRF_sd	compat_sd	replicas	metodo
-16S-28Sa	par_puente	especie	8	2	0.394	0.0	5	5	62	8	0	0.746	0.1143	False	0.131	0.0996	100	identificador puente 'especie' con representante aleatorio por réplica
-16S-28Sb	par_puente	especie	13	12	0.608	0.0	10	10	473	242	0	0.655	0.3385	False	0.0271	0.022	100	identificador puente 'especie' con representante aleatorio por réplica
-16S-COI	par_puente	especie	19	16	0.6419	0.0	16	16	2996	880	0	0.7455	0.227	False	0.096	0.0379	100	identificador puente 'especie' con representante aleatorio por réplica
-28Sa-COI	par_puente	especie	9	12	0.7983	0.0	6	6	46	80	0	0.4898	0.6349	False	0.1586	0.0936	100	identificador puente 'especie' con representante aleatorio por réplica
-28Sb-COI	par_puente	especie	11	14	0.875	0.0	8	8	188	142	0	0.5624	0.4303	False	0.0	0.0255	100	identificador puente 'especie' con representante aleatorio por réplica

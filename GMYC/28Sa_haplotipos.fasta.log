@@ -1,0 +1,262 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Nov 30 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    jvdythink (AVX2, FMA3, 45 GB RAM)
+Command: iqtree2 -s 28Sa_haplotipos.fasta -m MFP -T 8 -quiet
+Seed:    699582 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 20 13:24:45 2026
+Kernel:  AVX+FMA - 8 threads (22 CPU cores detected)
+
+Reading alignment file 28Sa_haplotipos.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 47 sequences with 634 columns, 189 distinct patterns
+153 parsimony-informative, 76 singleton sites, 405 constant sites
+                                           Gap/Ambiguity  Composition  p-value
+   1  MT175740_Scolopendra_lufengia                0.00%    passed     99.63%
+   2  MT175739_Scolopendra_lufengia                0.00%    passed     99.45%
+   3  MT175738_Scolopendra_cataracta               0.16%    passed     98.09%
+   4  MT175737_Scolopendra_cataracta               0.16%    passed     98.72%
+   5  MT175735_Scolopendra_hainanum                0.16%    passed     99.90%
+   6  MT175734_Scolopendra_hainanum                0.00%    passed     99.41%
+   7  MT175733_Scolopendra_hainanum                0.00%    passed     99.71%
+   8  MT175732_Scolopendra_japonica                1.10%    passed     98.73%
+   9  MT175731_Scolopendra_japonica                0.00%    passed     98.52%
+  10  MT175730_Scolopendra_lufengia                0.00%    passed     99.28%
+  11  MT175729_Scolopendra_multidens               0.00%    passed     99.16%
+  12  MT175727_Scolopendra_multidens               0.16%    passed     99.03%
+  13  MT175726_Scolopendra_dehaani                 0.00%    passed     99.27%
+  14  MT175724_Scolopendra_subspinipes             0.16%    passed     92.39%
+  15  MT084375_Scolopendra_mutilans                0.00%    passed     99.24%
+  16  LC504111_Scolopendra_subspinipes             0.00%    passed     98.28%
+  17  LC504109_Scolopendra_subspinipes             0.00%    passed     94.56%
+  18  LC504105_Scolopendra_subspinipes             0.16%    passed     97.98%
+  19  KU512637_Scolopendra_calcarata               0.00%    passed     98.48%
+  20  KU512636_Scolopendra_calcarata               0.47%    passed     12.67%
+  21  KU512635_Scolopendra_calcarata               0.47%    passed      8.56%
+  22  KR705751_Scolopendra_subspinipes_dehaani     0.00%    passed     98.05%
+  23  KR705750_Scolopendra_subspinipes_dehaani     0.00%    passed     98.58%
+  24  KR705743_Scolopendra_subspinipes_dehaani     0.00%    passed     99.55%
+  25  KR705742_Scolopendra_dawydoffi               0.00%    passed     98.11%
+  26  KR705741_Scolopendra_subspinipes_japonica    0.00%    passed     97.54%
+  27  KR705739_Scolopendra_subspinipes_dehaani     0.00%    passed     97.98%
+  28  KR705737_Scolopendra_subspinipes_japonica    0.00%    passed     99.29%
+  29  KR705733_Scolopendra_subspinipes_japonica    0.00%    passed     98.60%
+  30  KR705728_Scolopendra_morsitans               0.00%    passed     83.19%
+  31  KR705727_Scolopendra_morsitans               0.00%    passed     85.72%
+  32  KR705723_Scolopendra_morsitans               0.00%    passed     78.98%
+  33  KR705715_Scolopendra_subspinipes_dehaani     0.00%    passed     99.27%
+  34  KR705714_Scolopendra_subspinipes_dehaani     0.16%    passed     98.02%
+  35  KR705712_Scolopendra_pinguis                 0.00%    passed     94.78%
+  36  KR705711_Scolopendra_pinguis                 0.00%    passed     89.35%
+  37  KR705710_Scolopendra_pinguis                 0.32%    passed     91.72%
+  38  KR705709_Scolopendra_pinguis                 0.00%    passed     86.02%
+  39  KR705708_Scolopendra_pinguis                 0.16%    passed     95.01%
+  40  KR705707_Scolopendra_pinguis                 0.00%    passed     89.93%
+  41  KR705706_Scolopendra_pinguis                 0.00%    passed     84.89%
+  42  KR705705_Scolopendra_pinguis                 0.00%    passed     91.67%
+  43  KR705702_Scolopendra_subspinipes_dehaani     0.00%    passed     95.52%
+  44  KR705698_Scolopendra_subspinipes             0.00%    passed     95.05%
+  45  KR705692_Scolopendra_subspinipes_dehaani     0.00%    passed     97.98%
+  46  HM137304_Scolopendra_indica                 20.98%    passed     95.43%
+  47  EU878291_Scolopendra_polymorpha             11.99%    passed     50.12%
+****  TOTAL                                        0.78%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -2854.564
+Optimal log-likelihood: -2854.500
+Rate parameters:  A-C: 0.64377  A-G: 3.04334  A-T: 2.56564  C-G: 0.21691  C-T: 6.16392  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.286  G: 0.352  T: 0.184
+Proportion of invariable sites: 0.294
+Gamma shape alpha: 0.848
+Parameters optimization took 1 rounds (0.012 sec)
+Time for fast ML tree search: 0.187 seconds
+
+NOTE: ModelFinder requires 2 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 634) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  1  GTR+F         2930.218     99  6058.436     6095.515     6499.189
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  2  GTR+F+I       2874.073     100 5948.145     5986.044     6393.350
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  3  GTR+F+G4      2854.508     100 5909.017     5946.915     6354.222
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  4  GTR+F+I+G4    2854.466     101 5910.931     5949.661     6360.588
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  5  GTR+F+R2      2847.271     101 5896.541     5935.271     6346.198
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  6  GTR+F+R3      2847.058     103 5900.116     5940.538     6358.677
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 16  SYM+G4        2879.616     97  5953.231     5988.702     6385.080
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 18  SYM+R2        2872.020     98  5940.040     5976.309     6376.341
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 29  TVM+F+G4      2863.533     99  5925.066     5962.145     6365.819
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 31  TVM+F+R2      2856.112     100 5912.224     5950.122     6357.428
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 42  TVMe+G4       2886.796     96  5965.592     6000.273     6392.988
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 44  TVMe+R2       2878.850     97  5951.700     5987.171     6383.549
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 55  TIM3+F+G4     2864.447     98  5924.893     5961.163     6361.194
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 57  TIM3+F+R2     2856.832     99  5911.664     5948.742     6352.416
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 68  TIM3e+G4      2881.964     95  5953.928     5987.832     6376.873
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 70  TIM3e+R2      2874.199     96  5940.399     5975.080     6367.795
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 81  TIM2+F+G4     2871.936     98  5939.872     5976.142     6376.173
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 83  TIM2+F+R2     2864.840     99  5927.681     5964.760     6368.434
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 94  TIM2e+G4      2888.198     95  5966.397     6000.300     6389.342
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 96  TIM2e+R2      2881.112     96  5954.225     5988.906     6381.621
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+107  TIM+F+G4      2880.727     98  5957.455     5993.724     6393.756
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+109  TIM+F+R2      2873.550     99  5945.101     5982.179     6385.853
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+120  TIMe+G4       2890.319     95  5970.637     6004.541     6393.582
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+122  TIMe+R2       2883.053     96  5958.106     5992.788     6385.503
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+133  TPM3u+F+G4    2873.806     97  5941.612     5977.082     6373.461
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+135  TPM3u+F+R2    2865.651     98  5927.303     5963.572     6363.604
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+146  TPM3+F+G4     2873.806     97  5941.612     5977.082     6373.461
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+148  TPM3+F+R2     2865.651     98  5927.303     5963.572     6363.604
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+159  TPM2u+F+G4    2880.733     97  5955.466     5990.936     6387.315
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+161  TPM2u+F+R2    2873.909     98  5943.817     5980.086     6380.118
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+172  TPM2+F+G4     2880.733     97  5955.466     5990.936     6387.315
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+174  TPM2+F+R2     2873.909     98  5943.817     5980.086     6380.118
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+185  K3Pu+F+G4     2889.767     97  5973.535     6009.005     6405.384
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+187  K3Pu+F+R2     2882.552     98  5961.105     5997.374     6397.406
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+198  K3P+G4        2897.596     94  5983.192     6016.327     6401.685
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+200  K3P+R2        2890.071     95  5970.141     6004.044     6393.086
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+211  TN+F+G4       2881.612     97  5957.224     5992.694     6389.073
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+213  TN+F+R2       2874.241     98  5944.483     5980.752     6380.784
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+224  TNe+G4        2890.334     94  5968.668     6001.803     6387.160
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+226  TNe+R2        2883.059     95  5956.118     5990.022     6379.063
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+237  HKY+F+G4      2890.734     96  5973.468     6008.150     6400.865
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+239  HKY+F+R2      2883.295     97  5960.591     5996.061     6392.440
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+250  K2P+G4        2897.614     93  5981.228     6013.605     6395.268
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+252  K2P+R2        2890.079     94  5968.157     6001.293     6386.650
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+263  F81+F+G4      3004.720     95  6199.441     6233.344     6622.385
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+265  F81+F+R2      2997.658     96  6187.317     6221.998     6614.713
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+276  JC+G4         2997.560     92  6179.120     6210.750     6588.708
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+278  JC+R2         2990.433     93  6166.867     6199.244     6580.907
+Akaike Information Criterion:           GTR+F+R2
+Corrected Akaike Information Criterion: GTR+F+R2
+Bayesian Information Criterion:         GTR+F+R2
+Best-fit model: GTR+F+R2 chosen according to BIC
+
+All model information printed to 28Sa_haplotipos.fasta.model.gz
+CPU time for ModelFinder: 4.319 seconds (0h:0m:4s)
+Wall-clock time for ModelFinder: 1.961 seconds (0h:0m:1s)
+
+NOTE: 0 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2847.271
+Optimal log-likelihood: -2847.247
+Rate parameters:  A-C: 0.62320  A-G: 3.02355  A-T: 2.51911  C-G: 0.21439  C-T: 6.13186  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.286  G: 0.352  T: 0.184
+Site proportion and rates:  (0.836,0.350) (0.164,4.313)
+Parameters optimization took 1 rounds (0.016 sec)
+Computing ML distances based on estimated model parameters... 0.009 sec
+Computing BIONJ tree...
+0.002 seconds
+Log-likelihood of BIONJ tree: -2860.805
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.135 second
+Computing log-likelihood of 98 initial trees ... 0.674 seconds
+Current best score: -2836.851
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2834.983
+Iteration 10 / LogL: -2838.126 / Time: 0h:0m:1s
+Iteration 20 / LogL: -2846.902 / Time: 0h:0m:2s
+Finish initializing candidate tree set (20)
+Current best tree score: -2834.983 / CPU time: 2.915
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 22: -2833.824
+BETTER TREE FOUND at iteration 25: -2833.821
+Iteration 30 / LogL: -2856.528 / Time: 0h:0m:4s (0h:0m:15s left)
+Iteration 40 / LogL: -2833.826 / Time: 0h:0m:6s (0h:0m:14s left)
+Iteration 50 / LogL: -2833.823 / Time: 0h:0m:8s (0h:0m:13s left)
+Iteration 60 / LogL: -2833.828 / Time: 0h:0m:10s (0h:0m:11s left)
+Iteration 70 / LogL: -2833.823 / Time: 0h:0m:12s (0h:0m:9s left)
+Iteration 80 / LogL: -2833.823 / Time: 0h:0m:14s (0h:0m:8s left)
+Iteration 90 / LogL: -2833.826 / Time: 0h:0m:15s (0h:0m:6s left)
+UPDATE BEST LOG-LIKELIHOOD: -2833.821
+Iteration 100 / LogL: -2833.825 / Time: 0h:0m:18s (0h:0m:4s left)
+Iteration 110 / LogL: -2833.823 / Time: 0h:0m:19s (0h:0m:2s left)
+Iteration 120 / LogL: -2833.823 / Time: 0h:0m:21s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 126 ITERATIONS / Time: 0h:0m:22s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2833.821
+Optimal log-likelihood: -2833.821
+Rate parameters:  A-C: 0.70623  A-G: 3.12835  A-T: 2.56280  C-G: 0.24079  C-T: 6.36574  G-T: 1.00000
+Base frequencies:  A: 0.179  C: 0.286  G: 0.352  T: 0.184
+Site proportion and rates:  (0.835,0.349) (0.165,4.292)
+Parameters optimization took 1 rounds (0.011 sec)
+BEST SCORE FOUND : -2833.821
+Total tree length: 0.940
+
+Total number of iterations: 126
+CPU time used for tree search: 21.738 sec (0h:0m:21s)
+Wall-clock time used for tree search: 22.759 sec (0h:0m:22s)
+Total CPU time used: 21.846 sec (0h:0m:21s)
+Total wall-clock time used: 22.827 sec (0h:0m:22s)
+
+Analysis results written to: 
+  IQ-TREE report:                28Sa_haplotipos.fasta.iqtree
+  Maximum-likelihood tree:       28Sa_haplotipos.fasta.treefile
+  Likelihood distances:          28Sa_haplotipos.fasta.mldist
+  Screen log file:               28Sa_haplotipos.fasta.log
+
+Date and Time: Sun Dec 20 13:25:11 2026

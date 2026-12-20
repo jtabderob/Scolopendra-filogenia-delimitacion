@@ -1,0 +1,4 @@
+Fecha: 2026-12-18
+Base: nuccore
+Consulta: Scolopendra[Organism] AND 100:30000[SLEN] AND (COI OR COX1 OR CO1 OR "cytochrome oxidase subunit I" OR "cytochrome c oxidase subunit I" OR "cytochrome oxidase subunit 1" OR "cytochrome c oxidase subunit 1" OR 16S OR rrnL OR "large subunit ribosomal RNA" OR 28S OR mitochondrion[Title] OR "mitochondrial genome"[Title])
+Registros: 1201

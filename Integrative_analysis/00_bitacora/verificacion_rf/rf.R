@@ -1,0 +1,3 @@
+suppressPackageStartupMessages(library(phangorn))
+a<-read.tree("/home/jvdith/GoogleDrive/POSDOC/Correc_dic/resultados_filogenia_v4/00_bitacora/verificacion_rf/16S_COI_A.nwk");b<-read.tree("/home/jvdith/GoogleDrive/POSDOC/Correc_dic/resultados_filogenia_v4/00_bitacora/verificacion_rf/16S_COI_B.nwk");cat("16S_COI",RF.dist(unroot(a),unroot(b)),"\n")
+a<-read.tree("/home/jvdith/GoogleDrive/POSDOC/Correc_dic/resultados_filogenia_v4/00_bitacora/verificacion_rf/28Sa_28Sb_A.nwk");b<-read.tree("/home/jvdith/GoogleDrive/POSDOC/Correc_dic/resultados_filogenia_v4/00_bitacora/verificacion_rf/28Sa_28Sb_B.nwk");cat("28Sa_28Sb",RF.dist(unroot(a),unroot(b)),"\n")

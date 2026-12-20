@@ -1,0 +1,13 @@
+par	subconjunto	nivel	n_taxones	RF	nRF	nRF_conflicto_soportado	biparticiones_A	biparticiones_B	cuartetos_concordantes	cuartetos_discordantes	cuartetos_no_resueltos	compatibilidad_cuartetos	distancia_cuartetos_norm	cuartetos_muestreados	nRF_sd	compat_sd	replicas	metodo
+16S-28Sa	par_puente	especie	13	20	0.923	0.1	10	10	349	366	0	0.5083	0.5119	False	0.0859	0.0536	100	identificador puente 'especie' con representante aleatorio por réplica
+16S-28Sb	par_puente	especie	14	18	0.8209	0.0	11	11	564	437	0	0.5728	0.4366	False	0.0271	0.0197	100	identificador puente 'especie' con representante aleatorio por réplica
+16S-COI	par_exacto	terminal	23	24	0.6	0.125	20	20	5423	3432	0	0.6124	0.3876	False	0.0	0.0	1	poda exacta de terminales
+28Sa-28Sb	par_exacto	terminal	8	4	0.4	0.0	5	5	60	10	0	0.8571	0.1429	False	0.0	0.0	1	poda exacta de terminales
+28Sa-COI	par_puente	especie	13	20	0.879	0.0	10	10	415	300	0	0.627	0.4196	False	0.1125	0.0616	100	identificador puente 'especie' con representante aleatorio por réplica
+28Sb-COI	par_puente	especie	14	16	0.8137	0.0	11	11	566	435	0	0.5463	0.4346	False	0.0198	0.0192	100	identificador puente 'especie' con representante aleatorio por réplica
+16S-28Sa	nucleo_comun_puente	especie	5	0	0.215	0.0	2	2	5	0	0	0.828	0.0	False	0.2475	0.198	100	identificador puente 'especie' con representante aleatorio por réplica
+16S-28Sb	nucleo_comun_puente	especie	5	2	0.29	0.0	2	2	3	2	0	0.768	0.4	False	0.2468	0.1974	100	identificador puente 'especie' con representante aleatorio por réplica
+16S-COI	nucleo_comun_puente	especie	5	2	0.28	0.0	2	2	3	2	0	0.776	0.4	False	0.2676	0.2141	100	identificador puente 'especie' con representante aleatorio por réplica
+28Sa-28Sb	nucleo_comun_puente	especie	5	2	0.39	0.0	2	2	3	2	0	0.688	0.4	False	0.2071	0.1657	100	identificador puente 'especie' con representante aleatorio por réplica
+28Sa-COI	nucleo_comun_puente	especie	5	2	0.225	0.0	2	2	3	2	0	0.82	0.4	False	0.2586	0.2069	100	identificador puente 'especie' con representante aleatorio por réplica
+28Sb-COI	nucleo_comun_puente	especie	5	0	0.285	0.0	2	2	5	0	0	0.772	0.0	False	0.2475	0.198	100	identificador puente 'especie' con representante aleatorio por réplica

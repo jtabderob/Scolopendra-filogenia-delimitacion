@@ -1,0 +1,18 @@
+de	a
+# --- Armonización de nombres (subespecies elevadas) ---
+S. subspinipes japonica	S. japonica
+S. subspinipes dehaani	S. dehaani
+S. subspinipes mutilans	S. mutilans
+S. subspinipes subspinipes	S. subspinipes
+# --- Reidentificación por accesión (evidencia independiente del análisis de MOTUs) ---
+# Han et al. (2018) Entomol. Res. 48: 559–566, doi:10.1111/1748-5967.12331: lote coreano de S. mutilans, tratada como especie separada de S. subspinipes; depositadas como S. subspinipes
+MG991680-MG991742	S. mutilans
+# Kang et al. (2017, no publ.) centípedo medicinal de China (少棘巨蜈蚣 = S. subspinipes mutilans en la Farmacopea china); el mismo lote deposita dehaani y multidens por separado
+KX525589-KX525618	S. mutilans
+# BLAST 4-dic-2026: 94-96 % con S. dehaani (KR705681, KX525625, MT178750...); depositadas como S. japonica (Nguyen et al. 2025, Vietnam)
+PX245700-PX245701	S. dehaani
+# Development Center of Traditional Chinese Medicine (2011), barcoding de materia médica animal; el centípedo medicinal chino (少棘巨蜈蚣) es S. subspinipes mutilans en la Farmacopea china: mismo criterio que KX525589–618
+JF700178-JF700179	S. mutilans
+# --- Opcionales (quitar el # para un análisis de sensibilidad; la evidencia es más débil o circular) ---
+# MF983674	S. dehaani	(Myanmar; sólo por caer en un MOTU de dehaani)
+# PX245705	S. dehaani	(Vietnam; sólo por caer en un MOTU de dehaani)

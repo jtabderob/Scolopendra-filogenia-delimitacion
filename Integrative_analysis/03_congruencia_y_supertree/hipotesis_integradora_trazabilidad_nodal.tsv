@@ -1,0 +1,11 @@
+clado	n_lado_menor	16S_estado	16S_soporte	28Sa_estado	28Sa_soporte	28Sb_estado	28Sb_soporte	COI_estado	COI_soporte	n_marcadores_apoyan	n_marcadores_conflicto	n_marcadores_sin_datos	bootstrap_MRP	categoria
+Rhysida_longipes,Scolopendra_afer,Scolopendra_alternans,Scolopendra_angulata,Scolopendra_canidens,Scolopendra_cretica,Scolopendra_gigantea,Scolopendra_heros,Scolopendra_oraniensis,Scolopendra_polymorpha,Scolopendra_valida,Scolopendra_viridis	12	A+	96.0	ND	NA	C	57.0	C+	95.0	1	2	1	55.0	en_conflicto
+Scolopendra_afer,Scolopendra_alternans,Scolopendra_angulata,Scolopendra_canidens,Scolopendra_cretica,Scolopendra_gigantea,Scolopendra_heros,Scolopendra_oraniensis,Scolopendra_polymorpha,Scolopendra_valida,Scolopendra_viridis	11	C	89.0	ND	NA	A	83.0	C	67.0	1	2	1	52.0	en_conflicto
+Scolopendra_canidens,Scolopendra_cretica	2	A+	100.0	ND	NA	ND	NA	A+	100.0	2	0	2	98.0	respaldo_multimarcador
+Scolopendra_polymorpha,Scolopendra_viridis	2	C	89.0	ND	NA	A	77.0	A	56.0	2	1	1	84.0	en_conflicto
+Scolopendra_alcyona,Scolopendra_cingulata,Scolopendra_dawydoffi,Scolopendra_japonica,Scolopendra_lufengia,Scolopendra_mojiangica,Scolopendra_multidens,Scolopendra_negrocapitis	8	A+	100.0	C	71.0	ND	NA	C	61.0	1	2	1	51.0	en_conflicto
+Scolopendra_alcyona,Scolopendra_cingulata,Scolopendra_mojiangica,Scolopendra_negrocapitis	4	A+	100.0	ND	NA	ND	NA	A+	98.0	2	0	2	70.0	respaldo_multimarcador
+Scolopendra_mojiangica,Scolopendra_negrocapitis	2	ND	NA	ND	NA	ND	NA	A	92.0	1	0	3	100.0	respaldo_unimarcador
+Scolopendra_laeta,Scolopendra_leki,Scolopendra_subcrustalis	3	A+	99.0	ND	NA	A	65.0	A+	100.0	3	0	1	95.0	respaldo_multimarcador
+Scolopendra_laeta,Scolopendra_subcrustalis	2	ND	NA	ND	NA	ND	NA	A+	100.0	1	0	3	89.0	respaldo_unimarcador
+Scolopendra_paradoxa,Scolopendra_spinosissima	2	ND	NA	ND	NA	ND	NA	A	86.0	1	0	3	99.0	respaldo_unimarcador

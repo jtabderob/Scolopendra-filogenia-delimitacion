@@ -1,0 +1,22 @@
+{
+  "entrada": "/home/jvdith/GoogleDrive/POSDOC/Correc_dic/entrada_integrador_v4",
+  "salida": "/home/jvdith/GoogleDrive/POSDOC/Correc_dic/resultados_filogenia_v4",
+  "marcadores": [
+    "16S",
+    "28Sa",
+    "28Sb",
+    "COI"
+  ],
+  "umbral_soporte": null,
+  "min_solap": 4,
+  "max_cuartetos": 200000,
+  "replicas_puente": 100,
+  "bootstrap_mrp": 100,
+  "mrp_soporte_min": 50.0,
+  "mrp_ponderado": true,
+  "grupo_externo": "Rhysida",
+  "iqtree_modo": "auto",
+  "hilos": 20,
+  "semilla": 12345,
+  "usar_R": true
+}

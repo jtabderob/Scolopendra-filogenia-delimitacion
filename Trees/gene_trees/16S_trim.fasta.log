@@ -1,0 +1,1062 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    vm (AVX512, FMA3, 7 GB RAM)
+Command: iqtree2 -s 16S_trim.fasta -m MFP -B 1000 -alrt 1000 -o Outgroup_Rhysida -T 2 -quiet
+Seed:    696824 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 11:12:31 2026
+Kernel:  AVX+FMA - 2 threads (2 CPU cores detected)
+
+Reading alignment file 16S_trim.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 318 sequences with 410 columns, 341 distinct patterns
+267 parsimony-informative, 44 singleton sites, 99 constant sites
+                                               Gap/Ambiguity  Composition  p-value
+   1  PX277994_Scolopendra_pinguis                     4.15%    passed     81.81%
+   2  PX277993_Scolopendra_pinguis                     0.98%    passed     77.01%
+   3  PX277992_Scolopendra_pinguis                     0.24%    passed     87.83%
+   4  PX277991_Scolopendra_pinguis                     0.24%    passed     82.89%
+   5  PX277990_Scolopendra_subspinipes                 0.73%    passed     93.68%
+   6  PX277989_Scolopendra_subspinipes                 0.24%    passed     77.14%
+   7  PX277988_Scolopendra_subspinipes                 0.49%    passed     84.26%
+   8  PX277987_Scolopendra_subspinipes                 0.24%    passed     98.22%
+   9  PX277986_Scolopendra_subspinipes                 0.49%    passed     96.40%
+  10  PX277985_Scolopendra_subspinipes                 0.49%    passed     96.49%
+  11  PX277984_Scolopendra_subspinipes                 0.49%    passed     96.42%
+  12  PX277983_Scolopendra_subspinipes                 0.24%    passed     65.17%
+  13  PX277982_Scolopendra_subspinipes                 0.24%    passed     96.40%
+  14  PX277981_Scolopendra_multidens                   0.00%    passed     80.70%
+  15  PX277980_Scolopendra_multidens                   0.00%    passed     56.61%
+  16  PX277979_Scolopendra_multidens                   0.24%    passed     53.98%
+  17  PX277978_Scolopendra_multidens                   0.00%    passed     28.84%
+  18  PX277977_Scolopendra_japonica                    0.24%    passed     99.35%
+  19  PX277976_Scolopendra_japonica                    0.00%    passed     95.79%
+  20  PX277975_Scolopendra_japonica                    0.00%    passed     95.59%
+  21  PX277974_Scolopendra_japonica                    0.00%    passed     99.08%
+  22  PX277973_Scolopendra_japonica                    0.00%    passed     41.20%
+  23  PX277972_Scolopendra_japonica                    0.00%    passed     99.57%
+  24  PX277971_Scolopendra_japonica                    0.24%    passed     96.00%
+  25  PX277970_Scolopendra_japonica                    0.00%    passed     45.48%
+  26  PX277969_Scolopendra_japonica                    0.00%    passed     41.20%
+  27  PX277968_Scolopendra_japonica                    0.00%    passed     82.04%
+  28  PX277967_Scolopendra_japonica                    0.00%    passed     51.51%
+  29  PX277966_Scolopendra_japonica                    0.49%    passed     91.57%
+  30  PX277965_Scolopendra_japonica                    0.24%    passed     89.95%
+  31  PX277964_Scolopendra_japonica                    0.00%    passed     88.49%
+  32  PX277963_Scolopendra_japonica                    0.00%    passed     75.79%
+  33  PX277962_Scolopendra_japonica                    0.00%    passed     43.68%
+  34  PX277961_Scolopendra_japonica                    0.00%    passed     41.20%
+  35  PX277960_Scolopendra_morsitans                   1.95%    passed     42.36%
+  36  PX277959_Scolopendra_morsitans                   0.00%    passed     52.11%
+  37  PX277958_Scolopendra_morsitans                   0.98%    passed     43.18%
+  38  PX277957_Scolopendra_morsitans                   0.24%    passed     23.18%
+  39  PX277956_Scolopendra_morsitans                   0.24%    passed     31.14%
+  40  PX277955_Scolopendra_morsitans                   0.24%    passed     42.61%
+  41  PX277954_Scolopendra_gracillima_sternostriata    0.49%    passed     92.10%
+  42  PX277953_Scolopendra_gracillima_sternostriata    0.49%    passed     92.10%
+  43  PX277952_Scolopendra_gracillima_sternostriata    1.71%    passed     96.01%
+  44  PX277951_Scolopendra_gracillima_sternostriata    1.46%    passed     89.13%
+  45  PX277950_Scolopendra_gracillima_sternostriata    7.07%    passed     98.97%
+  46  PX277949_Scolopendra_dawydoffi                   0.00%    passed     53.74%
+  47  PX277948_Scolopendra_dawydoffi                   0.00%    passed     74.18%
+  48  PX277947_Scolopendra_dawydoffi                   0.00%    passed     34.43%
+  49  PX277946_Scolopendra_dawydoffi                   0.00%    passed     35.10%
+  50  PX277945_Scolopendra_dawydoffi                   0.24%    passed     44.36%
+  51  PX277944_Scolopendra_dawydoffi                   0.00%    passed     81.95%
+  52  PX277943_Scolopendra_dehaani                     0.00%    passed     97.91%
+  53  PX277942_Scolopendra_dehaani                     0.00%    passed     99.36%
+  54  PX277941_Scolopendra_dehaani                     0.00%    passed     97.61%
+  55  PX277940_Scolopendra_dehaani                     0.00%    passed     99.36%
+  56  PX277939_Scolopendra_dehaani                     0.00%    passed     94.42%
+  57  PX277938_Scolopendra_dehaani                     3.90%    passed     73.41%
+  58  PX277937_Scolopendra_dehaani                     4.88%    passed     99.24%
+  59  PX277936_Scolopendra_calcarata                   2.20%    passed     38.67%
+  60  PX277935_Scolopendra_cataracta                   0.49%    passed     51.37%
+  61  PX277934_Scolopendra_calcarata                   0.49%    passed     80.48%
+  62  PX277933_Scolopendra_calcarata                   0.49%    passed     85.29%
+  63  PX277932_Scolopendra_calcarata                   0.49%    passed     99.52%
+  64  PX277931_Scolopendra_cataracta                   0.24%    passed     83.84%
+  65  PX277930_Scolopendra_cataracta                   0.00%    passed     95.44%
+  66  PX277929_Scolopendra_cataracta                   0.00%    passed     97.42%
+  67  PX277928_Scolopendra_cataracta                   0.00%    passed     97.19%
+  68  PX277927_Scolopendra_cataracta                   0.24%    passed     77.69%
+  69  PX277926_Scolopendra_cataracta                   0.49%    passed     68.13%
+  70  PX277925_Scolopendra_cataracta                   0.00%    passed     74.53%
+  71  PX277924_Scolopendra_cataracta                   0.24%    passed     86.07%
+  72  PX277923_Scolopendra_cataracta                   0.24%    passed     86.07%
+  73  PX277922_Scolopendra_cataracta                   0.24%    passed     86.07%
+  74  PX277921_Scolopendra_cataracta                   0.00%    passed     28.84%
+  75  PX277920_Scolopendra_cataracta                   0.24%    passed     68.25%
+  76  PX277919_Scolopendra_cataracta                   0.24%    passed     93.94%
+  77  PX277918_Scolopendra_cataracta                   0.24%    passed     91.01%
+  78  PX277917_Scolopendra_cataracta                   0.00%    passed     86.52%
+  79  PX277916_Scolopendra_cataracta                   0.24%    passed     79.94%
+  80  PX277915_Scolopendra_cataracta                   0.49%    passed     86.40%
+  81  OR860338_Scolopendra_mutilans                    0.00%    passed     60.77%
+  82  PP816935_Scolopendra_lufengia                    0.00%    passed     65.53%
+  83  PP856000_Scolopendra_cataracta                   0.49%    passed     56.34%
+  84  PP855999_Scolopendra_mazbii                      0.00%    passed     96.68%
+  85  PP855998_Scolopendra_calcarata                   0.00%    passed     96.96%
+  86  PP855997_Scolopendra_alcyona                     0.24%    passed     86.94%
+  87  PP855996_Scolopendra_multidens                   0.00%    passed     82.04%
+  88  PP862297_Scolopendra_morsitans                   0.00%    passed     38.92%
+  89  PP862296_Scolopendra_mazbii                      0.49%    passed     61.95%
+  90  PP862295_Scolopendra_lufengia                    0.00%    passed     76.96%
+  91  PP862294_Scolopendra_heros                       1.22%    passed     31.63%
+  92  PP862293_Scolopendra_gigantea                    0.98%    passed     53.38%
+  93  PP862292_Scolopendra_cataracta                   0.24%    passed     92.33%
+  94  PP862291_Scolopendra_angulata                    0.98%    failed      2.59%
+  95  PP862290_Scolopendra_alternans                   0.73%    passed     33.01%
+  96  ON468509_Scolopendra_japonica                    0.00%    passed     74.42%
+  97  MZ569035_Scolopendra_hainanum                    0.00%    passed     99.12%
+  98  MW810062_Scolopendra_morsitans                   0.00%    passed     45.46%
+  99  LC628723_Scolopendra_mutilans                    0.00%    passed     51.28%
+ 100  LC628722_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 101  LC628721_Scolopendra_morsitans                   4.15%    passed     33.88%
+ 102  LC628720_Scolopendra_japonica                    0.00%    passed     96.72%
+ 103  LC628719_Scolopendra_japonica                    0.00%    passed     98.20%
+ 104  LC628718_Scolopendra_japonica                    0.00%    passed     96.72%
+ 105  LC628717_Scolopendra_japonica                    0.00%    passed     98.20%
+ 106  LC628716_Scolopendra_japonica                    0.00%    passed     96.17%
+ 107  LC628715_Scolopendra_japonica                    0.00%    passed     94.38%
+ 108  LC628714_Scolopendra_japonica                    0.00%    passed     99.68%
+ 109  LC628713_Scolopendra_japonica                    0.00%    passed     99.37%
+ 110  LC628712_Scolopendra_japonica                    0.00%    passed     98.20%
+ 111  LC628711_Scolopendra_japonica                    0.00%    passed     99.42%
+ 112  LC628710_Scolopendra_mutilans                    0.00%    passed     85.57%
+ 113  LC628709_Scolopendra_morsitans                   0.00%    passed     29.26%
+ 114  LC628708_Scolopendra_mutilans                    0.00%    passed     89.71%
+ 115  LC628707_Scolopendra_morsitans                   0.00%    passed     42.13%
+ 116  LC628706_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 117  LC628705_Scolopendra_mutilans                    0.00%    passed     64.04%
+ 118  LC628704_Scolopendra_japonica                    0.00%    passed     96.21%
+ 119  LC628703_Scolopendra_japonica                    0.00%    passed     99.82%
+ 120  LC628702_Scolopendra_mutilans                    0.00%    passed     64.90%
+ 121  LC628701_Scolopendra_mutilans                    0.00%    passed     64.90%
+ 122  LC628700_Scolopendra_japonica                    0.00%    passed     99.92%
+ 123  LC628699_Scolopendra_mutilans                    0.00%    passed     60.77%
+ 124  LC628698_Scolopendra_japonica                    0.00%    passed     95.83%
+ 125  LC628697_Scolopendra_japonica                    0.00%    passed     90.33%
+ 126  LC628696_Scolopendra_mutilans                    0.00%    passed     80.36%
+ 127  LC628695_Scolopendra_japonica                    0.00%    passed     80.94%
+ 128  LC628694_Scolopendra_mutilans                    0.00%    passed     75.13%
+ 129  LC628693_Scolopendra_japonica                    0.00%    passed     99.03%
+ 130  LC628692_Scolopendra_mutilans                    0.00%    passed     55.13%
+ 131  LC628691_Scolopendra_japonica                    0.00%    passed     98.23%
+ 132  LC628690_Scolopendra_japonica                    0.00%    passed     98.63%
+ 133  LC628689_Scolopendra_mutilans                    0.00%    passed     48.60%
+ 134  LC628688_Scolopendra_japonica                    0.00%    passed     98.20%
+ 135  LC628687_Scolopendra_japonica                    0.00%    passed     98.17%
+ 136  LC628686_Scolopendra_japonica                    0.00%    passed     99.59%
+ 137  LC628685_Scolopendra_japonica                    0.00%    passed     99.59%
+ 138  LC628684_Scolopendra_mutilans                    0.00%    passed     40.01%
+ 139  MN642577_Scolopendra_subspinipes                 0.24%    passed     64.91%
+ 140  MT175979_Scolopendra_lufengia                    0.00%    passed     83.02%
+ 141  MT175978_Scolopendra_lufengia                    0.49%    passed     84.18%
+ 142  MT175977_Scolopendra_cataracta                   0.24%    passed     51.79%
+ 143  MT175976_Scolopendra_cataracta                   0.24%    passed     91.04%
+ 144  MT175975_Scolopendra_cataracta                   0.24%    passed     91.04%
+ 145  MT175974_Scolopendra_hainanum                    0.73%    passed     89.36%
+ 146  MT175973_Scolopendra_hainanum                    0.00%    passed     94.54%
+ 147  MT175972_Scolopendra_hainanum                    0.49%    passed     81.51%
+ 148  MT175971_Scolopendra_japonica                    0.00%    passed     96.65%
+ 149  MT175970_Scolopendra_japonica                    0.00%    passed     98.90%
+ 150  MT175969_Scolopendra_lufengia                    0.00%    passed     91.32%
+ 151  MT175968_Scolopendra_multidens                   5.61%    passed     77.59%
+ 152  MT175967_Scolopendra_multidens                   5.85%    passed     44.20%
+ 153  MT175966_Scolopendra_multidens                   5.61%    passed     77.59%
+ 154  MT175965_Scolopendra_dehaani                     5.61%    passed     91.56%
+ 155  MT175964_Scolopendra_dehaani                     4.88%    passed     95.46%
+ 156  MT175963_Scolopendra_subspinipes                 0.00%    passed     91.02%
+ 157  MT175377_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 158  MT084409_Scolopendra_mutilans                    0.00%    passed     44.20%
+ 159  MT084408_Scolopendra_mutilans                    0.49%    passed     72.50%
+ 160  MN317390_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 161  LC504082_Scolopendra_subspinipes                 0.00%    passed     71.29%
+ 162  LC504080_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 163  LC504079_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 164  LC504078_Scolopendra_subspinipes                 0.00%    passed     81.51%
+ 165  LC504077_Scolopendra_subspinipes                 0.00%    passed     82.51%
+ 166  MK273356_Scolopendra_hardwickei                  5.85%    passed     93.16%
+ 167  MK273341_Scolopendra_hardwickei                  5.85%    passed     89.54%
+ 168  KY947341_Scolopendra_dehaani                     0.00%    passed     99.36%
+ 169  KU512634_Scolopendra_calcarata                   2.68%    passed     92.02%
+ 170  KU512633_Scolopendra_calcarata                   1.46%    passed     72.44%
+ 171  KU512632_Scolopendra_calcarata                   2.20%    passed     77.37%
+ 172  KR705627_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 173  KR705626_Scolopendra_subspinipes_dehaani         0.00%    passed     96.87%
+ 174  KR705625_Scolopendra_subspinipes_dehaani         0.00%    passed     81.40%
+ 175  KR705624_Scolopendra_subspinipes_dehaani         0.00%    passed     99.70%
+ 176  KR705622_Scolopendra_subspinipes_dehaani         0.00%    passed     79.60%
+ 177  KR705621_Scolopendra_subspinipes_dehaani         0.00%    passed     96.68%
+ 178  KR705620_Scolopendra_subspinipes_dehaani         0.00%    passed     99.94%
+ 179  KR705619_Scolopendra_subspinipes_dehaani         0.00%    passed     94.75%
+ 180  KR705618_Scolopendra_dawydoffi                   3.66%    passed     45.31%
+ 181  KR705617_Scolopendra_subspinipes_japonica        4.63%    passed     93.59%
+ 182  KR705616_Scolopendra_subspinipes_dehaani         0.00%    passed     97.68%
+ 183  KR705615_Scolopendra_subspinipes_dehaani         0.00%    passed     95.62%
+ 184  KR705614_Scolopendra_subspinipes_dehaani         0.00%    passed     97.03%
+ 185  KR705613_Scolopendra_subspinipes_japonica        4.63%    passed     70.44%
+ 186  KR705612_Scolopendra_subspinipes_japonica        4.63%    passed     70.44%
+ 187  KR705611_Scolopendra_subspinipes_dehaani         0.00%    passed     95.59%
+ 188  KR705609_Scolopendra_subspinipes_japonica        4.63%    passed     90.03%
+ 189  KR705608_Scolopendra_subspinipes_japonica        4.63%    passed     90.03%
+ 190  KR705607_Scolopendra_subspinipes_dehaani         0.00%    passed     94.97%
+ 191  KR705606_Scolopendra_subspinipes_dehaani         0.00%    passed     91.86%
+ 192  KR705605_Scolopendra_subspinipes_dehaani         0.00%    passed     96.68%
+ 193  KR705604_Scolopendra_morsitans                   1.22%    passed     40.10%
+ 194  KR705603_Scolopendra_morsitans                   3.90%    passed     75.92%
+ 195  KR705602_Scolopendra_morsitans                   1.22%    passed     45.14%
+ 196  KR705601_Scolopendra_morsitans                   1.22%    passed     39.51%
+ 197  KR705600_Scolopendra_morsitans                   1.22%    passed     39.51%
+ 198  KR705599_Scolopendra_morsitans                   4.15%    passed     55.33%
+ 199  KR705598_Scolopendra_morsitans                   1.22%    passed     56.91%
+ 200  KR705597_Scolopendra_subspinipes_dehaani         0.00%    passed     94.80%
+ 201  KR705596_Scolopendra_subspinipes_dehaani         0.00%    passed     94.80%
+ 202  KR705595_Scolopendra_subspinipes_dehaani         0.00%    passed     94.36%
+ 203  KR705594_Scolopendra_subspinipes_dehaani         0.00%    passed     91.20%
+ 204  KR705593_Scolopendra_subspinipes_dehaani         0.00%    passed     97.49%
+ 205  KR705592_Scolopendra_dawydoffi                   3.90%    passed     65.83%
+ 206  KR705591_Scolopendra_subspinipes_dehaani         0.00%    passed     99.40%
+ 207  KR705590_Scolopendra_subspinipes_dehaani         0.00%    passed     98.65%
+ 208  KR705589_Scolopendra_subspinipes_dehaani         0.00%    passed     98.48%
+ 209  KR705588_Scolopendra_pinguis                     1.95%    passed     68.28%
+ 210  KR705587_Scolopendra_pinguis                     1.71%    passed     83.64%
+ 211  KR705586_Scolopendra_pinguis                     1.95%    passed     71.65%
+ 212  KR705585_Scolopendra_pinguis                     1.95%    passed     82.89%
+ 213  KR705584_Scolopendra_pinguis                     1.46%    passed     81.46%
+ 214  KR705583_Scolopendra_pinguis                     1.71%    passed     54.37%
+ 215  KR705582_Scolopendra_pinguis                     1.95%    passed     79.40%
+ 216  KR705581_Scolopendra_pinguis                     2.44%    passed     90.44%
+ 217  KR705580_Scolopendra_pinguis                     1.46%    passed     56.72%
+ 218  KR705579_Scolopendra_subspinipes_dehaani         0.00%    passed     95.70%
+ 219  KR705578_Scolopendra_subspinipes_dehaani         0.00%    passed     79.41%
+ 220  KR705577_Scolopendra_subspinipes_dehaani         0.00%    passed     91.45%
+ 221  KR705576_Scolopendra_subspinipes_dehaani         0.00%    passed     89.48%
+ 222  KR705575_Scolopendra_subspinipes_dehaani         0.00%    passed     96.77%
+ 223  KR705574_Scolopendra_subspinipes                 2.68%    passed     91.79%
+ 224  KR705573_Scolopendra_dawydoffi                   3.90%    passed     58.12%
+ 225  KR705572_Scolopendra_dawydoffi                   3.90%    passed     58.12%
+ 226  KR705570_Scolopendra_subspinipes_dehaani         0.00%    passed     96.49%
+ 227  KR705569_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 228  KR705568_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 229  KR705567_Scolopendra_subspinipes_dehaani         0.00%    passed     98.67%
+ 230  KR705566_Scolopendra_subspinipes_dehaani         0.00%    passed     91.45%
+ 231  KP292816_Scolopendra_morsitans                   0.00%    passed     41.74%
+ 232  KJ812066_Scolopendra_oraniensis                  1.22%    passed     93.80%
+ 233  KJ812065_Scolopendra_cingulata                   0.24%    passed     88.37%
+ 234  KJ812064_Scolopendra_cingulata                   0.00%    passed     96.03%
+ 235  KJ812063_Scolopendra_cingulata                   0.49%    passed     56.74%
+ 236  KJ812062_Scolopendra_cingulata                   7.07%    passed     66.34%
+ 237  KJ812061_Scolopendra_cingulata                   0.24%    passed     88.37%
+ 238  KJ812060_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 239  KJ812059_Scolopendra_cingulata                   0.00%    passed     84.05%
+ 240  KJ812058_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 241  KJ812057_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 242  KJ812056_Scolopendra_cingulata                   0.00%    passed     78.48%
+ 243  KJ812055_Scolopendra_cingulata                   1.22%    passed     83.80%
+ 244  KJ812054_Scolopendra_cingulata                   0.24%    passed     80.02%
+ 245  KJ812053_Scolopendra_cingulata                   0.49%    passed     82.67%
+ 246  KJ812052_Scolopendra_cingulata                   0.24%    passed     80.02%
+ 247  KJ812051_Scolopendra_cingulata                   0.49%    passed     75.13%
+ 248  KJ812050_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 249  KJ812049_Scolopendra_cingulata                   0.49%    passed     80.20%
+ 250  KJ812048_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 251  KJ812047_Scolopendra_cingulata                   5.61%    passed     84.53%
+ 252  KJ812046_Scolopendra_cingulata                   0.73%    passed     88.00%
+ 253  HQ402502_Scolopendra_subspinipes_subspinipes     4.63%    passed     95.69%
+ 254  HQ402501_Scolopendra_morsitans                   1.46%    passed     83.28%
+ 255  KF676488_Scolopendra_subspinipes_subspinipes     0.24%    passed     99.55%
+ 256  KF676487_Scolopendra_polymorpha                  0.24%    failed      0.79%
+ 257  KF676486_Scolopendra_oraniensis                  0.24%    passed     10.56%
+ 258  KF676485_Scolopendra_multidens                   0.00%    passed     92.42%
+ 259  KF676484_Scolopendra_leki                        0.49%    passed     96.99%
+ 260  KF676483_Scolopendra_laeta                       0.00%    passed     21.05%
+ 261  KF676482_Scolopendra_hardwickei                  0.49%    passed     87.73%
+ 262  KF676480_Scolopendra_canidens                    0.24%    passed     93.37%
+ 263  KF676479_Scolopendra_alternans                   0.73%    passed     27.25%
+ 264  KF676478_Scolopendra_afer                        0.24%    passed     24.18%
+ 265  JN688395_Scolopendra_canidens                   18.29%    passed     87.29%
+ 266  JN688394_Scolopendra_canidens                    0.24%    passed     60.87%
+ 267  JN688393_Scolopendra_cretica                     0.49%    passed     74.37%
+ 268  JN688392_Scolopendra_cretica                     0.49%    passed     88.41%
+ 269  JN688391_Scolopendra_cingulata                   2.20%    passed     82.13%
+ 270  JN688390_Scolopendra_cingulata                   0.00%    passed     81.84%
+ 271  JN688389_Scolopendra_cingulata                   0.24%    passed     84.90%
+ 272  JN688388_Scolopendra_cingulata                   4.63%    passed     81.12%
+ 273  JN688387_Scolopendra_cingulata                   0.00%    passed     97.32%
+ 274  JN688385_Scolopendra_cingulata                   1.95%    passed     91.89%
+ 275  JN688383_Scolopendra_cingulata                   6.59%    passed     56.00%
+ 276  JN688382_Scolopendra_cingulata                   5.37%    passed     86.19%
+ 277  JN688381_Scolopendra_cingulata                  24.88%    passed     48.62%
+ 278  JN688379_Scolopendra_cingulata                   6.10%    passed     82.28%
+ 279  JN688377_Scolopendra_cingulata                   0.24%    passed     83.19%
+ 280  JN688376_Scolopendra_cingulata                   6.59%    passed     38.57%
+ 281  JN688375_Scolopendra_cingulata                   6.59%    passed     44.30%
+ 282  JN688374_Scolopendra_cingulata                   6.59%    passed     54.68%
+ 283  JN688373_Scolopendra_cingulata                   6.59%    passed     52.13%
+ 284  JN688372_Scolopendra_cingulata                   7.32%    passed     62.93%
+ 285  JN688371_Scolopendra_cingulata                   6.59%    passed     38.57%
+ 286  JN688370_Scolopendra_cingulata                   0.00%    passed     85.89%
+ 287  JN688369_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 288  JN688368_Scolopendra_cingulata                   0.00%    passed     85.89%
+ 289  JN688367_Scolopendra_cingulata                  18.54%    passed     86.84%
+ 290  JN688366_Scolopendra_cingulata                   0.98%    passed     92.59%
+ 291  JN688365_Scolopendra_cingulata                   4.39%    passed     81.93%
+ 292  JN688364_Scolopendra_cingulata                   6.10%    passed     58.33%
+ 293  JN688363_Scolopendra_cingulata                  39.51%    passed     87.00%
+ 294  JN688362_Scolopendra_cingulata                  15.61%    passed     99.93%
+ 295  JN688361_Scolopendra_cingulata                   4.63%    passed     65.43%
+ 296  JN688360_Scolopendra_cingulata                   5.37%    passed     67.49%
+ 297  JN688359_Scolopendra_cingulata                   0.24%    passed     83.19%
+ 298  JN688358_Scolopendra_cingulata                   4.88%    passed     86.35%
+ 299  JN688357_Scolopendra_cingulata                   0.00%    passed     51.14%
+ 300  JN688356_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 301  JN688355_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 302  JN688354_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 303  JN688353_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 304  JN688352_Scolopendra_cingulata                   5.12%    passed     62.62%
+ 305  JN688351_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 306  JN688350_Scolopendra_cingulata                   4.88%    passed     76.54%
+ 307  JN688349_Scolopendra_cingulata                   0.24%    passed     84.90%
+ 308  JN688348_Scolopendra_cingulata                   0.00%    passed     87.57%
+ 309  JN003901_Scolopendra_cf_amazonica                0.98%    passed     34.67%
+ 310  JN003900_Scolopendra_cf_amazonica                0.00%    passed     34.69%
+ 311  JN003899_Scolopendra_cf_morsitans                0.00%    passed     87.71%
+ 312  JN003898_Scolopendra_cf_morsitans                0.00%    passed     26.11%
+ 313  JN003897_Scolopendra_cf_morsitans                0.00%    passed     33.36%
+ 314  JN003896_Scolopendra_cf_morsitans                0.24%    passed     61.09%
+ 315  JN003895_Scolopendra_cf_morsitans                2.68%    passed     76.76%
+ 316  HM453220_Scolopendra_cingulata_bio-material      0.00%    passed     99.56%
+ 317  DQ201425_Scolopendra_viridis                     1.95%    passed     12.19%
+ 318  Outgroup_Rhysida                                 0.49%    passed     43.65%
+****  TOTAL                                            1.35%  2 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: PX277921_Scolopendra_cataracta is identical to PX277978_Scolopendra_multidens but kept for subsequent analysis
+NOTE: PX277969_Scolopendra_japonica is identical to PX277973_Scolopendra_japonica but kept for subsequent analysis
+NOTE: PP855996_Scolopendra_multidens is identical to PX277968_Scolopendra_japonica but kept for subsequent analysis
+NOTE: PX277953_Scolopendra_gracillima_sternostriata is identical to PX277954_Scolopendra_gracillima_sternostriata but kept for subsequent analysis
+NOTE: PX277940_Scolopendra_dehaani is identical to PX277942_Scolopendra_dehaani but kept for subsequent analysis
+NOTE: PX277923_Scolopendra_cataracta is identical to PX277924_Scolopendra_cataracta but kept for subsequent analysis
+NOTE: MT175377_Scolopendra_mutilans is identical to LC628722_Scolopendra_mutilans but kept for subsequent analysis
+NOTE: LC628717_Scolopendra_japonica is identical to LC628719_Scolopendra_japonica but kept for subsequent analysis
+NOTE: LC504080_Scolopendra_subspinipes is identical to LC628706_Scolopendra_subspinipes but kept for subsequent analysis
+NOTE: LC628701_Scolopendra_mutilans is identical to LC628702_Scolopendra_mutilans but kept for subsequent analysis
+NOTE: MT175975_Scolopendra_cataracta is identical to MT175976_Scolopendra_cataracta but kept for subsequent analysis
+NOTE: MT175966_Scolopendra_multidens is identical to MT175968_Scolopendra_multidens but kept for subsequent analysis
+NOTE: KR705612_Scolopendra_subspinipes_japonica is identical to KR705613_Scolopendra_subspinipes_japonica but kept for subsequent analysis
+NOTE: KR705608_Scolopendra_subspinipes_japonica is identical to KR705609_Scolopendra_subspinipes_japonica but kept for subsequent analysis
+NOTE: KR705596_Scolopendra_subspinipes_dehaani is identical to KR705597_Scolopendra_subspinipes_dehaani but kept for subsequent analysis
+NOTE: KR705572_Scolopendra_dawydoffi is identical to KR705573_Scolopendra_dawydoffi but kept for subsequent analysis
+NOTE: KJ812057_Scolopendra_cingulata is identical to KJ812058_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: KJ812052_Scolopendra_cingulata is identical to KJ812054_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688359_Scolopendra_cingulata is identical to JN688377_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688371_Scolopendra_cingulata is identical to JN688376_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688353_Scolopendra_cingulata is identical to JN688369_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688355_Scolopendra_cingulata is identical to JN688356_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: 9 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: PX277961_Scolopendra_japonica (identical to PX277973_Scolopendra_japonica) is ignored but added at the end
+NOTE: KY947341_Scolopendra_dehaani (identical to PX277942_Scolopendra_dehaani) is ignored but added at the end
+NOTE: PX277922_Scolopendra_cataracta (identical to PX277924_Scolopendra_cataracta) is ignored but added at the end
+NOTE: MN317390_Scolopendra_mutilans (identical to LC628722_Scolopendra_mutilans) is ignored but added at the end
+NOTE: LC628712_Scolopendra_japonica (identical to LC628719_Scolopendra_japonica) is ignored but added at the end
+NOTE: LC504079_Scolopendra_subspinipes (identical to LC628706_Scolopendra_subspinipes) is ignored but added at the end
+NOTE: KJ812050_Scolopendra_cingulata (identical to KJ812058_Scolopendra_cingulata) is ignored but added at the end
+NOTE: KJ812048_Scolopendra_cingulata (identical to KJ812058_Scolopendra_cingulata) is ignored but added at the end
+NOTE: JN688354_Scolopendra_cingulata (identical to JN688356_Scolopendra_cingulata) is ignored but added at the end
+Alignment was printed to 16S_trim.fasta.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to 16S_trim.fasta.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.033 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -14928.461
+Optimal log-likelihood: -14928.274
+Rate parameters:  A-C: 0.35815  A-G: 8.51041  A-T: 2.03000  C-G: 0.55299  C-T: 4.73417  G-T: 1.00000
+Base frequencies:  A: 0.320  C: 0.106  G: 0.214  T: 0.361
+Proportion of invariable sites: 0.183
+Gamma shape alpha: 0.708
+Parameters optimization took 1 rounds (0.156 sec)
+Time for fast ML tree search: 1.516 seconds
+
+NOTE: ModelFinder requires 36 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 410) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         16905.893    623 35057.786    812561.786   37559.852
+  2  GTR+F+I       16196.414    624 33640.827    813640.827   36146.909
+  3  GTR+F+G4      14959.650    624 31167.301    811167.301   33673.383
+  4  GTR+F+I+G4    14928.261    625 31106.522    813606.522   33616.620
+  5  GTR+F+R2      15176.736    625 31603.472    814103.472   34113.571
+  6  GTR+F+R3      14969.404    627 31192.809    818704.809   33710.939
+  7  GTR+F+R4      14898.747    629 31055.494    823595.494   33581.657
+  8  GTR+F+R5      14881.419    631 31024.838    828608.838   33559.033
+  9  GTR+F+R6      14879.325    633 31024.649    833668.649   33566.877
+ 21  SYM+R5        15055.892    628 31367.784    821391.784   33889.931
+WARNING: Log-likelihood -15058.4 of SYM+R6 worse than SYM+R5 -15055.9
+ 22  SYM+R6        15058.403    630 31376.807    826436.807   33906.986
+ 34  TVM+F+R5      14911.826    630 31083.652    826143.652   33613.831
+WARNING: Log-likelihood -14915.3 of TVM+F+R6 worse than TVM+F+R5 -14911.8
+ 35  TVM+F+R6      14915.266    632 31094.531    831206.531   33632.742
+ 47  TVMe+R5       15221.886    627 31697.773    819209.773   34215.903
+ 48  TVMe+R6       15220.573    629 31699.145    824239.145   34225.308
+ 60  TIM3+F+R5     14909.090    629 31076.181    823616.181   33602.344
+ 61  TIM3+F+R6     14907.015    631 31076.029    828660.029   33610.224
+ 73  TIM3e+R5      15152.165    626 31556.330    816560.330   34070.445
+WARNING: Log-likelihood -15156 of TIM3e+R6 worse than TIM3e+R5 -15152.2
+ 74  TIM3e+R6      15156.007    628 31568.014    821592.014   34090.161
+ 86  TIM2+F+R5     14945.060    629 31148.119    823688.119   33674.282
+ 87  TIM2+F+R6     14942.907    631 31147.813    828731.813   33682.008
+ 99  TIM2e+R5      15351.138    626 31954.276    816958.276   34468.390
+100  TIM2e+R6      15348.346    628 31952.692    821976.692   34474.838
+112  TIM+F+R5      14920.863    629 31099.727    823639.727   33625.889
+113  TIM+F+R6      14918.789    631 31099.578    828683.578   33633.774
+125  TIMe+R5       15263.804    626 31779.609    816783.609   34293.723
+126  TIMe+R6       15261.689    628 31779.377    821803.377   34301.524
+138  TPM3u+F+R5    14941.351    628 31138.703    821162.703   33660.849
+139  TPM3u+F+R6    14937.112    630 31134.224    826194.224   33664.403
+151  TPM3+F+R5     14941.351    628 31138.703    821162.703   33660.849
+152  TPM3+F+R6     14937.112    630 31134.224    826194.224   33664.403
+164  TPM2u+F+R5    14969.801    628 31195.603    821219.603   33717.750
+165  TPM2u+F+R6    14963.424    630 31186.849    826246.849   33717.028
+177  TPM2+F+R5     14969.801    628 31195.603    821219.603   33717.750
+178  TPM2+F+R6     14963.424    630 31186.849    826246.849   33717.028
+190  K3Pu+F+R5     14947.027    628 31150.053    821174.053   33672.200
+WARNING: Log-likelihood -14950.1 of K3Pu+F+R6 worse than K3Pu+F+R5 -14947
+191  K3Pu+F+R6     14950.125    630 31160.249    826220.249   33690.428
+203  K3P+R5        15452.625    625 32155.250    814655.250   34665.348
+204  K3P+R6        15450.365    627 32154.730    819666.730   34672.861
+216  TN+F+R5       14964.512    628 31185.024    821209.024   33707.171
+217  TN+F+R6       14962.817    630 31185.633    826245.633   33715.812
+229  TNe+R5        15416.109    625 32082.218    814582.218   34592.316
+230  TNe+R6        15414.217    627 32082.434    819594.434   34600.564
+242  HKY+F+R5      14991.321    627 31236.642    818748.642   33754.773
+243  HKY+F+R6      14985.986    629 31229.973    823769.973   33756.136
+255  K2P+R5        15609.634    624 32467.268    812467.268   34973.350
+256  K2P+R6        15606.859    626 32465.717    817469.717   34979.832
+268  F81+F+R5      15759.108    626 32770.217    817774.217   35284.331
+269  F81+F+R6      15759.956    628 32775.912    822799.912   35298.059
+281  JC+R5         16089.079    623 33424.158    810928.158   35926.224
+282  JC+R6         16089.461    625 33428.921    815928.921   35939.020
+Akaike Information Criterion:           GTR+F+R6
+Corrected Akaike Information Criterion: JC+R5
+Bayesian Information Criterion:         GTR+F+R5
+Best-fit model: GTR+F+R5 chosen according to BIC
+
+All model information printed to 16S_trim.fasta.model.gz
+CPU time for ModelFinder: 749.566 seconds (0h:12m:29s)
+Wall-clock time for ModelFinder: 380.372 seconds (0h:6m:20s)
+Generating 1000 samples for ultrafast bootstrap (seed: 696824)...
+
+NOTE: 18 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -14881.419
+Optimal log-likelihood: -14881.313
+Rate parameters:  A-C: 0.34844  A-G: 8.19321  A-T: 1.98540  C-G: 0.55802  C-T: 4.78707  G-T: 1.00000
+Base frequencies:  A: 0.320  C: 0.106  G: 0.214  T: 0.361
+Site proportion and rates:  (0.476,0.073) (0.207,0.521) (0.181,1.685) (0.113,3.468) (0.023,7.118)
+Parameters optimization took 1 rounds (0.362 sec)
+Computing ML distances based on estimated model parameters... 0.998 sec
+Computing BIONJ tree...
+0.041 seconds
+Log-likelihood of BIONJ tree: -15082.414
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2.963 second
+Computing log-likelihood of 98 initial trees ... 2.939 seconds
+Current best score: -14881.313
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -14876.748
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -14874.201
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 5: -14867.747
+Iteration 10 / LogL: -14878.985 / Time: 0h:0m:26s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 18: -14865.499
+Iteration 20 / LogL: -14897.790 / Time: 0h:0m:43s
+Finish initializing candidate tree set (20)
+Current best tree score: -14865.499 / CPU time: 42.689
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 21: -14859.442
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 26: -14856.440
+Iteration 30 / LogL: -14862.031 / Time: 0h:0m:59s (0h:3m:16s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -14848.534
+Iteration 40 / LogL: -14854.025 / Time: 0h:1m:12s (0h:2m:51s left)
+Iteration 50 / LogL: -14858.666 / Time: 0h:1m:25s (0h:2m:22s left)
+Log-likelihood cutoff on original alignment: -14924.416
+Iteration 60 / LogL: -14867.434 / Time: 0h:1m:38s (0h:1m:59s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 67: -14847.432
+Iteration 70 / LogL: -14851.003 / Time: 0h:1m:51s (0h:2m:36s left)
+Iteration 80 / LogL: -14851.388 / Time: 0h:2m:4s (0h:2m:16s left)
+Iteration 90 / LogL: -14849.763 / Time: 0h:2m:16s (0h:1m:58s left)
+Iteration 100 / LogL: -14861.316 / Time: 0h:2m:29s (0h:1m:40s left)
+Log-likelihood cutoff on original alignment: -14924.416
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.991
+Iteration 110 / LogL: -14854.441 / Time: 0h:2m:43s (0h:2m:14s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 115: -14845.310
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 116: -14844.892
+Iteration 120 / LogL: -14847.001 / Time: 0h:2m:55s (0h:2m:21s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 124: -14844.551
+Iteration 130 / LogL: -14854.065 / Time: 0h:3m:6s (0h:2m:15s left)
+Iteration 140 / LogL: -14872.387 / Time: 0h:3m:18s (0h:2m:0s left)
+
+******************************************************
+CHECKPOINT: Resuming analysis from 16S_trim.fasta.ckp.gz
+
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    vm (AVX512, FMA3, 7 GB RAM)
+Command: iqtree2 -s 16S_trim.fasta -m MFP -B 1000 -alrt 1000 -o Outgroup_Rhysida -T 2 -quiet
+Seed:    625164 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 11:22:21 2026
+Kernel:  AVX+FMA - 2 threads (2 CPU cores detected)
+
+Reading alignment file 16S_trim.fasta ... Fasta format detected
+Alignment most likely contains DNA/RNA sequences
+Alignment has 318 sequences with 410 columns, 341 distinct patterns
+267 parsimony-informative, 44 singleton sites, 99 constant sites
+                                               Gap/Ambiguity  Composition  p-value
+   1  PX277994_Scolopendra_pinguis                     4.15%    passed     81.81%
+   2  PX277993_Scolopendra_pinguis                     0.98%    passed     77.01%
+   3  PX277992_Scolopendra_pinguis                     0.24%    passed     87.83%
+   4  PX277991_Scolopendra_pinguis                     0.24%    passed     82.89%
+   5  PX277990_Scolopendra_subspinipes                 0.73%    passed     93.68%
+   6  PX277989_Scolopendra_subspinipes                 0.24%    passed     77.14%
+   7  PX277988_Scolopendra_subspinipes                 0.49%    passed     84.26%
+   8  PX277987_Scolopendra_subspinipes                 0.24%    passed     98.22%
+   9  PX277986_Scolopendra_subspinipes                 0.49%    passed     96.40%
+  10  PX277985_Scolopendra_subspinipes                 0.49%    passed     96.49%
+  11  PX277984_Scolopendra_subspinipes                 0.49%    passed     96.42%
+  12  PX277983_Scolopendra_subspinipes                 0.24%    passed     65.17%
+  13  PX277982_Scolopendra_subspinipes                 0.24%    passed     96.40%
+  14  PX277981_Scolopendra_multidens                   0.00%    passed     80.70%
+  15  PX277980_Scolopendra_multidens                   0.00%    passed     56.61%
+  16  PX277979_Scolopendra_multidens                   0.24%    passed     53.98%
+  17  PX277978_Scolopendra_multidens                   0.00%    passed     28.84%
+  18  PX277977_Scolopendra_japonica                    0.24%    passed     99.35%
+  19  PX277976_Scolopendra_japonica                    0.00%    passed     95.79%
+  20  PX277975_Scolopendra_japonica                    0.00%    passed     95.59%
+  21  PX277974_Scolopendra_japonica                    0.00%    passed     99.08%
+  22  PX277973_Scolopendra_japonica                    0.00%    passed     41.20%
+  23  PX277972_Scolopendra_japonica                    0.00%    passed     99.57%
+  24  PX277971_Scolopendra_japonica                    0.24%    passed     96.00%
+  25  PX277970_Scolopendra_japonica                    0.00%    passed     45.48%
+  26  PX277969_Scolopendra_japonica                    0.00%    passed     41.20%
+  27  PX277968_Scolopendra_japonica                    0.00%    passed     82.04%
+  28  PX277967_Scolopendra_japonica                    0.00%    passed     51.51%
+  29  PX277966_Scolopendra_japonica                    0.49%    passed     91.57%
+  30  PX277965_Scolopendra_japonica                    0.24%    passed     89.95%
+  31  PX277964_Scolopendra_japonica                    0.00%    passed     88.49%
+  32  PX277963_Scolopendra_japonica                    0.00%    passed     75.79%
+  33  PX277962_Scolopendra_japonica                    0.00%    passed     43.68%
+  34  PX277961_Scolopendra_japonica                    0.00%    passed     41.20%
+  35  PX277960_Scolopendra_morsitans                   1.95%    passed     42.36%
+  36  PX277959_Scolopendra_morsitans                   0.00%    passed     52.11%
+  37  PX277958_Scolopendra_morsitans                   0.98%    passed     43.18%
+  38  PX277957_Scolopendra_morsitans                   0.24%    passed     23.18%
+  39  PX277956_Scolopendra_morsitans                   0.24%    passed     31.14%
+  40  PX277955_Scolopendra_morsitans                   0.24%    passed     42.61%
+  41  PX277954_Scolopendra_gracillima_sternostriata    0.49%    passed     92.10%
+  42  PX277953_Scolopendra_gracillima_sternostriata    0.49%    passed     92.10%
+  43  PX277952_Scolopendra_gracillima_sternostriata    1.71%    passed     96.01%
+  44  PX277951_Scolopendra_gracillima_sternostriata    1.46%    passed     89.13%
+  45  PX277950_Scolopendra_gracillima_sternostriata    7.07%    passed     98.97%
+  46  PX277949_Scolopendra_dawydoffi                   0.00%    passed     53.74%
+  47  PX277948_Scolopendra_dawydoffi                   0.00%    passed     74.18%
+  48  PX277947_Scolopendra_dawydoffi                   0.00%    passed     34.43%
+  49  PX277946_Scolopendra_dawydoffi                   0.00%    passed     35.10%
+  50  PX277945_Scolopendra_dawydoffi                   0.24%    passed     44.36%
+  51  PX277944_Scolopendra_dawydoffi                   0.00%    passed     81.95%
+  52  PX277943_Scolopendra_dehaani                     0.00%    passed     97.91%
+  53  PX277942_Scolopendra_dehaani                     0.00%    passed     99.36%
+  54  PX277941_Scolopendra_dehaani                     0.00%    passed     97.61%
+  55  PX277940_Scolopendra_dehaani                     0.00%    passed     99.36%
+  56  PX277939_Scolopendra_dehaani                     0.00%    passed     94.42%
+  57  PX277938_Scolopendra_dehaani                     3.90%    passed     73.41%
+  58  PX277937_Scolopendra_dehaani                     4.88%    passed     99.24%
+  59  PX277936_Scolopendra_calcarata                   2.20%    passed     38.67%
+  60  PX277935_Scolopendra_cataracta                   0.49%    passed     51.37%
+  61  PX277934_Scolopendra_calcarata                   0.49%    passed     80.48%
+  62  PX277933_Scolopendra_calcarata                   0.49%    passed     85.29%
+  63  PX277932_Scolopendra_calcarata                   0.49%    passed     99.52%
+  64  PX277931_Scolopendra_cataracta                   0.24%    passed     83.84%
+  65  PX277930_Scolopendra_cataracta                   0.00%    passed     95.44%
+  66  PX277929_Scolopendra_cataracta                   0.00%    passed     97.42%
+  67  PX277928_Scolopendra_cataracta                   0.00%    passed     97.19%
+  68  PX277927_Scolopendra_cataracta                   0.24%    passed     77.69%
+  69  PX277926_Scolopendra_cataracta                   0.49%    passed     68.13%
+  70  PX277925_Scolopendra_cataracta                   0.00%    passed     74.53%
+  71  PX277924_Scolopendra_cataracta                   0.24%    passed     86.07%
+  72  PX277923_Scolopendra_cataracta                   0.24%    passed     86.07%
+  73  PX277922_Scolopendra_cataracta                   0.24%    passed     86.07%
+  74  PX277921_Scolopendra_cataracta                   0.00%    passed     28.84%
+  75  PX277920_Scolopendra_cataracta                   0.24%    passed     68.25%
+  76  PX277919_Scolopendra_cataracta                   0.24%    passed     93.94%
+  77  PX277918_Scolopendra_cataracta                   0.24%    passed     91.01%
+  78  PX277917_Scolopendra_cataracta                   0.00%    passed     86.52%
+  79  PX277916_Scolopendra_cataracta                   0.24%    passed     79.94%
+  80  PX277915_Scolopendra_cataracta                   0.49%    passed     86.40%
+  81  OR860338_Scolopendra_mutilans                    0.00%    passed     60.77%
+  82  PP816935_Scolopendra_lufengia                    0.00%    passed     65.53%
+  83  PP856000_Scolopendra_cataracta                   0.49%    passed     56.34%
+  84  PP855999_Scolopendra_mazbii                      0.00%    passed     96.68%
+  85  PP855998_Scolopendra_calcarata                   0.00%    passed     96.96%
+  86  PP855997_Scolopendra_alcyona                     0.24%    passed     86.94%
+  87  PP855996_Scolopendra_multidens                   0.00%    passed     82.04%
+  88  PP862297_Scolopendra_morsitans                   0.00%    passed     38.92%
+  89  PP862296_Scolopendra_mazbii                      0.49%    passed     61.95%
+  90  PP862295_Scolopendra_lufengia                    0.00%    passed     76.96%
+  91  PP862294_Scolopendra_heros                       1.22%    passed     31.63%
+  92  PP862293_Scolopendra_gigantea                    0.98%    passed     53.38%
+  93  PP862292_Scolopendra_cataracta                   0.24%    passed     92.33%
+  94  PP862291_Scolopendra_angulata                    0.98%    failed      2.59%
+  95  PP862290_Scolopendra_alternans                   0.73%    passed     33.01%
+  96  ON468509_Scolopendra_japonica                    0.00%    passed     74.42%
+  97  MZ569035_Scolopendra_hainanum                    0.00%    passed     99.12%
+  98  MW810062_Scolopendra_morsitans                   0.00%    passed     45.46%
+  99  LC628723_Scolopendra_mutilans                    0.00%    passed     51.28%
+ 100  LC628722_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 101  LC628721_Scolopendra_morsitans                   4.15%    passed     33.88%
+ 102  LC628720_Scolopendra_japonica                    0.00%    passed     96.72%
+ 103  LC628719_Scolopendra_japonica                    0.00%    passed     98.20%
+ 104  LC628718_Scolopendra_japonica                    0.00%    passed     96.72%
+ 105  LC628717_Scolopendra_japonica                    0.00%    passed     98.20%
+ 106  LC628716_Scolopendra_japonica                    0.00%    passed     96.17%
+ 107  LC628715_Scolopendra_japonica                    0.00%    passed     94.38%
+ 108  LC628714_Scolopendra_japonica                    0.00%    passed     99.68%
+ 109  LC628713_Scolopendra_japonica                    0.00%    passed     99.37%
+ 110  LC628712_Scolopendra_japonica                    0.00%    passed     98.20%
+ 111  LC628711_Scolopendra_japonica                    0.00%    passed     99.42%
+ 112  LC628710_Scolopendra_mutilans                    0.00%    passed     85.57%
+ 113  LC628709_Scolopendra_morsitans                   0.00%    passed     29.26%
+ 114  LC628708_Scolopendra_mutilans                    0.00%    passed     89.71%
+ 115  LC628707_Scolopendra_morsitans                   0.00%    passed     42.13%
+ 116  LC628706_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 117  LC628705_Scolopendra_mutilans                    0.00%    passed     64.04%
+ 118  LC628704_Scolopendra_japonica                    0.00%    passed     96.21%
+ 119  LC628703_Scolopendra_japonica                    0.00%    passed     99.82%
+ 120  LC628702_Scolopendra_mutilans                    0.00%    passed     64.90%
+ 121  LC628701_Scolopendra_mutilans                    0.00%    passed     64.90%
+ 122  LC628700_Scolopendra_japonica                    0.00%    passed     99.92%
+ 123  LC628699_Scolopendra_mutilans                    0.00%    passed     60.77%
+ 124  LC628698_Scolopendra_japonica                    0.00%    passed     95.83%
+ 125  LC628697_Scolopendra_japonica                    0.00%    passed     90.33%
+ 126  LC628696_Scolopendra_mutilans                    0.00%    passed     80.36%
+ 127  LC628695_Scolopendra_japonica                    0.00%    passed     80.94%
+ 128  LC628694_Scolopendra_mutilans                    0.00%    passed     75.13%
+ 129  LC628693_Scolopendra_japonica                    0.00%    passed     99.03%
+ 130  LC628692_Scolopendra_mutilans                    0.00%    passed     55.13%
+ 131  LC628691_Scolopendra_japonica                    0.00%    passed     98.23%
+ 132  LC628690_Scolopendra_japonica                    0.00%    passed     98.63%
+ 133  LC628689_Scolopendra_mutilans                    0.00%    passed     48.60%
+ 134  LC628688_Scolopendra_japonica                    0.00%    passed     98.20%
+ 135  LC628687_Scolopendra_japonica                    0.00%    passed     98.17%
+ 136  LC628686_Scolopendra_japonica                    0.00%    passed     99.59%
+ 137  LC628685_Scolopendra_japonica                    0.00%    passed     99.59%
+ 138  LC628684_Scolopendra_mutilans                    0.00%    passed     40.01%
+ 139  MN642577_Scolopendra_subspinipes                 0.24%    passed     64.91%
+ 140  MT175979_Scolopendra_lufengia                    0.00%    passed     83.02%
+ 141  MT175978_Scolopendra_lufengia                    0.49%    passed     84.18%
+ 142  MT175977_Scolopendra_cataracta                   0.24%    passed     51.79%
+ 143  MT175976_Scolopendra_cataracta                   0.24%    passed     91.04%
+ 144  MT175975_Scolopendra_cataracta                   0.24%    passed     91.04%
+ 145  MT175974_Scolopendra_hainanum                    0.73%    passed     89.36%
+ 146  MT175973_Scolopendra_hainanum                    0.00%    passed     94.54%
+ 147  MT175972_Scolopendra_hainanum                    0.49%    passed     81.51%
+ 148  MT175971_Scolopendra_japonica                    0.00%    passed     96.65%
+ 149  MT175970_Scolopendra_japonica                    0.00%    passed     98.90%
+ 150  MT175969_Scolopendra_lufengia                    0.00%    passed     91.32%
+ 151  MT175968_Scolopendra_multidens                   5.61%    passed     77.59%
+ 152  MT175967_Scolopendra_multidens                   5.85%    passed     44.20%
+ 153  MT175966_Scolopendra_multidens                   5.61%    passed     77.59%
+ 154  MT175965_Scolopendra_dehaani                     5.61%    passed     91.56%
+ 155  MT175964_Scolopendra_dehaani                     4.88%    passed     95.46%
+ 156  MT175963_Scolopendra_subspinipes                 0.00%    passed     91.02%
+ 157  MT175377_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 158  MT084409_Scolopendra_mutilans                    0.00%    passed     44.20%
+ 159  MT084408_Scolopendra_mutilans                    0.49%    passed     72.50%
+ 160  MN317390_Scolopendra_mutilans                    0.00%    passed     53.75%
+ 161  LC504082_Scolopendra_subspinipes                 0.00%    passed     71.29%
+ 162  LC504080_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 163  LC504079_Scolopendra_subspinipes                 0.00%    passed     86.48%
+ 164  LC504078_Scolopendra_subspinipes                 0.00%    passed     81.51%
+ 165  LC504077_Scolopendra_subspinipes                 0.00%    passed     82.51%
+ 166  MK273356_Scolopendra_hardwickei                  5.85%    passed     93.16%
+ 167  MK273341_Scolopendra_hardwickei                  5.85%    passed     89.54%
+ 168  KY947341_Scolopendra_dehaani                     0.00%    passed     99.36%
+ 169  KU512634_Scolopendra_calcarata                   2.68%    passed     92.02%
+ 170  KU512633_Scolopendra_calcarata                   1.46%    passed     72.44%
+ 171  KU512632_Scolopendra_calcarata                   2.20%    passed     77.37%
+ 172  KR705627_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 173  KR705626_Scolopendra_subspinipes_dehaani         0.00%    passed     96.87%
+ 174  KR705625_Scolopendra_subspinipes_dehaani         0.00%    passed     81.40%
+ 175  KR705624_Scolopendra_subspinipes_dehaani         0.00%    passed     99.70%
+ 176  KR705622_Scolopendra_subspinipes_dehaani         0.00%    passed     79.60%
+ 177  KR705621_Scolopendra_subspinipes_dehaani         0.00%    passed     96.68%
+ 178  KR705620_Scolopendra_subspinipes_dehaani         0.00%    passed     99.94%
+ 179  KR705619_Scolopendra_subspinipes_dehaani         0.00%    passed     94.75%
+ 180  KR705618_Scolopendra_dawydoffi                   3.66%    passed     45.31%
+ 181  KR705617_Scolopendra_subspinipes_japonica        4.63%    passed     93.59%
+ 182  KR705616_Scolopendra_subspinipes_dehaani         0.00%    passed     97.68%
+ 183  KR705615_Scolopendra_subspinipes_dehaani         0.00%    passed     95.62%
+ 184  KR705614_Scolopendra_subspinipes_dehaani         0.00%    passed     97.03%
+ 185  KR705613_Scolopendra_subspinipes_japonica        4.63%    passed     70.44%
+ 186  KR705612_Scolopendra_subspinipes_japonica        4.63%    passed     70.44%
+ 187  KR705611_Scolopendra_subspinipes_dehaani         0.00%    passed     95.59%
+ 188  KR705609_Scolopendra_subspinipes_japonica        4.63%    passed     90.03%
+ 189  KR705608_Scolopendra_subspinipes_japonica        4.63%    passed     90.03%
+ 190  KR705607_Scolopendra_subspinipes_dehaani         0.00%    passed     94.97%
+ 191  KR705606_Scolopendra_subspinipes_dehaani         0.00%    passed     91.86%
+ 192  KR705605_Scolopendra_subspinipes_dehaani         0.00%    passed     96.68%
+ 193  KR705604_Scolopendra_morsitans                   1.22%    passed     40.10%
+ 194  KR705603_Scolopendra_morsitans                   3.90%    passed     75.92%
+ 195  KR705602_Scolopendra_morsitans                   1.22%    passed     45.14%
+ 196  KR705601_Scolopendra_morsitans                   1.22%    passed     39.51%
+ 197  KR705600_Scolopendra_morsitans                   1.22%    passed     39.51%
+ 198  KR705599_Scolopendra_morsitans                   4.15%    passed     55.33%
+ 199  KR705598_Scolopendra_morsitans                   1.22%    passed     56.91%
+ 200  KR705597_Scolopendra_subspinipes_dehaani         0.00%    passed     94.80%
+ 201  KR705596_Scolopendra_subspinipes_dehaani         0.00%    passed     94.80%
+ 202  KR705595_Scolopendra_subspinipes_dehaani         0.00%    passed     94.36%
+ 203  KR705594_Scolopendra_subspinipes_dehaani         0.00%    passed     91.20%
+ 204  KR705593_Scolopendra_subspinipes_dehaani         0.00%    passed     97.49%
+ 205  KR705592_Scolopendra_dawydoffi                   3.90%    passed     65.83%
+ 206  KR705591_Scolopendra_subspinipes_dehaani         0.00%    passed     99.40%
+ 207  KR705590_Scolopendra_subspinipes_dehaani         0.00%    passed     98.65%
+ 208  KR705589_Scolopendra_subspinipes_dehaani         0.00%    passed     98.48%
+ 209  KR705588_Scolopendra_pinguis                     1.95%    passed     68.28%
+ 210  KR705587_Scolopendra_pinguis                     1.71%    passed     83.64%
+ 211  KR705586_Scolopendra_pinguis                     1.95%    passed     71.65%
+ 212  KR705585_Scolopendra_pinguis                     1.95%    passed     82.89%
+ 213  KR705584_Scolopendra_pinguis                     1.46%    passed     81.46%
+ 214  KR705583_Scolopendra_pinguis                     1.71%    passed     54.37%
+ 215  KR705582_Scolopendra_pinguis                     1.95%    passed     79.40%
+ 216  KR705581_Scolopendra_pinguis                     2.44%    passed     90.44%
+ 217  KR705580_Scolopendra_pinguis                     1.46%    passed     56.72%
+ 218  KR705579_Scolopendra_subspinipes_dehaani         0.00%    passed     95.70%
+ 219  KR705578_Scolopendra_subspinipes_dehaani         0.00%    passed     79.41%
+ 220  KR705577_Scolopendra_subspinipes_dehaani         0.00%    passed     91.45%
+ 221  KR705576_Scolopendra_subspinipes_dehaani         0.00%    passed     89.48%
+ 222  KR705575_Scolopendra_subspinipes_dehaani         0.00%    passed     96.77%
+ 223  KR705574_Scolopendra_subspinipes                 2.68%    passed     91.79%
+ 224  KR705573_Scolopendra_dawydoffi                   3.90%    passed     58.12%
+ 225  KR705572_Scolopendra_dawydoffi                   3.90%    passed     58.12%
+ 226  KR705570_Scolopendra_subspinipes_dehaani         0.00%    passed     96.49%
+ 227  KR705569_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 228  KR705568_Scolopendra_subspinipes_dehaani         0.00%    passed     98.16%
+ 229  KR705567_Scolopendra_subspinipes_dehaani         0.00%    passed     98.67%
+ 230  KR705566_Scolopendra_subspinipes_dehaani         0.00%    passed     91.45%
+ 231  KP292816_Scolopendra_morsitans                   0.00%    passed     41.74%
+ 232  KJ812066_Scolopendra_oraniensis                  1.22%    passed     93.80%
+ 233  KJ812065_Scolopendra_cingulata                   0.24%    passed     88.37%
+ 234  KJ812064_Scolopendra_cingulata                   0.00%    passed     96.03%
+ 235  KJ812063_Scolopendra_cingulata                   0.49%    passed     56.74%
+ 236  KJ812062_Scolopendra_cingulata                   7.07%    passed     66.34%
+ 237  KJ812061_Scolopendra_cingulata                   0.24%    passed     88.37%
+ 238  KJ812060_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 239  KJ812059_Scolopendra_cingulata                   0.00%    passed     84.05%
+ 240  KJ812058_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 241  KJ812057_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 242  KJ812056_Scolopendra_cingulata                   0.00%    passed     78.48%
+ 243  KJ812055_Scolopendra_cingulata                   1.22%    passed     83.80%
+ 244  KJ812054_Scolopendra_cingulata                   0.24%    passed     80.02%
+ 245  KJ812053_Scolopendra_cingulata                   0.49%    passed     82.67%
+ 246  KJ812052_Scolopendra_cingulata                   0.24%    passed     80.02%
+ 247  KJ812051_Scolopendra_cingulata                   0.49%    passed     75.13%
+ 248  KJ812050_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 249  KJ812049_Scolopendra_cingulata                   0.49%    passed     80.20%
+ 250  KJ812048_Scolopendra_cingulata                   0.00%    passed     82.01%
+ 251  KJ812047_Scolopendra_cingulata                   5.61%    passed     84.53%
+ 252  KJ812046_Scolopendra_cingulata                   0.73%    passed     88.00%
+ 253  HQ402502_Scolopendra_subspinipes_subspinipes     4.63%    passed     95.69%
+ 254  HQ402501_Scolopendra_morsitans                   1.46%    passed     83.28%
+ 255  KF676488_Scolopendra_subspinipes_subspinipes     0.24%    passed     99.55%
+ 256  KF676487_Scolopendra_polymorpha                  0.24%    failed      0.79%
+ 257  KF676486_Scolopendra_oraniensis                  0.24%    passed     10.56%
+ 258  KF676485_Scolopendra_multidens                   0.00%    passed     92.42%
+ 259  KF676484_Scolopendra_leki                        0.49%    passed     96.99%
+ 260  KF676483_Scolopendra_laeta                       0.00%    passed     21.05%
+ 261  KF676482_Scolopendra_hardwickei                  0.49%    passed     87.73%
+ 262  KF676480_Scolopendra_canidens                    0.24%    passed     93.37%
+ 263  KF676479_Scolopendra_alternans                   0.73%    passed     27.25%
+ 264  KF676478_Scolopendra_afer                        0.24%    passed     24.18%
+ 265  JN688395_Scolopendra_canidens                   18.29%    passed     87.29%
+ 266  JN688394_Scolopendra_canidens                    0.24%    passed     60.87%
+ 267  JN688393_Scolopendra_cretica                     0.49%    passed     74.37%
+ 268  JN688392_Scolopendra_cretica                     0.49%    passed     88.41%
+ 269  JN688391_Scolopendra_cingulata                   2.20%    passed     82.13%
+ 270  JN688390_Scolopendra_cingulata                   0.00%    passed     81.84%
+ 271  JN688389_Scolopendra_cingulata                   0.24%    passed     84.90%
+ 272  JN688388_Scolopendra_cingulata                   4.63%    passed     81.12%
+ 273  JN688387_Scolopendra_cingulata                   0.00%    passed     97.32%
+ 274  JN688385_Scolopendra_cingulata                   1.95%    passed     91.89%
+ 275  JN688383_Scolopendra_cingulata                   6.59%    passed     56.00%
+ 276  JN688382_Scolopendra_cingulata                   5.37%    passed     86.19%
+ 277  JN688381_Scolopendra_cingulata                  24.88%    passed     48.62%
+ 278  JN688379_Scolopendra_cingulata                   6.10%    passed     82.28%
+ 279  JN688377_Scolopendra_cingulata                   0.24%    passed     83.19%
+ 280  JN688376_Scolopendra_cingulata                   6.59%    passed     38.57%
+ 281  JN688375_Scolopendra_cingulata                   6.59%    passed     44.30%
+ 282  JN688374_Scolopendra_cingulata                   6.59%    passed     54.68%
+ 283  JN688373_Scolopendra_cingulata                   6.59%    passed     52.13%
+ 284  JN688372_Scolopendra_cingulata                   7.32%    passed     62.93%
+ 285  JN688371_Scolopendra_cingulata                   6.59%    passed     38.57%
+ 286  JN688370_Scolopendra_cingulata                   0.00%    passed     85.89%
+ 287  JN688369_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 288  JN688368_Scolopendra_cingulata                   0.00%    passed     85.89%
+ 289  JN688367_Scolopendra_cingulata                  18.54%    passed     86.84%
+ 290  JN688366_Scolopendra_cingulata                   0.98%    passed     92.59%
+ 291  JN688365_Scolopendra_cingulata                   4.39%    passed     81.93%
+ 292  JN688364_Scolopendra_cingulata                   6.10%    passed     58.33%
+ 293  JN688363_Scolopendra_cingulata                  39.51%    passed     87.00%
+ 294  JN688362_Scolopendra_cingulata                  15.61%    passed     99.93%
+ 295  JN688361_Scolopendra_cingulata                   4.63%    passed     65.43%
+ 296  JN688360_Scolopendra_cingulata                   5.37%    passed     67.49%
+ 297  JN688359_Scolopendra_cingulata                   0.24%    passed     83.19%
+ 298  JN688358_Scolopendra_cingulata                   4.88%    passed     86.35%
+ 299  JN688357_Scolopendra_cingulata                   0.00%    passed     51.14%
+ 300  JN688356_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 301  JN688355_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 302  JN688354_Scolopendra_cingulata                   0.00%    passed     89.18%
+ 303  JN688353_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 304  JN688352_Scolopendra_cingulata                   5.12%    passed     62.62%
+ 305  JN688351_Scolopendra_cingulata                   0.00%    passed     90.59%
+ 306  JN688350_Scolopendra_cingulata                   4.88%    passed     76.54%
+ 307  JN688349_Scolopendra_cingulata                   0.24%    passed     84.90%
+ 308  JN688348_Scolopendra_cingulata                   0.00%    passed     87.57%
+ 309  JN003901_Scolopendra_cf_amazonica                0.98%    passed     34.67%
+ 310  JN003900_Scolopendra_cf_amazonica                0.00%    passed     34.69%
+ 311  JN003899_Scolopendra_cf_morsitans                0.00%    passed     87.71%
+ 312  JN003898_Scolopendra_cf_morsitans                0.00%    passed     26.11%
+ 313  JN003897_Scolopendra_cf_morsitans                0.00%    passed     33.36%
+ 314  JN003896_Scolopendra_cf_morsitans                0.24%    passed     61.09%
+ 315  JN003895_Scolopendra_cf_morsitans                2.68%    passed     76.76%
+ 316  HM453220_Scolopendra_cingulata_bio-material      0.00%    passed     99.56%
+ 317  DQ201425_Scolopendra_viridis                     1.95%    passed     12.19%
+ 318  Outgroup_Rhysida                                 0.49%    passed     43.65%
+****  TOTAL                                            1.35%  2 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: PX277921_Scolopendra_cataracta is identical to PX277978_Scolopendra_multidens but kept for subsequent analysis
+NOTE: PX277969_Scolopendra_japonica is identical to PX277973_Scolopendra_japonica but kept for subsequent analysis
+NOTE: PP855996_Scolopendra_multidens is identical to PX277968_Scolopendra_japonica but kept for subsequent analysis
+NOTE: PX277953_Scolopendra_gracillima_sternostriata is identical to PX277954_Scolopendra_gracillima_sternostriata but kept for subsequent analysis
+NOTE: PX277940_Scolopendra_dehaani is identical to PX277942_Scolopendra_dehaani but kept for subsequent analysis
+NOTE: PX277923_Scolopendra_cataracta is identical to PX277924_Scolopendra_cataracta but kept for subsequent analysis
+NOTE: MT175377_Scolopendra_mutilans is identical to LC628722_Scolopendra_mutilans but kept for subsequent analysis
+NOTE: LC628717_Scolopendra_japonica is identical to LC628719_Scolopendra_japonica but kept for subsequent analysis
+NOTE: LC504080_Scolopendra_subspinipes is identical to LC628706_Scolopendra_subspinipes but kept for subsequent analysis
+NOTE: LC628701_Scolopendra_mutilans is identical to LC628702_Scolopendra_mutilans but kept for subsequent analysis
+NOTE: MT175975_Scolopendra_cataracta is identical to MT175976_Scolopendra_cataracta but kept for subsequent analysis
+NOTE: MT175966_Scolopendra_multidens is identical to MT175968_Scolopendra_multidens but kept for subsequent analysis
+NOTE: KR705612_Scolopendra_subspinipes_japonica is identical to KR705613_Scolopendra_subspinipes_japonica but kept for subsequent analysis
+NOTE: KR705608_Scolopendra_subspinipes_japonica is identical to KR705609_Scolopendra_subspinipes_japonica but kept for subsequent analysis
+NOTE: KR705596_Scolopendra_subspinipes_dehaani is identical to KR705597_Scolopendra_subspinipes_dehaani but kept for subsequent analysis
+NOTE: KR705572_Scolopendra_dawydoffi is identical to KR705573_Scolopendra_dawydoffi but kept for subsequent analysis
+NOTE: KJ812057_Scolopendra_cingulata is identical to KJ812058_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: KJ812052_Scolopendra_cingulata is identical to KJ812054_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688359_Scolopendra_cingulata is identical to JN688377_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688371_Scolopendra_cingulata is identical to JN688376_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688353_Scolopendra_cingulata is identical to JN688369_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: JN688355_Scolopendra_cingulata is identical to JN688356_Scolopendra_cingulata but kept for subsequent analysis
+NOTE: 9 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: PX277961_Scolopendra_japonica (identical to PX277973_Scolopendra_japonica) is ignored but added at the end
+NOTE: KY947341_Scolopendra_dehaani (identical to PX277942_Scolopendra_dehaani) is ignored but added at the end
+NOTE: PX277922_Scolopendra_cataracta (identical to PX277924_Scolopendra_cataracta) is ignored but added at the end
+NOTE: MN317390_Scolopendra_mutilans (identical to LC628722_Scolopendra_mutilans) is ignored but added at the end
+NOTE: LC628712_Scolopendra_japonica (identical to LC628719_Scolopendra_japonica) is ignored but added at the end
+NOTE: LC504079_Scolopendra_subspinipes (identical to LC628706_Scolopendra_subspinipes) is ignored but added at the end
+NOTE: KJ812050_Scolopendra_cingulata (identical to KJ812058_Scolopendra_cingulata) is ignored but added at the end
+NOTE: KJ812048_Scolopendra_cingulata (identical to KJ812058_Scolopendra_cingulata) is ignored but added at the end
+NOTE: JN688354_Scolopendra_cingulata (identical to JN688356_Scolopendra_cingulata) is ignored but added at the end
+Alignment was printed to 16S_trim.fasta.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to 16S_trim.fasta.uniqueseq.phy
+
+NOTE: Restoring information from model checkpoint file 16S_trim.fasta.model.gz
+
+CHECKPOINT: Initial tree restored
+Perform fast likelihood tree search using GTR+I+G model...
+CHECKPOINT: Tree restored, LogL: -14949.411
+NOTE: ModelFinder requires 36 MB RAM!
+ModelFinder will test up to 286 DNA models (sample size: 410) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         16905.893    623 35057.786    812561.786   37559.852
+  2  GTR+F+I       16196.414    624 33640.827    813640.827   36146.909
+  3  GTR+F+G4      14959.650    624 31167.301    811167.301   33673.383
+  4  GTR+F+I+G4    14928.261    625 31106.522    813606.522   33616.620
+  5  GTR+F+R2      15176.736    625 31603.472    814103.472   34113.571
+  6  GTR+F+R3      14969.404    627 31192.809    818704.809   33710.939
+  7  GTR+F+R4      14898.747    629 31055.494    823595.494   33581.657
+  8  GTR+F+R5      14881.419    631 31024.838    828608.838   33559.033
+  9  GTR+F+R6      14879.325    633 31024.649    833668.649   33566.877
+ 21  SYM+R5        15055.892    628 31367.784    821391.784   33889.931
+ 22  SYM+R6        15058.403    630 31376.807    826436.807   33906.986
+ 34  TVM+F+R5      14911.826    630 31083.652    826143.652   33613.831
+ 35  TVM+F+R6      14915.266    632 31094.531    831206.531   33632.742
+ 47  TVMe+R5       15221.886    627 31697.773    819209.773   34215.903
+ 48  TVMe+R6       15220.573    629 31699.145    824239.145   34225.308
+ 60  TIM3+F+R5     14909.090    629 31076.181    823616.181   33602.344
+ 61  TIM3+F+R6     14907.015    631 31076.029    828660.029   33610.224
+ 73  TIM3e+R5      15152.165    626 31556.330    816560.330   34070.445
+ 74  TIM3e+R6      15156.007    628 31568.014    821592.014   34090.161
+ 86  TIM2+F+R5     14945.060    629 31148.119    823688.119   33674.282
+ 87  TIM2+F+R6     14942.907    631 31147.813    828731.813   33682.008
+ 99  TIM2e+R5      15351.138    626 31954.276    816958.276   34468.390
+100  TIM2e+R6      15348.346    628 31952.692    821976.692   34474.838
+112  TIM+F+R5      14920.863    629 31099.727    823639.727   33625.889
+113  TIM+F+R6      14918.789    631 31099.578    828683.578   33633.774
+125  TIMe+R5       15263.804    626 31779.609    816783.609   34293.723
+126  TIMe+R6       15261.689    628 31779.377    821803.377   34301.524
+138  TPM3u+F+R5    14941.351    628 31138.703    821162.703   33660.849
+139  TPM3u+F+R6    14937.112    630 31134.224    826194.224   33664.403
+151  TPM3+F+R5     14941.351    628 31138.703    821162.703   33660.849
+152  TPM3+F+R6     14937.112    630 31134.224    826194.224   33664.403
+164  TPM2u+F+R5    14969.801    628 31195.603    821219.603   33717.750
+165  TPM2u+F+R6    14963.424    630 31186.849    826246.849   33717.028
+177  TPM2+F+R5     14969.801    628 31195.603    821219.603   33717.750
+178  TPM2+F+R6     14963.424    630 31186.849    826246.849   33717.028
+190  K3Pu+F+R5     14947.027    628 31150.053    821174.053   33672.200
+191  K3Pu+F+R6     14950.125    630 31160.249    826220.249   33690.428
+203  K3P+R5        15452.625    625 32155.250    814655.250   34665.348
+204  K3P+R6        15450.365    627 32154.730    819666.730   34672.861
+216  TN+F+R5       14964.512    628 31185.024    821209.024   33707.171
+217  TN+F+R6       14962.817    630 31185.633    826245.633   33715.812
+229  TNe+R5        15416.109    625 32082.218    814582.218   34592.316
+230  TNe+R6        15414.217    627 32082.434    819594.434   34600.564
+242  HKY+F+R5      14991.321    627 31236.642    818748.642   33754.773
+243  HKY+F+R6      14985.986    629 31229.973    823769.973   33756.136
+255  K2P+R5        15609.634    624 32467.268    812467.268   34973.350
+256  K2P+R6        15606.859    626 32465.717    817469.718   34979.832
+268  F81+F+R5      15759.108    626 32770.217    817774.217   35284.331
+269  F81+F+R6      15759.956    628 32775.912    822799.912   35298.059
+281  JC+R5         16089.079    623 33424.158    810928.158   35926.224
+282  JC+R6         16089.461    625 33428.921    815928.921   35939.020
+Akaike Information Criterion:           GTR+F+R6
+Corrected Akaike Information Criterion: JC+R5
+Bayesian Information Criterion:         GTR+F+R5
+Best-fit model: GTR+F+R5 chosen according to BIC
+
+All model information printed to 16S_trim.fasta.model.gz
+CPU time for ModelFinder: 0.061 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.068 seconds (0h:0m:0s)
+Generating 1000 samples for ultrafast bootstrap (seed: 625164)...
+CHECKPOINT: 1000 UFBoot trees and 2 UFBootSplits restored
+
+NOTE: 18 MB RAM (0 GB) is required!
+CHECKPOINT: Model parameters restored, LogL: -14844.551
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+CHECKPOINT: Candidate tree set restored, best LogL: -14844.551
+Finish initializing candidate tree set (20)
+Current best tree score: -14844.551 / CPU time: 0.000
+Number of iterations: 127
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 130 / LogL: -14860.035 / Time: 0h:0m:4s (0h:0m:3s left)
+Iteration 140 / LogL: -14849.041 / Time: 0h:0m:16s (0h:0m:9s left)
+Iteration 150 / LogL: -14850.485 / Time: 0h:0m:26s (0h:0m:13s left)
+Log-likelihood cutoff on original alignment: -14924.416
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 155: -14844.126
+Iteration 160 / LogL: -14858.210 / Time: 0h:0m:38s (0h:0m:23s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 170: -14843.857
+Iteration 170 / LogL: -14843.857 / Time: 0h:0m:51s (0h:0m:30s left)
+Iteration 180 / LogL: -14847.605 / Time: 0h:1m:2s (0h:0m:31s left)
+Iteration 190 / LogL: -14848.374 / Time: 0h:1m:14s (0h:0m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 191: -14843.211
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 200: -14842.440
+Iteration 200 / LogL: -14842.440 / Time: 0h:1m:27s (0h:0m:43s left)
+Log-likelihood cutoff on original alignment: -14924.416
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.993
+Iteration 210 / LogL: -14845.803 / Time: 0h:1m:41s (0h:0m:43s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 218: -14841.877
+Iteration 220 / LogL: -14858.203 / Time: 0h:1m:56s (0h:0m:52s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 222: -14841.638
+Iteration 230 / LogL: -14879.970 / Time: 0h:2m:9s (0h:0m:51s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 232: -14840.591
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 235: -14840.508
+Iteration 240 / LogL: -14840.817 / Time: 0h:2m:22s (0h:0m:56s left)
+Iteration 250 / LogL: -14847.572 / Time: 0h:2m:34s (0h:0m:52s left)
+Log-likelihood cutoff on original alignment: -14924.416
+Iteration 260 / LogL: -14855.163 / Time: 0h:2m:47s (0h:0m:48s left)
+Iteration 270 / LogL: -14852.666 / Time: 0h:2m:58s (0h:0m:43s left)
+Iteration 280 / LogL: -14842.094 / Time: 0h:3m:9s (0h:0m:37s left)
+Iteration 290 / LogL: -14859.711 / Time: 0h:3m:22s (0h:0m:31s left)
+Iteration 300 / LogL: -14851.269 / Time: 0h:3m:34s (0h:0m:25s left)
+Log-likelihood cutoff on original alignment: -14924.416
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+Iteration 310 / LogL: -14888.027 / Time: 0h:3m:46s (0h:1m:5s left)
+Iteration 320 / LogL: -14845.953 / Time: 0h:3m:56s (0h:0m:59s left)
+Iteration 330 / LogL: -14841.943 / Time: 0h:4m:7s (0h:0m:52s left)
+TREE SEARCH COMPLETED AFTER 336 ITERATIONS / Time: 0h:4m:14s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -14840.508
+Optimal log-likelihood: -14840.506
+Rate parameters:  A-C: 0.34846  A-G: 8.53912  A-T: 1.99619  C-G: 0.57805  C-T: 4.81912  G-T: 1.00000
+Base frequencies:  A: 0.320  C: 0.106  G: 0.214  T: 0.361
+Site proportion and rates:  (0.465,0.063) (0.217,0.491) (0.166,1.592) (0.126,3.275) (0.027,7.008)
+Parameters optimization took 1 rounds (0.174 sec)
+BEST SCORE FOUND : -14840.506
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+1.283 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 16S_trim.fasta.splits.nex
+Total tree length: 11.384
+
+Total number of iterations: 336
+CPU time used for tree search: 489.478 sec (0h:8m:9s)
+Wall-clock time used for tree search: 254.191 sec (0h:4m:14s)
+Total CPU time used: 493.090 sec (0h:8m:13s)
+Total wall-clock time used: 256.372 sec (0h:4m:16s)
+
+Computing bootstrap consensus tree...
+Reading input file 16S_trim.fasta.splits.nex...
+309 taxa and 2131 splits.
+Consensus tree written to 16S_trim.fasta.contree
+Reading input trees file 16S_trim.fasta.contree
+Log-likelihood of consensus tree: -14841.694
+
+Analysis results written to: 
+  IQ-TREE report:                16S_trim.fasta.iqtree
+  Maximum-likelihood tree:       16S_trim.fasta.treefile
+  Likelihood distances:          16S_trim.fasta.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          16S_trim.fasta.splits.nex
+  Consensus tree:                16S_trim.fasta.contree
+  Screen log file:               16S_trim.fasta.log
+
+Date and Time: Fri Dec 18 11:26:38 2026

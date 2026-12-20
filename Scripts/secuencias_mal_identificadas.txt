@@ -1,0 +1,7 @@
+# COI: probables identificaciones erróneas confirmadas con BLAST (core_nt, megablast, 4 dic 2026)
+OR906038
+OR906045
+OR906046
+PX245695
+PX245710
+OR906056

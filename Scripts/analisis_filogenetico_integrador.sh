@@ -3,7 +3,7 @@
 #  analisis_filogenetico_integrador.sh
 #  Script maestro (Ubuntu/Debian; compatible con entornos conda) para el
 #  análisis filogenético comparativo e integrador de 16S, 28S y COI en
-#  Scolopendra (o cualquier conjunto de 2+ marcadores).
+#  Scolopendromorpha (o cualquier conjunto de 2+ marcadores).
 #
 #  ENTRADA (en el directorio -i):  16S.fa 28S.fa COI.fa  +  16S.nwk 28S.nwk COI.nwk
 #     (alias aceptados: .fasta/.fas/.aln y .tre/.tree/.treefile)

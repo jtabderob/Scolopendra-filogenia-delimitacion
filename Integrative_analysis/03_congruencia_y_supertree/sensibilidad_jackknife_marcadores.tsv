@@ -1,0 +1,5 @@
+marcador_omitido	n_unidades	RF	nRF	metodo
+16S	39	14	0.1944	MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+28Sa	38	4	0.0571	MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+28Sb	38	6	0.0857	MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+COI	33	9	0.15	MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos

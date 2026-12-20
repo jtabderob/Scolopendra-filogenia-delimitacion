@@ -1,0 +1,9 @@
+metodo	taxon_A	taxon_B	MOTUs_compartidos	secuencias_A_en_ellos	secuencias_B_en_ellos
+bPTP	S. dehaani	S. subspinipes	2	6	2
+bPTP	S. japonica	S. mojiangica	1	1	8
+bPTP	S. japonica	S. multidens	1	2	29
+bPTP	S. mutilans	S. subspinipes	1	116	2
+ASAP	S. dehaani	S. subspinipes	1	1	1
+ASAP	S. japonica	S. mojiangica	1	1	8
+ASAP	S. japonica	S. multidens	1	2	10
+ASAP	S. mutilans	S. subspinipes	2	111	2

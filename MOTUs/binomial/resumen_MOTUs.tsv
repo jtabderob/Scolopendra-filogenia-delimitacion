@@ -1,0 +1,9 @@
+marcador	metodo	secuencias_asignadas_ingroup	MOTUs_ingroup	especies_nominales	congruentes	splitting	lumping	lumping_y_splitting	secuencias_ausentes_vs_union
+16S	bPTP	317	97	30	12	8	2	8	0
+28Sa	bPTP	90	4	14	2	0	11	1	0
+28Sa	ASAP	90	2	14	1	0	13	0	0
+28Sb	bPTP	69	23	14	3	2	7	2	0
+28Sb	ASAP	69	2	14	0	0	13	1	0
+28Sb	GMYC	69	12	14	2	1	9	2	0
+COI	bPTP	539	160	36	14	16	1	5	0
+COI	ASAP	539	166	36	15	15	1	5	0

@@ -1,0 +1,15 @@
+metodo	taxon_A	taxon_B	MOTUs_compartidos	secuencias_A_en_ellos	secuencias_B_en_ellos
+bPTP	S. calcarata	S. japonica	1	1	1
+bPTP	S. calcarata	S. morsitans	1	1	2
+bPTP	S. cataracta	S. dawydoffi	1	2	5
+bPTP	S. cataracta	S. japonica	1	2	7
+bPTP	S. cataracta	S. multidens	1	2	9
+bPTP	S. cataracta	S. subspinipes	1	16	1
+bPTP	S. dawydoffi	S. japonica	1	5	7
+bPTP	S. dawydoffi	S. multidens	1	5	9
+bPTP	S. dehaani	S. japonica	1	9	2
+bPTP	S. dehaani	S. subspinipes	1	1	1
+bPTP	S. hainanum	S. subspinipes	1	4	7
+bPTP	S. japonica	S. morsitans	1	1	2
+bPTP	S. japonica	S. multidens	1	7	9
+bPTP	S. mutilans	S. subspinipes	2	5	4

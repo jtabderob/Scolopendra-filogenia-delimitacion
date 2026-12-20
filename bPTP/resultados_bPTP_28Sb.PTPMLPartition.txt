@@ -2,30 +2,72 @@
 Species 1 (support = 1.000)
      Outgroup_Rhysida_longipes_MF167897
 
-Species 2 (support = 0.792)
-     KF676378_Scolopendra_afer
+Species 2 (support = 1.000)
+     JN003953_Scolopendra_cf_morsitans
 
-Species 3 (support = 0.792)
-     KF676379_Scolopendra_canidens
+Species 3 (support = 1.000)
+     JN003955_Scolopendra_cf_morsitans
 
-Species 4 (support = 0.466)
-     JN003951_Scolopendra_morsitans,JN003954_Scolopendra_morsitans,JN003952_Scolopendra_morsitans,JN003953_Scolopendra_morsitans,JN003955_Scolopendra_morsitans,JN003956_Scolopendra_amazonica,JN003957_Scolopendra_amazonica,KF676381_Scolopendra_hardwickei,MK273466_Scolopendra_hardwickei,KF676382_Scolopendra_laeta,KF676402_Scolopendra_leki
+Species 4 (support = 1.000)
+     JN003956_Scolopendra_cf_amazonica
 
-Species 5 (support = 0.658)
-     AF000782_Scolopendra_cingulata,HM453275_Scolopendra_cingulata
+Species 5 (support = 1.000)
+     JN003957_Scolopendra_cf_amazonica
 
-Species 6 (support = 0.266)
-     DQ666181_Scolopendra_mutilans,KF676386_Scolopendra_mutilans,KF676385_Scolopendra_mutilans
+Species 6 (support = 1.000)
+     JN003952_Scolopendra_cf_morsitans
 
-Species 7 (support = 0.788)
-     KF676383_Scolopendra_mirabilis
+Species 7 (support = 0.490)
+     JN003954_Scolopendra_cf_morsitans,JN003951_Scolopendra_cf_morsitans
 
-Species 8 (support = 0.888)
+Species 8 (support = 0.622)
+     OM793121_Scolopendra_mutilans,DQ666181_Scolopendra_mutilans,KF676386_Scolopendra_mutilans,KF676385_Scolopendra_mutilans,LC504107_Scolopendra_subspinipes,MT084375_Scolopendra_mutilans,KF676383_Scolopendra_mirabilis
+
+Species 9 (support = 0.950)
      KF676380_Scolopendra_subspinipes_dehaani
 
-Species 9 (support = 0.441)
-     DQ201421_Scolopendra_viridis,DQ222134_Scolopendra_viridis
+Species 10 (support = 0.027)
+     PV065933_Scolopendra_cingulata,PV065921_Scolopendra_cingulata,PV065925_Scolopendra_cingulata,PV065907_Scolopendra_cingulata,PV065904_Scolopendra_cingulata,PV065920_Scolopendra_cingulata,PV065915_Scolopendra_cingulata,PV065916_Scolopendra_cingulata,PV065929_Scolopendra_cingulata,PV065926_Scolopendra_cingulata,PV065905_Scolopendra_cingulata,PV065903_Scolopendra_cingulata,PV065918_Scolopendra_cingulata,PV065927_Scolopendra_cingulata,PV065906_Scolopendra_cingulata,PV065914_Scolopendra_cingulata,PV065928_Scolopendra_cingulata,PV065923_Scolopendra_cingulata,PV065917_Scolopendra_cingulata,PV065912_Scolopendra_cingulata,PV065922_Scolopendra_cingulata,PV065919_Scolopendra_cingulata,PV065909_Scolopendra_cingulata,PV065902_Scolopendra_cingulata,PV065911_Scolopendra_cingulata,PV065908_Scolopendra_cingulata,PV065924_Scolopendra_cingulata,PV065913_Scolopendra_cingulata,PV065910_Scolopendra_cingulata,PV065932_Scolopendra_cingulata
 
-Species 10 (support = 0.864)
-     KF676384_Scolopendra_polymorpha
+Species 11 (support = 0.333)
+     PV065901_Scolopendra_cingulata,PV065898_Scolopendra_cingulata,PV065899_Scolopendra_cingulata
+
+Species 12 (support = 0.978)
+     AF000782_Scolopendra_cingulata
+
+Species 13 (support = 0.926)
+     KF676387_Scolopendra_subspinipes_subspinipes
+
+Species 14 (support = 0.352)
+     MK273466_Scolopendra_hardwickei,KF676381_Scolopendra_hardwickei,KF684963_Scolopendra_morsitans,KF676384_Scolopendra_polymorpha,DQ222134_Scolopendra_viridis,DQ201421_Scolopendra_viridis,KF676379_Scolopendra_canidens,KF676378_Scolopendra_afer
+
+Species 15 (support = 0.782)
+     KF676402_Scolopendra_leki
+
+Species 16 (support = 0.782)
+     KF676382_Scolopendra_laeta
+
+Species 17 (support = 0.666)
+     LC504106_Scolopendra_subspinipes
+
+Species 18 (support = 0.613)
+     LC504108_Scolopendra_subspinipes
+
+Species 19 (support = 0.442)
+     PV065931_Scolopendra_cingulata,PV065930_Scolopendra_cingulata
+
+Species 20 (support = 0.872)
+     PV065900_Scolopendra_cingulata
+
+Species 21 (support = 0.302)
+     LC504109_Scolopendra_subspinipes
+
+Species 22 (support = 0.302)
+     HQ402538_Scolopendra_subspinipes_subspinipes
+
+Species 23 (support = 0.328)
+     LC504111_Scolopendra_subspinipes
+
+Species 24 (support = 0.328)
+     LC504105_Scolopendra_subspinipes
 

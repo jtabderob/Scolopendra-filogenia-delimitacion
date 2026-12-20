@@ -1,0 +1,307 @@
+==============================================================================
+RESUMEN DE HALLAZGOS — Análisis filogenético comparativo e integrador
+Marcadores: 16S, 28Sa, 28Sb, COI   |   Fecha: 2026-12-20 15:01
+Estrategia: comparación por subconjuntos compartidos + hipótesis integradora (superárbol).
+Los marcadores NO se concatenaron y NO se calculó consenso estricto/mayoría sobre árboles
+con distinto conjunto de hojas.
+==============================================================================
+
+(1) MUESTREO Y COMPOSICIÓN POR MARCADOR
+  marcador  n_secuencias  n_hojas_arbol  longitud_alineamiento  pct_AT_media  pct_GC_media  pct_huecos_media   RCFV  n_composicion_heterogenea  n_alertas_codificantes  indicio_saturacion  umbral_soporte
+       16S           318            318                    410         68.00         32.00              1.30 0.0429                          2                       0                True            95.0
+      28Sa            90             90                    634         36.20         63.80              0.40 0.0157                          0                       0                True            95.0
+      28Sb            70             70                    301         38.15         61.85              0.56 0.0136                          0                       0               False            95.0
+       COI           540            540                    617         65.02         34.98              2.45 0.0756                        157                       1               False            95.0
+
+  Lectura: los marcadores mitocondriales (16S, COI) muestran A+T medio de 68.0%, 65.0% frente a 36.2%, 38.1% en el nuclear (28Sa, 28Sb). Esta heterogeneidad composicional, junto con posibles indicios de saturación, justifica tratar las señales por separado.
+  Saturación 16S: Ts/Tv distancias bajas=1.66, altas=0.80, p máx=0.32 -> INDICIO de saturación (heurístico)
+  Saturación 28Sa: Ts/Tv distancias bajas=3.51, altas=1.53, p máx=0.26 -> INDICIO de saturación (heurístico)
+  Saturación 28Sb: Ts/Tv distancias bajas=1.40, altas=1.54, p máx=0.21 -> sin indicio claro (heurístico)
+  Saturación COI_3a_posicion: Ts/Tv distancias bajas=1.07, altas=0.81, p máx=0.78 -> sin indicio claro (heurístico)
+  Saturación COI: Ts/Tv distancias bajas=1.43, altas=0.97, p máx=0.32 -> sin indicio claro (heurístico)
+  Alertas QC: composicion=159, codificante=1
+  Secuencias COI con anomalías de marco/paros (candidatas a NUMT o error; NO eliminadas):
+    - KR705649_Scolopendra_pinguis: HUECOS_internos_no_multiplos_de_3: revisar marco de lectura
+
+(2) SOLAPAMIENTO DE TERMINALES Y GÉNEROS
+  Nivel terminal : unión=987, núcleo común=0, 16S∩28Sa=0, 16S∩28Sb=0, 16S∩COI=23, 28Sa∩28Sb=8, 28Sa∩COI=0, 28Sb∩COI=0
+  Nivel especie  : unión=39, núcleo común=5, 16S∩28Sa=13, 16S∩28Sb=14, 16S∩COI=31, 28Sa∩28Sb=5, 28Sa∩COI=13, 28Sb∩COI=14
+  Nivel genero   : unión=2, núcleo común=1, 16S∩28Sa=1, 16S∩28Sb=2, 16S∩COI=2, 28Sa∩28Sb=1, 28Sa∩COI=1, 28Sb∩COI=2
+  Nivel linaje   : unión=1, núcleo común=1, 16S∩28Sa=1, 16S∩28Sb=1, 16S∩COI=1, 28Sa∩28Sb=1, 28Sa∩COI=1, 28Sb∩COI=1
+  Terminales en los 4 marcadores: 0; en uno solo: 956 (97% de la unión).
+
+(3) CONGRUENCIA Y CONFLICTOS
+        par         subconjunto    nivel  n_taxones    nRF  nRF_sd  nRF_conflicto_soportado  compatibilidad_cuartetos  cuartetos_discordantes  cuartetos_no_resueltos  replicas
+   16S-28Sa          par_puente  especie         13 0.9230  0.0859                    0.100                    0.5083                     366                       0       100
+   16S-28Sb          par_puente  especie         14 0.8209  0.0271                    0.000                    0.5728                     437                       0       100
+    16S-COI          par_exacto terminal         23 0.6000  0.0000                    0.125                    0.6124                    3432                       0         1
+  28Sa-28Sb          par_exacto terminal          8 0.4000  0.0000                    0.000                    0.8571                      10                       0         1
+   28Sa-COI          par_puente  especie         13 0.8790  0.1125                    0.000                    0.6270                     300                       0       100
+   28Sb-COI          par_puente  especie         14 0.8137  0.0198                    0.000                    0.5463                     435                       0       100
+   16S-28Sa nucleo_comun_puente  especie          5 0.2150  0.2475                    0.000                    0.8280                       0                       0       100
+   16S-28Sb nucleo_comun_puente  especie          5 0.2900  0.2468                    0.000                    0.7680                       2                       0       100
+    16S-COI nucleo_comun_puente  especie          5 0.2800  0.2676                    0.000                    0.7760                       2                       0       100
+  28Sa-28Sb nucleo_comun_puente  especie          5 0.3900  0.2071                    0.000                    0.6880                       2                       0       100
+   28Sa-COI nucleo_comun_puente  especie          5 0.2250  0.2586                    0.000                    0.8200                       2                       0       100
+   28Sb-COI nucleo_comun_puente  especie          5 0.2850  0.2475                    0.000                    0.7720                       0                       0       100
+
+  Biparticiones no compartidas por par, según su naturaleza:
+    estado     conflicto_debil  conflicto_fuerte
+    par                                         
+    16S-COI                 19                 5
+    28Sa-28Sb                4                 0
+  Conflictos con soporte alto en AMBOS árboles (conflicto real, no falta de señal):
+    - [16S vs COI] clado {Outgroup_Rhysida,PP862290_Scolopendra_alternans,PP862291_Scolopendra_angulata,PP862293_Scolopendra_gigantea,PP862294_Scolopendra_heros} soporte=96.0 rival=95.0
+    - [16S vs COI] clado {PP855998_Scolopendra_calcarata,PP855999_Scolopendra_mazbii,PP862296_Scolopendra_mazbii} soporte=96.0 rival=95.0
+    - [16S vs COI] clado {Outgroup_Rhysida,PP855998_Scolopendra_calcarata,PP855999_Scolopendra_mazbii,PP862290_Scolopendra_alternans,PP862291_Scolopendra_angulata,PP862293_Scolopendra_gigantea,PP862294_Scolopendra_heros,PP862296_Scolopendra_mazbii} soporte=100.0 rival=95.0
+    - [16S vs COI] clado {MW810062_Scolopendra_morsitans,Outgroup_Rhysida,PP855998_Scolopendra_calcarata,PP855999_Scolopendra_mazbii,PP862290_Scolopendra_alternans,PP862291_Scolopendra_angulata,PP862293_Scolopendra_gigantea,PP862294_Scolopendra_heros,PP862296_Scolopendra_mazbii,PP862297_Scolopendra_morsitans} soporte=95.0 rival=95.0
+    - [COI vs 16S] clado {MN642577_Scolopendra_subspinipes,Outgroup_Rhysida,PP855998_Scolopendra_calcarata} soporte=95.0 rival=100.0
+  Monofilia aparente de géneros (no enraizada): no_evaluable=1, consistente_monofiletico=1
+   nivel       par  n_A  n_B  compartidos  jaccard
+  genero  16S-28Sa    2    1            1      0.5
+  genero  16S-28Sb    2    2            2      1.0
+  genero   16S-COI    2    2            2      1.0
+  genero 28Sa-28Sb    1    2            1      0.5
+  genero  28Sa-COI    1    2            1      0.5
+  genero  28Sb-COI    2    2            2      1.0
+  linaje  16S-28Sa    1    1            1      1.0
+  linaje  16S-28Sb    1    1            1      1.0
+  linaje   16S-COI    1    1            1      1.0
+  linaje 28Sa-28Sb    1    1            1      1.0
+  linaje  28Sa-COI    1    1            1      1.0
+  linaje  28Sb-COI    1    1            1      1.0
+
+
+(4) HIPÓTESIS INTEGRADORA (interpretación evolutiva cautelosa)
+  Método: MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+  Unidades terminales: 39 (nivel 'especie'); resolución = 0.28 de lo máximo posible.
+  MRP: longitud=108 pasos; 44 árboles igualmente parsimoniosos (se reporta su consenso estricto: SÓLO entre árboles con el mismo conjunto de hojas).
+  Sensibilidad al método (MRP_estricto vs consenso_promedio_NJ): nRF=0.417
+  Clados por categoría de respaldo: en_conflicto=4, respaldo_multimarcador=3, respaldo_unimarcador=3
+  Clados con respaldo de >=2 marcadores y sin conflicto (los más defendibles):
+    + {Scolopendra_alcyona,Scolopendra_cingulata,Scolopendra_mojiangica,Scolopendra_negrocapitis}  16S:A+ 28Sa:ND 28Sb:ND COI:A+  BS-MRP=70.0
+    + {Scolopendra_laeta,Scolopendra_leki,Scolopendra_subcrustalis}  16S:A+ 28Sa:ND 28Sb:A COI:A+  BS-MRP=95.0
+    + {Scolopendra_canidens,Scolopendra_cretica}  16S:A+ 28Sa:ND 28Sb:ND COI:A+  BS-MRP=98.0
+  Clados en conflicto entre marcadores (interpretar como hipótesis débiles):
+    ! {Rhysida_longipes,Scolopendra_afer,Scolopendra_alternans,Scolopendra_angulata,Scolopendra_canidens,Scolopendra_cretica,Scolopendra_gigantea,Scolopendra_heros,Scolopendra_oraniensis,Scolopendra_polymorpha,Scolopendra_valida,Scolopendra_viridis}  16S:A+ 28Sa:ND 28Sb:C COI:C+
+    ! {Scolopendra_afer,Scolopendra_alternans,Scolopendra_angulata,Scolopendra_canidens,Scolopendra_cretica,Scolopendra_gigantea,Scolopendra_heros,Scolopendra_oraniensis,Scolopendra_polymorpha,Scolopendra_valida,Scolopendra_viridis}  16S:C 28Sa:ND 28Sb:A COI:C
+    ! {Scolopendra_polymorpha,Scolopendra_viridis}  16S:C 28Sa:ND 28Sb:A COI:A
+    ! {Scolopendra_alcyona,Scolopendra_cingulata,Scolopendra_dawydoffi,Scolopendra_japonica,Scolopendra_lufengia,Scolopendra_mojiangica,Scolopendra_multidens,Scolopendra_negrocapitis}  16S:A+ 28Sa:C 28Sb:ND COI:C
+  3 clados dependen de un solo marcador (sin datos o sin resolución en los otros):
+  su posición debe considerarse provisional hasta ampliar el muestreo de marcadores.
+  Raíz de la figura: grupo externo indicado por el usuario (Rhysida) (sólo gráfica; el análisis es no enraizado).
+  Advertencias interpretativas:
+   - La hipótesis integradora resume la señal compatible entre árboles génicos; no es un
+     árbol de especies ni un consenso: los soportes de cada clado provienen de la tabla de
+     trazabilidad (A/A+ = apoyo; C/C+ = conflicto; NR = no resuelto; ND = sin datos).
+   - La señal profunda de 16S/COI puede estar afectada por saturación y sesgo A+T; los nodos
+     profundos apoyados sólo por marcadores mitocondriales merecen especial cautela.
+   - Clados apoyados únicamente por 28S pueden reflejar su mayor conservación (útil a nivel
+     de familia) pero poca resolución entre especies cercanas.
+
+(5) TAXONES INESTABLES Y SENSIBILIDAD
+                          terminal      genero  delta_nRF_al_retirar  fraccion_cuartetos_discordantes  indice_inestabilidad  candidato_rogue
+  MN642577_Scolopendra_subspinipes Scolopendra              0.021053                         0.616234              1.177206            False
+    PP855998_Scolopendra_calcarata Scolopendra              0.021053                         0.429221              0.437066            False
+  LC504105_Scolopendra_subspinipes Scolopendra              0.150000                         0.171429              0.308709            False
+  LC504107_Scolopendra_subspinipes Scolopendra              0.150000                         0.171429              0.308709            False
+     MT084375_Scolopendra_mutilans Scolopendra              0.150000                         0.171429              0.308709            False
+  LC504111_Scolopendra_subspinipes Scolopendra              0.150000                         0.171429              0.308709            False
+     DQ666181_Scolopendra_mutilans Scolopendra              0.150000                         0.171429              0.308709            False
+  LC504106_Scolopendra_subspinipes Scolopendra              0.150000                         0.171429              0.308709            False
+     ON468509_Scolopendra_japonica Scolopendra              0.021053                         0.386364              0.267450            False
+    PP855996_Scolopendra_multidens Scolopendra              0.021053                         0.386364              0.267450            False
+      PP855997_Scolopendra_alcyona Scolopendra              0.021053                         0.386364              0.267450            False
+      KY947341_Scolopendra_dehaani Scolopendra              0.021053                         0.375974              0.226332            False
+     MZ569035_Scolopendra_hainanum Scolopendra              0.021053                         0.375974              0.226332            False
+       PP855999_Scolopendra_mazbii Scolopendra             -0.031579                         0.456494              0.180960            False
+       PP862296_Scolopendra_mazbii Scolopendra             -0.031579                         0.456494              0.180960            False
+  ... (16 filas más en el TSV)
+
+  marcador_omitido  n_unidades  RF    nRF                                                                                   metodo
+               16S          39  14 0.1944 MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+              28Sa          38   4 0.0571 MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+              28Sb          38   6 0.0857 MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+               COI          33   9 0.1500 MRP (parsimonia, phangorn::pratchet); consenso estricto de los árboles más parsimoniosos
+
+  (sin datos)
+
+
+(6) DECISIONES METODOLÓGICAS, ADVERTENCIAS Y AUTOCORRECCIONES
+  DECISIONES (7):
+    - [1. Curaduria taxonomica y QC pre-filogenetico] 16S: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+    - [1. Curaduria taxonomica y QC pre-filogenetico] 28Sa: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+    - [1. Curaduria taxonomica y QC pre-filogenetico] 28Sb: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+    - [1. Curaduria taxonomica y QC pre-filogenetico] COI: soportes en escala porcentaje (compuestos SH-aLRT/UFBoot: se usa el último valor); umbral de 'soporte alto' = 95.0 (escala 0-100)
+    - [1. Curaduria taxonomica y QC pre-filogenetico] COI: traducción con código genético mitocondrial de invertebrados (tabla 5); marco global del alineamiento = 3
+    - [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Hipótesis integradora sobre la UNIÓN de unidades al nivel 'especie'. Se construye por representación matricial (MRP, ponderada por soporte) y NO por consenso estricto/mayoría (inválido con conjuntos de hojas distintos).
+    - [5. Sensibilidad y deteccion de taxones inestables] Taxón 'rogue' candidato: índice combinado (z de ΔnRF al retirarlo y z de fracción de cuartetos discordantes) >= 1.50 y efecto real (ΔnRF>0 o >20% cuartetos discordantes)
+  ADVERTENCIAS (17):
+    - [1. Curaduria taxonomica y QC pre-filogenetico] COI: 1 secuencias con anomalías de marco/paros (candidatas a NUMT o error); se marcan pero NO se eliminan automáticamente (decisión del curador). Ver COI_marco_lectura_tabla5.tsv
+    - [1. Curaduria taxonomica y QC pre-filogenetico] Heterogeneidad composicional marcada entre marcadores (A+T: 16S=68.0%, 28Sa=36.2%, 28Sb=38.1%, COI=65.0%; rango 31.8 pp). Refuerza la decisión de NO concatenar y de comparar señales por separado (riesgo de atracción composicional en análisis combinados).
+    - [1. Curaduria taxonomica y QC pre-filogenetico] 16S: indicio de saturación (Ts/Tv cae de 1.66 a 0.80 en distancias altas; p máx=0.32). Señal profunda de este marcador debe interpretarse con cautela.
+    - [1. Curaduria taxonomica y QC pre-filogenetico] 28Sa: indicio de saturación (Ts/Tv cae de 3.51 a 1.53 en distancias altas; p máx=0.26). Señal profunda de este marcador debe interpretarse con cautela.
+    - [2. Solapamiento de taxones y poda controlada] Subconjunto nucleo_comun: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+    - [2. Solapamiento de taxones y poda controlada] Subconjunto 16S_28Sa: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+    - [2. Solapamiento de taxones y poda controlada] Subconjunto 16S_28Sb: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+    - [2. Solapamiento de taxones y poda controlada] Subconjunto 28Sa_COI: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+    - [2. Solapamiento de taxones y poda controlada] Subconjunto 28Sb_COI: sólo 0 terminales exactos compartidos; no se generan árboles podados (topología no informativa)
+    - [3. Diagnostico de congruencia topologica] 16S-28Sa: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+    - [3. Diagnostico de congruencia topologica] 16S-28Sb: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+    - [3. Diagnostico de congruencia topologica] 28Sa-COI: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+    - [3. Diagnostico de congruencia topologica] 28Sb-COI: sólo 0 terminales exactos compartidos (<4); nRF/cuartetos serían vacíos (NaN). Se activa el módulo de congruencia por identificador puente.
+    - [3. Diagnostico de congruencia topologica] Núcleo común exacto = 0 (<4); se evalúa a nivel puente
+    - [3. Diagnostico de congruencia topologica] Núcleo común exacto insuficiente: se omiten pruebas AU/SH
+    - [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] --grupo-externo 'Rhysida' no coincide con ninguna hoja de este árbol; se intenta la detección automática
+    - [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] --grupo-externo 'Rhysida' no coincide con ninguna hoja de este árbol; se intenta la detección automática
+  AUTOCORRECCIONES (8):
+    - [3. Diagnostico de congruencia topologica] 16S-28Sa: congruencia evaluada a nivel 'especie' (n=13, 100 réplicas de representante) -> nRF medio=0.923 ± 0.086
+    - [3. Diagnostico de congruencia topologica] 16S-28Sb: congruencia evaluada a nivel 'especie' (n=14, 100 réplicas de representante) -> nRF medio=0.821 ± 0.027
+    - [3. Diagnostico de congruencia topologica] 28Sa-COI: congruencia evaluada a nivel 'especie' (n=13, 100 réplicas de representante) -> nRF medio=0.879 ± 0.113
+    - [3. Diagnostico de congruencia topologica] 28Sb-COI: congruencia evaluada a nivel 'especie' (n=14, 100 réplicas de representante) -> nRF medio=0.814 ± 0.020
+    - [3. Diagnostico de congruencia topologica] Núcleo común evaluado a nivel 'especie' (n=5)
+    - [4. Reconstruccion integradora (superarbol / hipotesis integradora)] Solapamiento exacto insuficiente para encadenar los árboles: el superárbol se construye al nivel 'especie' (identificador puente)
+    - [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura F02b_saturacion_Ts_Tv_suavizada: 1 superposiciones de texto detectadas; se regenera con lienzo x1.3
+    - [6. Figuras (PNG 300 dpi + PDF vectorial + SVG editable)] Figura F03_presencia_ausencia_terminales: lienzo grande (8x160 in); PNG a 200 dpi (el PDF vectorial conserva resolución completa)
+
+(7) INVENTARIO DE ARCHIVOS GENERADOS
+  00_bitacora/analisis_filogenetico.log                                                 18.2 KB
+  00_bitacora/jackknife_sin_16S_MPTs.nwk                                                20.3 KB
+  00_bitacora/jackknife_sin_16S_R.log                                                    0.0 KB
+  00_bitacora/jackknife_sin_16S_estricto_MPTs.nwk                                        0.9 KB
+  00_bitacora/jackknife_sin_16S_matriz_MRP.tsv                                           4.4 KB
+  00_bitacora/jackknife_sin_16S_mayoria_MPTs.nwk                                         1.0 KB
+  00_bitacora/jackknife_sin_28Sa_MPTs.nwk                                               37.9 KB
+  00_bitacora/jackknife_sin_28Sa_R.log                                                   0.0 KB
+  00_bitacora/jackknife_sin_28Sa_estricto_MPTs.nwk                                       0.8 KB
+  00_bitacora/jackknife_sin_28Sa_matriz_MRP.tsv                                          6.8 KB
+  00_bitacora/jackknife_sin_28Sa_mayoria_MPTs.nwk                                        1.0 KB
+  00_bitacora/jackknife_sin_28Sb_MPTs.nwk                                               33.4 KB
+  00_bitacora/jackknife_sin_28Sb_R.log                                                   0.0 KB
+  00_bitacora/jackknife_sin_28Sb_estricto_MPTs.nwk                                       0.8 KB
+  00_bitacora/jackknife_sin_28Sb_matriz_MRP.tsv                                          6.6 KB
+  00_bitacora/jackknife_sin_28Sb_mayoria_MPTs.nwk                                        1.1 KB
+  00_bitacora/jackknife_sin_COI_MPTs.nwk                                                24.2 KB
+  00_bitacora/jackknife_sin_COI_R.log                                                    0.0 KB
+  00_bitacora/jackknife_sin_COI_estricto_MPTs.nwk                                        0.7 KB
+  00_bitacora/jackknife_sin_COI_matriz_MRP.tsv                                           3.8 KB
+  00_bitacora/jackknife_sin_COI_mayoria_MPTs.nwk                                         0.9 KB
+  00_bitacora/motor_filogenetico.py                                                    152.3 KB
+  00_bitacora/mrp_phangorn.R                                                             1.2 KB
+  00_bitacora/parametros_ejecucion.json                                                  0.5 KB
+  00_bitacora/verificacion_rf/16S_COI_A.nwk                                              0.7 KB
+  00_bitacora/verificacion_rf/16S_COI_B.nwk                                              0.7 KB
+  00_bitacora/verificacion_rf/28Sa_28Sb_A.nwk                                            0.3 KB
+  00_bitacora/verificacion_rf/28Sa_28Sb_B.nwk                                            0.3 KB
+  00_bitacora/verificacion_rf/rf.R                                                       0.6 KB
+  01_curaduria_qc/16S_limpio.fa                                                        139.5 KB
+  01_curaduria_qc/16S_saneado.nwk                                                       17.7 KB
+  01_curaduria_qc/28Sa_limpio.fa                                                        59.6 KB
+  01_curaduria_qc/28Sa_saneado.nwk                                                       4.7 KB
+  01_curaduria_qc/28Sb_limpio.fa                                                        23.1 KB
+  01_curaduria_qc/28Sb_saneado.nwk                                                       3.1 KB
+  01_curaduria_qc/COI_limpio.fa                                                        347.3 KB
+  01_curaduria_qc/COI_marco_lectura_tabla5.tsv                                          29.0 KB
+  01_curaduria_qc/COI_saneado.nwk                                                       29.0 KB
+  01_curaduria_qc/alertas_NUMT_composicion_faltantes.tsv                                12.3 KB
+  01_curaduria_qc/composicion_por_secuencia.tsv                                        145.2 KB
+  01_curaduria_qc/resumen_qc_por_marcador.tsv                                            0.6 KB
+  01_curaduria_qc/trazabilidad_etiquetas.tsv                                           196.4 KB
+  02_solapamiento_y_poda/lista_especie_16S_28Sa.txt                                      0.3 KB
+  02_solapamiento_y_poda/lista_especie_16S_28Sb.txt                                      0.3 KB
+  02_solapamiento_y_poda/lista_especie_16S_COI.txt                                       0.6 KB
+  02_solapamiento_y_poda/lista_especie_28Sa_28Sb.txt                                     0.1 KB
+  02_solapamiento_y_poda/lista_especie_28Sa_COI.txt                                      0.3 KB
+  02_solapamiento_y_poda/lista_especie_28Sb_COI.txt                                      0.3 KB
+  02_solapamiento_y_poda/lista_especie_nucleo_comun.txt                                  0.1 KB
+  02_solapamiento_y_poda/lista_especie_union.txt                                         0.8 KB
+  02_solapamiento_y_poda/lista_genero_16S_28Sa.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_genero_16S_28Sb.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_genero_16S_COI.txt                                        0.0 KB
+  02_solapamiento_y_poda/lista_genero_28Sa_28Sb.txt                                      0.0 KB
+  02_solapamiento_y_poda/lista_genero_28Sa_COI.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_genero_28Sb_COI.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_genero_nucleo_comun.txt                                   0.0 KB
+  02_solapamiento_y_poda/lista_genero_union.txt                                          0.0 KB
+  02_solapamiento_y_poda/lista_linaje_16S_28Sa.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_linaje_16S_28Sb.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_linaje_16S_COI.txt                                        0.0 KB
+  02_solapamiento_y_poda/lista_linaje_28Sa_28Sb.txt                                      0.0 KB
+  02_solapamiento_y_poda/lista_linaje_28Sa_COI.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_linaje_28Sb_COI.txt                                       0.0 KB
+  02_solapamiento_y_poda/lista_linaje_nucleo_comun.txt                                   0.0 KB
+  02_solapamiento_y_poda/lista_linaje_union.txt                                          0.0 KB
+  02_solapamiento_y_poda/lista_terminal_16S_28Sa.txt                                     0.0 KB
+  02_solapamiento_y_poda/lista_terminal_16S_28Sb.txt                                     0.0 KB
+  02_solapamiento_y_poda/lista_terminal_16S_COI.txt                                      0.7 KB
+  02_solapamiento_y_poda/lista_terminal_28Sa_28Sb.txt                                    0.3 KB
+  02_solapamiento_y_poda/lista_terminal_28Sa_COI.txt                                     0.0 KB
+  02_solapamiento_y_poda/lista_terminal_28Sb_COI.txt                                     0.0 KB
+  02_solapamiento_y_poda/lista_terminal_nucleo_comun.txt                                 0.0 KB
+  02_solapamiento_y_poda/lista_terminal_union.txt                                       31.6 KB
+  02_solapamiento_y_poda/podado_16S_COI__16S.nwk                                         1.2 KB
+  02_solapamiento_y_poda/podado_16S_COI__COI.nwk                                         1.1 KB
+  02_solapamiento_y_poda/podado_28Sa_28Sb__28Sa.nwk                                      0.4 KB
+  02_solapamiento_y_poda/podado_28Sa_28Sb__28Sb.nwk                                      0.4 KB
+  02_solapamiento_y_poda/presencia_ausencia_generos_conteos.tsv                          0.1 KB
+  02_solapamiento_y_poda/presencia_ausencia_terminales.tsv                              88.0 KB
+  02_solapamiento_y_poda/resumen_solapamiento.tsv                                        1.5 KB
+  03_congruencia_y_supertree/biparticiones_conflicto_vs_no_resueltas.tsv                 7.3 KB
+  03_congruencia_y_supertree/congruencia_linajes_jaccard.tsv                             0.3 KB
+  03_congruencia_y_supertree/congruencia_nRF_cuartetos.tsv                               2.1 KB
+  03_congruencia_y_supertree/hipotesis_integradora.nwk                                   0.9 KB
+  03_congruencia_y_supertree/hipotesis_integradora_MPTs.nwk                             38.8 KB
+  03_congruencia_y_supertree/hipotesis_integradora_R.log                                 0.0 KB
+  03_congruencia_y_supertree/hipotesis_integradora_anotado_trazabilidad.nwk              1.2 KB
+  03_congruencia_y_supertree/hipotesis_integradora_bootstrap_reps.nwk                   99.2 KB
+  03_congruencia_y_supertree/hipotesis_integradora_caracteres_MRP_metadatos.tsv          1.0 KB
+  03_congruencia_y_supertree/hipotesis_integradora_consenso_promedio_NJ.nwk              0.9 KB
+  03_congruencia_y_supertree/hipotesis_integradora_estricto_MPTs.nwk                     0.8 KB
+  03_congruencia_y_supertree/hipotesis_integradora_matriz_MRP.phy                        3.9 KB
+  03_congruencia_y_supertree/hipotesis_integradora_matriz_MRP.tsv                        7.3 KB
+  03_congruencia_y_supertree/hipotesis_integradora_mayoria_MPTs.nwk                      1.2 KB
+  03_congruencia_y_supertree/hipotesis_integradora_trazabilidad_nodal.tsv                1.8 KB
+  03_congruencia_y_supertree/monofilia_aparente_generos_linajes.tsv                      0.4 KB
+  03_congruencia_y_supertree/sensibilidad_jackknife_marcadores.tsv                       0.5 KB
+  03_congruencia_y_supertree/sensibilidad_superarbol_sin_16S.nwk                         0.9 KB
+  03_congruencia_y_supertree/sensibilidad_superarbol_sin_28Sa.nwk                        0.9 KB
+  03_congruencia_y_supertree/sensibilidad_superarbol_sin_28Sb.nwk                        0.9 KB
+  03_congruencia_y_supertree/sensibilidad_superarbol_sin_COI.nwk                         0.7 KB
+  03_congruencia_y_supertree/taxones_inestables_rogue.tsv                                4.6 KB
+  04_figuras/F01_composicion_nucleotidica_y_huecos.pdf                                  30.7 KB
+  04_figuras/F01_composicion_nucleotidica_y_huecos.png                                 263.4 KB
+  04_figuras/F01_composicion_nucleotidica_y_huecos.svg                                 202.4 KB
+  04_figuras/F02_saturacion_Ts_Tv.pdf                                                 2177.7 KB
+  04_figuras/F02_saturacion_Ts_Tv.png                                                 1149.3 KB
+  04_figuras/F02_saturacion_Ts_Tv.svg                                                28639.5 KB
+  04_figuras/F02b_saturacion_Ts_Tv_suavizada.pdf                                        57.4 KB
+  04_figuras/F02b_saturacion_Ts_Tv_suavizada.png                                       817.1 KB
+  04_figuras/F02b_saturacion_Ts_Tv_suavizada.svg                                       177.4 KB
+  04_figuras/F03_presencia_ausencia_terminales.pdf                                      58.0 KB
+  04_figuras/F03_presencia_ausencia_terminales.png                                    7210.3 KB
+  04_figuras/F03_presencia_ausencia_terminales.svg                                     774.9 KB
+  04_figuras/F04_muestreo_por_genero.pdf                                                14.4 KB
+  04_figuras/F04_muestreo_por_genero.png                                                65.2 KB
+  04_figuras/F04_muestreo_por_genero.svg                                                 9.8 KB
+  04_figuras/F05_solapamiento_tipo_upset.pdf                                            15.2 KB
+  04_figuras/F05_solapamiento_tipo_upset.png                                           111.2 KB
+  04_figuras/F05_solapamiento_tipo_upset.svg                                            24.1 KB
+  04_figuras/F06_congruencia_nRF_cuartetos.pdf                                          16.6 KB
+  04_figuras/F06_congruencia_nRF_cuartetos.png                                         258.8 KB
+  04_figuras/F06_congruencia_nRF_cuartetos.svg                                          28.4 KB
+  04_figuras/F07_monofilia_generos.pdf                                                  11.5 KB
+  04_figuras/F07_monofilia_generos.png                                                  62.3 KB
+  04_figuras/F07_monofilia_generos.svg                                                   9.5 KB
+  04_figuras/F08_hipotesis_integradora_trazabilidad.pdf                                 17.6 KB
+  04_figuras/F08_hipotesis_integradora_trazabilidad.png                                420.0 KB
+  04_figuras/F08_hipotesis_integradora_trazabilidad.svg                                 34.5 KB
+  04_figuras/F09_tanglegrama_16S_vs_COI.pdf                                             17.3 KB
+  04_figuras/F09_tanglegrama_16S_vs_COI.png                                            643.8 KB
+  04_figuras/F09_tanglegrama_16S_vs_COI.svg                                             45.1 KB
+  04_figuras/F09_tanglegrama_28Sa_vs_28Sb.pdf                                           13.3 KB
+  04_figuras/F09_tanglegrama_28Sa_vs_28Sb.png                                          148.1 KB
+  04_figuras/F09_tanglegrama_28Sa_vs_28Sb.svg                                           16.8 KB
+  04_figuras/F10_taxones_inestables.pdf                                                 16.6 KB
+  04_figuras/F10_taxones_inestables.png                                                370.2 KB
+  04_figuras/F10_taxones_inestables.svg                                                 24.9 KB
+==============================================================================

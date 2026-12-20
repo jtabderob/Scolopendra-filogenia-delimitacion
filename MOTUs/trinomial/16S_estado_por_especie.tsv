@@ -1,0 +1,32 @@
+metodo	especie_nominal	n_secuencias	n_MOTUs	estado
+bPTP	S. afer	1	1	Congruente
+bPTP	S. alcyona	1	1	Congruente
+bPTP	S. alternans	2	2	Splitting
+bPTP	S. angulata	1	1	Congruente
+bPTP	S. calcarata	8	6	Lumping_y_Splitting
+bPTP	S. canidens	3	3	Splitting
+bPTP	S. cataracta	23	6	Lumping_y_Splitting
+bPTP	S. cf_amazonica	2	2	Splitting
+bPTP	S. cf_morsitans	5	4	Splitting
+bPTP	S. cingulata	61	1	Congruente
+bPTP	S. cretica	2	1	Congruente
+bPTP	S. dawydoffi	10	3	Lumping_y_Splitting
+bPTP	S. dehaani	43	9	Lumping_y_Splitting
+bPTP	S. gigantea	1	1	Congruente
+bPTP	S. gracillima sternostriata	5	5	Splitting
+bPTP	S. hainanum	4	1	Lumping
+bPTP	S. hardwickei	3	1	Congruente
+bPTP	S. heros	1	1	Congruente
+bPTP	S. japonica	48	14	Lumping_y_Splitting
+bPTP	S. laeta	1	1	Congruente
+bPTP	S. leki	1	1	Congruente
+bPTP	S. lufengia	5	4	Splitting
+bPTP	S. mazbii	2	2	Splitting
+bPTP	S. morsitans	20	5	Lumping_y_Splitting
+bPTP	S. multidens	9	1	Lumping
+bPTP	S. mutilans	18	3	Lumping_y_Splitting
+bPTP	S. oraniensis	2	2	Splitting
+bPTP	S. pinguis	13	13	Splitting
+bPTP	S. polymorpha	1	1	Congruente
+bPTP	S. subspinipes	20	11	Lumping_y_Splitting
+bPTP	S. viridis	1	1	Congruente
