@@ -20,6 +20,6 @@ b.set_yticks(list(y)); b.set_yticklabels([]); b.set_xscale("log"); b.set_xlabel(
 b.set_title("MOTUs vs nominal species", fontsize=11, loc="left"); b.legend(frameon=False, fontsize=8)
 b.spines[["top", "right"]].set_visible(False)
 fig.text(0.01, 0.01, "Binomial level, ingroup only. * = degenerate method for that marker (MOTUs < 0.5 x nominal species), not used in the catalogue. "
-         "ASAP not reported for 16S (241 groups / 317 sequences).\nCOI bPTP from the 500,000-generation run (ESS 141; a 2,000,000-generation run is in progress).", fontsize=7.5)
+         "ASAP not reported for 16S\n(241 groups / 317 sequences). bPTP: 500,000 generations (COI: 2,000,000; ESS 434).", fontsize=7.5)
 fig.tight_layout(rect=(0, 0.09, 1, 1))
 for e in ("pdf", "png"): fig.savefig(f"{out}/esquema_resumen_metodos.{e}", dpi=200)

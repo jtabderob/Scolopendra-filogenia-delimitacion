@@ -1,10 +1,10 @@
-marker,method,used_in_catalogue,ingroup_sequences,MOTUs,nominal_species,MOTUs_per_species,congruent,splitting,lumping,lumping_and_splitting,Rand_index_vs,alignment_seqs_x_sites,ML_model_BIC,bPTP_ESS,bPTP_Geweke_z,bPTP_convergence
-16S,bPTP,yes,317,97,30,3.23,12,8,2,8,NA,318 x 410,GTR+F+R5,246.6,-0.563,converged
-16S,ASAP,no (over-split),317,241,30,8.03,,,,,NA,318 x 410,GTR+F+R5,,,
-28Sa,bPTP,no (degenerate),90,4,14,0.29,2,0,11,1,ASAP 0.781,90 x 634,GTR+F+R2,3750.2,0.67,converged
-28Sa,ASAP,no (degenerate),90,2,14,0.14,1,0,13,0,bPTP 0.781,90 x 634,GTR+F+R2,,,
-28Sb,bPTP,yes,69,23,14,1.64,3,2,7,2,"ASAP 0.231, GMYC 0.961",70 x 301,TIM3+F+G4,1485.7,-0.687,converged
-28Sb,ASAP,no (degenerate),69,2,14,0.14,0,0,13,1,"bPTP 0.231, GMYC 0.251",70 x 301,TIM3+F+G4,,,
-28Sb,GMYC,yes,69,12,14,0.86,2,1,9,2,"bPTP 0.961, ASAP 0.251",70 x 301,TIM3+F+G4,,,
-COI,bPTP,yes,539,160,36,4.44,14,16,1,5,ASAP 0.988,546 x 617,TIM2+F+R8,141.1,-1.492,check (ESS<200)
-COI,ASAP,yes,539,166,36,4.61,15,15,1,5,bPTP 0.988,546 x 617,TIM2+F+R8,,,
+marker,method,used_in_catalogue,ingroup_sequences,MOTUs,nominal_species,MOTUs_per_species,congruent,splitting,lumping,lumping_and_splitting,Rand_index_vs,alignment_seqs_x_sites,ML_model_BIC,bPTP_generations,bPTP_ESS,bPTP_Geweke_z,bPTP_convergence
+16S,bPTP,yes,317,97,30,3.23,12,8,2,8,NA,318 x 410,GTR+F+R5,"500,000",246.6,-0.563,converged
+16S,ASAP,no (over-split),317,241,30,8.03,,,,,NA,318 x 410,GTR+F+R5,,,,
+28Sa,bPTP,no (degenerate),90,4,14,0.29,2,0,11,1,ASAP 0.781,90 x 634,GTR+F+R2,"500,000",3750.2,0.67,converged
+28Sa,ASAP,no (degenerate),90,2,14,0.14,1,0,13,0,bPTP 0.781,90 x 634,GTR+F+R2,,,,
+28Sb,bPTP,yes,69,23,14,1.64,3,2,7,2,"ASAP 0.231, GMYC 0.961",70 x 301,TIM3+F+G4,"500,000",1485.7,-0.687,converged
+28Sb,ASAP,no (degenerate),69,2,14,0.14,0,0,13,1,"bPTP 0.231, GMYC 0.251",70 x 301,TIM3+F+G4,,,,
+28Sb,GMYC,yes,69,12,14,0.86,2,1,9,2,"bPTP 0.961, ASAP 0.251",70 x 301,TIM3+F+G4,,,,
+COI,bPTP,yes,539,160,36,4.44,14,16,1,5,ASAP 0.988,546 x 617,TIM2+F+R8,"2,000,000",434.0,1.012,converged
+COI,ASAP,yes,539,166,36,4.61,15,15,1,5,bPTP 0.988,546 x 617,TIM2+F+R8,,,,

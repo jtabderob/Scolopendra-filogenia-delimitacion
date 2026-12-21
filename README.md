@@ -39,7 +39,7 @@ Six COI sequences identified as probable misidentifications by BLAST are kept in
 3. Alignment: MAFFT v7 `--auto`; trimming with trimAl: 16S `-gappyout`, 28S `-gt 0.8`, COI `-gt 0.6`.
 4. ML trees: IQ-TREE 2 (`-m MFP -B 1000 -alrt 1000`, rooted with the outgroup).
 5. Delimitation:
-   - bPTP: 500,000 MCMC generations, thinning 100, burn-in 0.1, seed 1234. Convergence checked with `Scripts/convergencia_bPTP.py` (ESS > 200, |Geweke z| < 2).
+   - bPTP: 500,000 MCMC generations (2,000,000 for COI), thinning 100, burn-in 0.1, seed 1234. Convergence checked with `Scripts/convergencia_bPTP.py` (ESS > 200, |Geweke z| < 2).
    - ASAP: K80 distances, partition with the best ASAP score.
    - GMYC: single threshold on ultrametric haplotype trees (`Scripts/hacer_ultrametrico.R`, `Scripts/GMYC_corregido.R`, R package `splits`).
 6. MOTU reconciliation (`Scripts/reconciliar_motus2.py`) at two taxonomic levels: binomial (subspecies merged into species) and trinomial. Name equivalences and re-identifications: `Scripts/equivalencias_nombres*.tsv`.
@@ -78,7 +78,7 @@ A method is used for the catalogue only when it gives at least half as many MOTU
 
 Gene-tree congruence (jackknife of markers, nRF): 16S 0.194, 28S-1 0.057, 28S-2 0.086, COI 0.150.
 
-**Pending.** bPTP of COI with 500,000 generations gave ESS 141 (below 200). A run with 2,000,000 generations is in progress; the COI bPTP files, the reconciliation and the downstream tables will be replaced when it finishes.
+bPTP converged for all markers (ESS 247–3750). For COI, the 500,000-generation run gave ESS 141, so it was repeated with 2,000,000 generations (ESS 434, Geweke z 1.01). Both runs give the same maximum-likelihood partition, which is the one used for the MOTUs, so the results did not change.
 
 ## Taxonomic decisions
 
@@ -96,4 +96,4 @@ MIT (see `LICENSE`). GenBank sequences keep their original terms.
 
 ## Citation
 
-Tabullo-de Robles J., Sánchez-Reyes A. (2026). Scolopendra-filogenia-delimitacion (v4.0). Zenodo. https://doi.org/10.5281/zenodo.25466241
+Tabullo-de Robles J., Sánchez-Reyes A. (2026). Scolopendra-filogenia-delimitacion, v4. GitHub: https://github.com/jtabderob/Scolopendra-filogenia-delimitacion

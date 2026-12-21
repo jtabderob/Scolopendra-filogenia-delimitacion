@@ -4,8 +4,8 @@ S, out = sys.argv[1], sys.argv[2]
 rec = f"{S}/reconciliacion_v4_binomial"
 inf = {"16S": ["bPTP"], "28Sa": [], "28Sb": ["bPTP", "GMYC"], "COI": ["bPTP", "ASAP"]}
 t = pd.read_csv(f"{rec}/resumen_MOTUs.tsv", sep="\t")
-conv = pd.read_csv(f"{S}/bptp/convergencia_bPTP/resumen_convergencia.tsv", sep="\t")
-conv["marcador"] = conv.corrida.str.replace("resultados_bPTP_", "")
+conv = pd.read_csv(sys.argv[3], sep="\t")
+conv["marcador"] = conv.corrida.str.replace("resultados_bPTP_", "").str.replace("_2M", "")
 mod, size = {}, {}
 for m in ["16S", "28Sa", "28Sb", "COI"]:
     txt = open(f"{S}/arboles/{m}_trim.fasta.iqtree").read()
@@ -28,7 +28,7 @@ for _, r in t.iterrows():
              alignment_seqs_x_sites=size[m], ML_model_BIC=mod[m])
     if x == "bPTP":
         c = conv[conv.marcador == m].iloc[0]
-        d.update(bPTP_ESS=round(c.ESS, 1), bPTP_Geweke_z=c.Geweke_z, bPTP_convergence="converged" if c.veredicto == "converge" else "check (ESS<200)")
+        d.update(bPTP_generations="2,000,000" if m=="COI" else "500,000", bPTP_ESS=round(c.ESS, 1), bPTP_Geweke_z=c.Geweke_z, bPTP_convergence="converged" if c.veredicto == "converge" else "check (ESS<200)")
     rows.append(d)
 rows.append(dict(marker="16S", method="ASAP", used_in_catalogue="no (over-split)", MOTUs=241, ingroup_sequences=317, nominal_species=30, MOTUs_per_species=round(241/30, 2),
                  Rand_index_vs="NA", alignment_seqs_x_sites=size["16S"], ML_model_BIC=mod["16S"]))
@@ -49,7 +49,7 @@ notes = pd.DataFrame({"note": [
  "used_in_catalogue: only methods whose MOTU count is at least half the number of nominal species are used for deliverable 1.2.",
  "16S: ASAP best partition gave 241 groups for 317 sequences (intraspecific 16S distances 8-19%); 16S lineages = bPTP only.",
  "28Sa: both methods lump most species (4 and 2 MOTUs for 14 species); not used for species limits.",
- "COI bPTP: 500,000-generation run, ESS 141 (below 200). A 2,000,000-generation run is in progress; values will be updated.",
+ "bPTP: 500,000 generations for 16S, 28Sa and 28Sb; 2,000,000 for COI (the 500,000 run gave ESS 141). Both COI runs give the same ML partition (162 groups incl. outgroup and excluded sequences), so the MOTUs are unchanged.",
  "Rand index: pairwise agreement between the partitions of two methods over the same sequences (1 = identical).",
  "States: Congruente = 1 MOTU = 1 species; Splitting = species split into several MOTUs; Lumping = MOTU shared with other species; both = Lumping y splitting.",
  "Re-identifications applied before delimitation: see scripts/equivalencias_nombres_binomial.tsv (e.g. JF700178-179 as S. mutilans following Han et al. 2018; S. cf. amazonica as S. morsitans)."]})

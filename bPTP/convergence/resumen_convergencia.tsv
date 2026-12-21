@@ -2,4 +2,4 @@ corrida	muestras	burnin	media_lnL	DE_lnL	ESS	Geweke_z	deriva_DE	veredicto
 resultados_bPTP_16S	4501	450	1359.765	5.995	246.601	-0.563	-0.038	converge
 resultados_bPTP_28Sa	4501	450	253.637	1.145	3750.243	0.67	0.021	converge
 resultados_bPTP_28Sb	4501	450	95.568	1.664	1485.722	-0.687	-0.052	converge
-resultados_bPTP_COI	4501	450	1919.998	5.784	141.105	-1.492	0.328	REVISAR
+resultados_bPTP_COI_2M	18001	1800	1919.91	5.7	434.0	1.012	-0.053	converge

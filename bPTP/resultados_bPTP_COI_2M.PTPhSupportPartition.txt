@@ -38,10 +38,10 @@ Species 12 (support = 1.000)
 Species 13 (support = 1.000)
      OR906044_Scolopendra_dawydoffi
 
-Species 14 (support = 0.874)
+Species 14 (support = 0.890)
      KY888686_Scolopendra_paradoxa,KY888684_Scolopendra_paradoxa,KY888685_Scolopendra_paradoxa,MH087425_Scolopendra_paradoxa
 
-Species 15 (support = 0.498)
+Species 15 (support = 0.502)
      OR413625_Scolopendra_mazbii,PP855999_Scolopendra_mazbii
 
 Species 16 (support = 1.000)
@@ -62,185 +62,185 @@ Species 20 (support = 1.000)
 Species 21 (support = 1.000)
      OR548114_Scolopendra_cingulata
 
-Species 22 (support = 0.847)
+Species 22 (support = 0.360)
+     OR548113_Scolopendra_morsitans,OR548112_Scolopendra_morsitans
+
+Species 23 (support = 0.832)
      PX245705_Scolopendra_subspinipes,AB614517_Scolopendra_dehaani
 
-Species 23 (support = 1.000)
+Species 24 (support = 1.000)
      OR906052_Scolopendra_dehaani
 
-Species 24 (support = 1.000)
+Species 25 (support = 1.000)
      PX245704_Scolopendra_subspinipes
 
-Species 25 (support = 1.000)
+Species 26 (support = 1.000)
      DQ201431_Scolopendra_viridis
 
-Species 26 (support = 1.000)
+Species 27 (support = 1.000)
      OR906035_Scolopendra_calcarata
 
-Species 27 (support = 1.000)
+Species 28 (support = 1.000)
      AB614399_Scolopendra_calcarata
 
-Species 28 (support = 1.000)
+Species 29 (support = 1.000)
      OR413630_Scolopendra_hainanum
 
-Species 29 (support = 1.000)
+Species 30 (support = 1.000)
      LC628871_Scolopendra_mutilans_F75SM
 
-Species 30 (support = 1.000)
+Species 31 (support = 1.000)
      KY888683_Scolopendra_subcrustalis
 
-Species 31 (support = 1.000)
+Species 32 (support = 1.000)
      KF676541_Scolopendra_laeta
 
-Species 32 (support = 1.000)
+Species 33 (support = 1.000)
      KF676524_Scolopendra_leki
 
-Species 33 (support = 0.493)
+Species 34 (support = 0.497)
      PX245708_Scolopendra_gracillima,PX245707_Scolopendra_gracillima
 
-Species 34 (support = 0.910)
+Species 35 (support = 0.903)
      PX245702_Scolopendra_pinguis,OR906072_Scolopendra_pinguis
 
-Species 35 (support = 1.000)
+Species 36 (support = 1.000)
      PP855997_Scolopendra_alcyona
 
-Species 36 (support = 1.000)
+Species 37 (support = 1.000)
      KR705649_Scolopendra_pinguis
 
-Species 37 (support = 1.000)
+Species 38 (support = 1.000)
      KR705646_Scolopendra_pinguis
 
-Species 38 (support = 1.000)
+Species 39 (support = 1.000)
      OR906074_Scolopendra_negrocapitis
 
-Species 39 (support = 1.000)
-     JN004010_Scolopendra_cf_morsitans_JJ-2011
-
-Species 40 (support = 1.000)
-     JN004007_Scolopendra_cf_morsitans_JJ-2011
+Species 40 (support = 0.495)
+     KR705675_Scolopendra_subspinipes_japonica,KR705674_Scolopendra_subspinipes_japonica
 
 Species 41 (support = 1.000)
-     JN004006_Scolopendra_cf_morsitans_JJ-2011
+     JN004010_Scolopendra_cf_morsitans_JJ-2011
 
-Species 42 (support = 0.531)
-     OR413626_Scolopendra_japonica,KX525641_Scolopendra_mojiangica_nomen_nudum,KX525636_Scolopendra_mojiangica_nomen_nudum,KX525638_Scolopendra_mojiangica_nomen_nudum,KX525639_Scolopendra_mojiangica_nomen_nudum,KX525640_Scolopendra_mojiangica_nomen_nudum,KX525637_Scolopendra_mojiangica_nomen_nudum,KX525643_Scolopendra_mojiangica_nomen_nudum,KX525642_Scolopendra_mojiangica_nomen_nudum
+Species 42 (support = 1.000)
+     JN004007_Scolopendra_cf_morsitans_JJ-2011
 
 Species 43 (support = 1.000)
-     MT178757_Scolopendra_japonica
+     JN004006_Scolopendra_cf_morsitans_JJ-2011
 
-Species 44 (support = 1.000)
-     JN004012_Scolopendra_cf_amazonica_JJ-2011
+Species 44 (support = 0.509)
+     OR413626_Scolopendra_japonica,KX525641_Scolopendra_mojiangica_nomen_nudum,KX525636_Scolopendra_mojiangica_nomen_nudum,KX525638_Scolopendra_mojiangica_nomen_nudum,KX525639_Scolopendra_mojiangica_nomen_nudum,KX525640_Scolopendra_mojiangica_nomen_nudum,KX525637_Scolopendra_mojiangica_nomen_nudum,KX525643_Scolopendra_mojiangica_nomen_nudum,KX525642_Scolopendra_mojiangica_nomen_nudum
 
 Species 45 (support = 1.000)
-     JN004011_Scolopendra_cf_amazonica_JJ-2011
+     MT178757_Scolopendra_japonica
 
 Species 46 (support = 1.000)
-     KR705647_Scolopendra_pinguis
+     JN004012_Scolopendra_cf_amazonica_JJ-2011
 
 Species 47 (support = 1.000)
-     KR705644_Scolopendra_pinguis
+     JN004011_Scolopendra_cf_amazonica_JJ-2011
 
 Species 48 (support = 1.000)
-     KU512631_Scolopendra_calcarata
+     KR705647_Scolopendra_pinguis
 
 Species 49 (support = 1.000)
-     KR705650_Scolopendra_pinguis
+     KR705644_Scolopendra_pinguis
 
 Species 50 (support = 1.000)
-     KU512630_Scolopendra_calcarata
+     KU512631_Scolopendra_calcarata
 
 Species 51 (support = 1.000)
-     KR705648_Scolopendra_pinguis
+     KR705650_Scolopendra_pinguis
 
 Species 52 (support = 1.000)
-     KR705645_Scolopendra_pinguis
+     KU512630_Scolopendra_calcarata
 
 Species 53 (support = 1.000)
-     KF676528_Scolopendra_subspinipes_subspinipes
+     KR705648_Scolopendra_pinguis
 
 Species 54 (support = 1.000)
-     OR906058_Scolopendra_japonica
+     KR705645_Scolopendra_pinguis
 
 Species 55 (support = 1.000)
-     LC628851_Scolopendra_japonica_C775SJ
+     KF676528_Scolopendra_subspinipes_subspinipes
 
 Species 56 (support = 1.000)
-     MT178756_Scolopendra_japonica
+     OR906058_Scolopendra_japonica
 
 Species 57 (support = 1.000)
-     KX525644_Scolopendra_negrocapitis
+     LC628851_Scolopendra_japonica_C775SJ
 
 Species 58 (support = 1.000)
-     LC628844_Scolopendra_japonica_C646SJ
+     MT178756_Scolopendra_japonica
 
-Species 59 (support = 0.887)
-     PP856000_Scolopendra_cataracta,MT178763_Scolopendra_cataracta
+Species 59 (support = 1.000)
+     KX525644_Scolopendra_negrocapitis
 
 Species 60 (support = 1.000)
+     LC628844_Scolopendra_japonica_C646SJ
+
+Species 61 (support = 0.886)
+     PP856000_Scolopendra_cataracta,MT178763_Scolopendra_cataracta
+
+Species 62 (support = 1.000)
      OR906042_Scolopendra_calcarata
 
-Species 61 (support = 1.000)
+Species 63 (support = 1.000)
      HM453310_Scolopendra_cingulata_bio-material_DNA100804
 
-Species 62 (support = 0.981)
+Species 64 (support = 0.975)
      KJ812079_Scolopendra_cingulata,KJ812078_Scolopendra_cingulata,KJ812077_Scolopendra_cingulata
 
-Species 63 (support = 0.928)
+Species 65 (support = 0.930)
      JN688431_Scolopendra_cingulata,JN688411_Scolopendra_cingulata
 
-Species 64 (support = 1.000)
+Species 66 (support = 1.000)
      OR906043_Scolopendra_calcarata
 
-Species 65 (support = 0.880)
+Species 67 (support = 0.899)
      OR906041_Scolopendra_calcarata,OR906040_Scolopendra_calcarata,OR906039_Scolopendra_calcarata,OR906037_Scolopendra_calcarata
 
-Species 66 (support = 0.896)
+Species 68 (support = 0.901)
      OR413624_Scolopendra_morsitans,PP862297_Scolopendra_morsitans,AB614397_Scolopendra_morsitans,AB612896_Scolopendra_morsitans,AB614398_Scolopendra_morsitans,AB612897_Scolopendra_morsitans,MW810062_Scolopendra_morsitans,LC628877_Scolopendra_morsitans_S6SMO,AB672739_Scolopendra_morsitans,LC628870_Scolopendra_morsitans_F72SMO,LC628869_Scolopendra_morsitans_F71SMO
 
-Species 67 (support = 0.827)
+Species 69 (support = 0.826)
      KR705665_Scolopendra_morsitans,KP292817_Scolopendra_morsitans
 
-Species 68 (support = 1.000)
+Species 70 (support = 1.000)
      LC628876_Scolopendra_morsitans_S4SMO
 
-Species 69 (support = 1.000)
+Species 71 (support = 1.000)
      KR705661_Scolopendra_morsitans
 
-Species 70 (support = 0.948)
+Species 72 (support = 0.950)
      PX245699_Scolopendra_japonica,PX245698_Scolopendra_japonica
 
-Species 71 (support = 1.000)
+Species 73 (support = 1.000)
      MT178753_Scolopendra_multidens
 
-Species 72 (support = 0.675)
+Species 74 (support = 0.677)
      PX245706_Scolopendra_multidens,OR906064_Scolopendra_multidens,OR906069_Scolopendra_multidens,OR906060_Scolopendra_multidens,OR906038_Scolopendra_calcarata,OR906068_Scolopendra_multidens,OR906066_Scolopendra_multidens,OR906067_Scolopendra_multidens,OR906046_Scolopendra_dawydoffi,OR906065_Scolopendra_multidens,OR906061_Scolopendra_multidens,OR906062_Scolopendra_multidens,OR906063_Scolopendra_multidens,OR906045_Scolopendra_dawydoffi,AB672738_Scolopendra_multidens,PX245697_Scolopendra_japonica,PP855996_Scolopendra_multidens,PX245696_Scolopendra_japonica,PX245695_Scolopendra_cataracta,KX525624_Scolopendra_multidens,KX525623_Scolopendra_multidens,MT178754_Scolopendra_multidens,MT178752_Scolopendra_multidens,MW450966_Scolopendra_multidens,AB614516_Scolopendra_multidens,AB614515_Scolopendra_multidens,AB614404_Scolopendra_multidens,AB614402_Scolopendra_multidens,AB614401_Scolopendra_multidens,AB614403_Scolopendra_multidens,KX525622_Scolopendra_multidens,KX525620_Scolopendra_multidens,KX525619_Scolopendra_multidens,KX525621_Scolopendra_multidens,AB614405_Scolopendra_multidens
 
-Species 73 (support = 1.000)
+Species 75 (support = 1.000)
      KF676540_Scolopendra_multidens
 
-Species 74 (support = 0.636)
+Species 76 (support = 0.651)
      PX245710_Scolopendra_dawydoffi,OR906055_Scolopendra_japonica
 
-Species 75 (support = 0.671)
+Species 77 (support = 0.684)
      PV065854_Scolopendra_cingulata,PV065853_Scolopendra_cingulata,PV065852_Scolopendra_cingulata,PV065851_Scolopendra_cingulata,PV065847_Scolopendra_cingulata,PV065845_Scolopendra_cingulata,PV065849_Scolopendra_cingulata,PV065850_Scolopendra_cingulata,PV065846_Scolopendra_cingulata,PV065832_Scolopendra_cingulata,PV065848_Scolopendra_cingulata,PV065844_Scolopendra_cingulata,PV065836_Scolopendra_cingulata,PV065835_Scolopendra_cingulata,PV065778_Scolopendra_cingulata,PV065834_Scolopendra_cingulata,PV065826_Scolopendra_cingulata,PV065779_Scolopendra_cingulata,PV065823_Scolopendra_cingulata,PV065830_Scolopendra_cingulata,PV065833_Scolopendra_cingulata,PV065777_Scolopendra_cingulata,PV065831_Scolopendra_cingulata,PV065827_Scolopendra_cingulata,PV065825_Scolopendra_cingulata,PV065821_Scolopendra_cingulata,PV065824_Scolopendra_cingulata,PV065822_Scolopendra_cingulata,PV065829_Scolopendra_cingulata,PV065838_Scolopendra_cingulata,PV065837_Scolopendra_cingulata,PV065805_Scolopendra_cingulata,PV065820_Scolopendra_cingulata,PV065819_Scolopendra_cingulata,PV065814_Scolopendra_cingulata,PV065813_Scolopendra_cingulata,PV065800_Scolopendra_cingulata,PV065799_Scolopendra_cingulata,PV065808_Scolopendra_cingulata,PV065806_Scolopendra_cingulata,PV065828_Scolopendra_cingulata,PV065843_Scolopendra_cingulata,PV065842_Scolopendra_cingulata,PV065841_Scolopendra_cingulata,PV065839_Scolopendra_cingulata,PV065840_Scolopendra_cingulata,PV065775_Scolopendra_cingulata,PV065773_Scolopendra_cingulata,PV065774_Scolopendra_cingulata,PV065772_Scolopendra_cingulata,PV065795_Scolopendra_cingulata,PV065776_Scolopendra_cingulata,PV065788_Scolopendra_cingulata,PV065786_Scolopendra_cingulata,PV065783_Scolopendra_cingulata,PV065782_Scolopendra_cingulata,PV065818_Scolopendra_cingulata,PV065792_Scolopendra_cingulata,PV065791_Scolopendra_cingulata,PV065789_Scolopendra_cingulata,PV065780_Scolopendra_cingulata,PV065787_Scolopendra_cingulata,PV065781_Scolopendra_cingulata,PV065790_Scolopendra_cingulata,PV065784_Scolopendra_cingulata,PV065785_Scolopendra_cingulata
 
-Species 76 (support = 1.000)
+Species 78 (support = 1.000)
      KJ812087_Scolopendra_cingulata
 
-Species 77 (support = 0.818)
+Species 79 (support = 0.821)
      PV065771_Scolopendra_cingulata,PV065769_Scolopendra_cingulata,PV065770_Scolopendra_cingulata,PV065768_Scolopendra_cingulata,PV065764_Scolopendra_cingulata,PV065767_Scolopendra_cingulata,PV065765_Scolopendra_cingulata,PV065766_Scolopendra_cingulata,PV065763_Scolopendra_cingulata
 
-Species 78 (support = 1.000)
+Species 80 (support = 1.000)
      PP862295_Scolopendra_lufengia
 
-Species 79 (support = 1.000)
-     PP816935_Scolopendra_lufengia
-
-Species 80 (support = 1.000)
-     PX245693_Scolopendra_morsitans
-
 Species 81 (support = 1.000)
-     PX245692_Scolopendra_morsitans
+     PP816935_Scolopendra_lufengia
 
 Species 82 (support = 1.000)
      PP862290_Scolopendra_alternans
@@ -275,13 +275,13 @@ Species 91 (support = 1.000)
 Species 92 (support = 1.000)
      OR906073_Scolopendra_hainanum
 
-Species 93 (support = 0.858)
+Species 93 (support = 0.850)
      MZ569035_Scolopendra_hainanum,MT178760_Scolopendra_hainanum,MT178759_Scolopendra_hainanum,MT178758_Scolopendra_hainanum
 
 Species 94 (support = 1.000)
      AB675588_Scolopendra_subspinipes
 
-Species 95 (support = 0.605)
+Species 95 (support = 0.618)
      JN688437_Scolopendra_cingulata,JN688436_Scolopendra_cingulata,JN688418_Scolopendra_cingulata,JN688398_Scolopendra_cingulata,JN688396_Scolopendra_cingulata,JN688404_Scolopendra_cingulata,JN688403_Scolopendra_cingulata,JN688402_Scolopendra_cingulata
 
 Species 96 (support = 1.000)
@@ -299,13 +299,13 @@ Species 99 (support = 1.000)
 Species 100 (support = 1.000)
      MT178749_Scolopendra_subspinipes
 
-Species 101 (support = 0.950)
+Species 101 (support = 0.949)
      LC504089_Scolopendra_subspinipes_MST10,LC504088_Scolopendra_subspinipes_MST09
 
-Species 102 (support = 0.948)
+Species 102 (support = 0.946)
      OM365874_Scolopendra_subspinipes,KX054731_Scolopendra_subspinipes,HQ402554_Scolopendra_subspinipes_subspinipes,KX054729_Scolopendra_subspinipes,KX054730_Scolopendra_subspinipes,LC628857_Scolopendra_subspinipes_F48SS
 
-Species 103 (support = 0.588)
+Species 103 (support = 0.610)
      MF983674_Scolopendra_subspinipes,KR705640_Scolopendra_subspinipes_dehaani,KR705638_Scolopendra_subspinipes_dehaani,KR705639_Scolopendra_subspinipes_dehaani,KR705669_Scolopendra_subspinipes_dehaani,KR705668_Scolopendra_subspinipes_dehaani
 
 Species 104 (support = 1.000)
@@ -314,174 +314,174 @@ Species 104 (support = 1.000)
 Species 105 (support = 1.000)
      PX245701_Scolopendra_japonica
 
-Species 106 (support = 0.374)
+Species 106 (support = 0.401)
      OR906047_Scolopendra_dehaani,KR705655_Scolopendra_subspinipes_dehaani,MT178750_Scolopendra_dehaani,MT178751_Scolopendra_dehaani,KR705673_Scolopendra_subspinipes_dehaani,KR705676_Scolopendra_subspinipes_dehaani,KR705686_Scolopendra_subspinipes_dehaani,KR705683_Scolopendra_subspinipes_dehaani,KR705682_Scolopendra_subspinipes_dehaani,KX525629_Scolopendra_dehaani,KX525625_Scolopendra_dehaani,KX525628_Scolopendra_dehaani
 
-Species 107 (support = 0.954)
+Species 107 (support = 0.950)
      OR413628_Scolopendra_dehaani,OR906053_Scolopendra_dehaani,KX525627_Scolopendra_dehaani,KX525626_Scolopendra_dehaani,KX525630_Scolopendra_dehaani,OR906051_Scolopendra_dehaani,OR906050_Scolopendra_dehaani,OR906049_Scolopendra_dehaani,KY947341_Scolopendra_dehaani,OR906048_Scolopendra_dehaani
 
 Species 108 (support = 1.000)
-     AB612891_Scolopendra_subspinipes
-
-Species 109 (support = 1.000)
      MT178765_Scolopendra_lufengia
 
-Species 110 (support = 1.000)
+Species 109 (support = 1.000)
      MT178764_Scolopendra_lufengia
 
-Species 111 (support = 1.000)
-     PP862292_Scolopendra_cataracta
-
-Species 112 (support = 0.511)
-     MT178762_Scolopendra_cataracta,MT178761_Scolopendra_cataracta
-
-Species 113 (support = 0.999)
-     OR413627_Scolopendra_lufengia
-
-Species 114 (support = 0.999)
-     KX525647_Scolopendra_lufengia
-
-Species 115 (support = 1.000)
+Species 110 (support = 1.000)
      AB612266_Scolopendra_subspinipes
 
-Species 116 (support = 1.000)
+Species 111 (support = 1.000)
      AB612265_Scolopendra_subspinipes
 
-Species 117 (support = 0.998)
-     PX245709_Scolopendra_dawydoffi
-
-Species 118 (support = 0.998)
-     OR906054_Scolopendra_hainanum
-
-Species 119 (support = 1.000)
-     AB672737_Scolopendra_subspinipes
-
-Species 120 (support = 1.000)
+Species 112 (support = 1.000)
      LC628854_Scolopendra_japonica_C785SJ
 
-Species 121 (support = 1.000)
+Species 113 (support = 1.000)
      LC628853_Scolopendra_japonica_C784SJ
 
-Species 122 (support = 0.992)
+Species 114 (support = 1.000)
+     PP862292_Scolopendra_cataracta
+
+Species 115 (support = 0.999)
+     OR413627_Scolopendra_lufengia
+
+Species 116 (support = 0.999)
+     KX525647_Scolopendra_lufengia
+
+Species 117 (support = 1.000)
+     PX245693_Scolopendra_morsitans
+
+Species 118 (support = 1.000)
+     PX245692_Scolopendra_morsitans
+
+Species 119 (support = 1.000)
+     AB612891_Scolopendra_subspinipes
+
+Species 120 (support = 1.000)
+     AB672737_Scolopendra_subspinipes
+
+Species 121 (support = 0.994)
      OM363883_Scolopendra_polymorpha
 
-Species 123 (support = 0.992)
+Species 122 (support = 0.994)
      KF676525_Scolopendra_polymorpha
 
-Species 124 (support = 0.550)
-     KR705689_Scolopendra_subspinipes_dehaani,KR705658_Scolopendra_subspinipes_dehaani,KR705657_Scolopendra_subspinipes_dehaani,KR705656_Scolopendra_subspinipes_dehaani,KR705630_Scolopendra_subspinipes_dehaani,KR705632_Scolopendra_subspinipes_dehaani
+Species 123 (support = 0.998)
+     PX245709_Scolopendra_dawydoffi
 
-Species 125 (support = 0.976)
-     KR705631_Scolopendra_subspinipes_dehaani
+Species 124 (support = 0.998)
+     OR906054_Scolopendra_hainanum
 
-Species 126 (support = 0.926)
-     KX525646_Scolopendra_negrocapitis
-
-Species 127 (support = 0.926)
-     KX525645_Scolopendra_negrocapitis
-
-Species 128 (support = 0.965)
-     LC628846_Scolopendra_japonica_C654SJ
-
-Species 129 (support = 0.765)
-     LC628839_Scolopendra_japonica_C620SJ,LC628838_Scolopendra_japonica_C618SJ
-
-Species 130 (support = 0.906)
-     PV065817_Scolopendra_cingulata,PV065816_Scolopendra_cingulata,PV065815_Scolopendra_cingulata,PV065812_Scolopendra_cingulata,PV065798_Scolopendra_cingulata,PV065797_Scolopendra_cingulata,PV065796_Scolopendra_cingulata,PV065809_Scolopendra_cingulata,PV065807_Scolopendra_cingulata,PV065794_Scolopendra_cingulata,PV065793_Scolopendra_cingulata,PV065803_Scolopendra_cingulata,PV065802_Scolopendra_cingulata,PV065810_Scolopendra_cingulata,PV065801_Scolopendra_cingulata,PV065804_Scolopendra_cingulata,PV065811_Scolopendra_cingulata
-
-Species 131 (support = 0.886)
-     KJ812082_Scolopendra_cingulata,KJ812081_Scolopendra_cingulata,KJ812080_Scolopendra_cingulata,JN688399_Scolopendra_cingulata,JN688427_Scolopendra_cingulata,JN688420_Scolopendra_cingulata,JN688413_Scolopendra_cingulata,JN688401_Scolopendra_cingulata,JN688435_Scolopendra_cingulata
-
-Species 132 (support = 0.989)
+Species 125 (support = 0.993)
      JN688434_Scolopendra_cingulata
 
-Species 133 (support = 0.989)
+Species 126 (support = 0.993)
      JN688429_Scolopendra_cingulata
 
-Species 134 (support = 0.955)
+Species 127 (support = 0.902)
+     PV065817_Scolopendra_cingulata,PV065816_Scolopendra_cingulata,PV065815_Scolopendra_cingulata,PV065812_Scolopendra_cingulata,PV065798_Scolopendra_cingulata,PV065797_Scolopendra_cingulata,PV065796_Scolopendra_cingulata,PV065809_Scolopendra_cingulata,PV065807_Scolopendra_cingulata,PV065794_Scolopendra_cingulata,PV065793_Scolopendra_cingulata,PV065803_Scolopendra_cingulata,PV065802_Scolopendra_cingulata,PV065810_Scolopendra_cingulata,PV065801_Scolopendra_cingulata,PV065804_Scolopendra_cingulata,PV065811_Scolopendra_cingulata
+
+Species 128 (support = 0.880)
+     KJ812082_Scolopendra_cingulata,KJ812081_Scolopendra_cingulata,KJ812080_Scolopendra_cingulata,JN688399_Scolopendra_cingulata,JN688427_Scolopendra_cingulata,JN688420_Scolopendra_cingulata,JN688413_Scolopendra_cingulata,JN688401_Scolopendra_cingulata,JN688435_Scolopendra_cingulata
+
+Species 129 (support = 0.948)
      AB612890_Scolopendra_subspinipes
 
-Species 135 (support = 0.925)
+Species 130 (support = 0.921)
      AB612889_Scolopendra_subspinipes,AB612268_Scolopendra_subspinipes,AB612267_Scolopendra_subspinipes
 
-Species 136 (support = 0.791)
-     JN688440_Scolopendra_cretica
-
-Species 137 (support = 0.791)
-     JN688439_Scolopendra_cretica
-
-Species 138 (support = 0.876)
-     JN004009_Scolopendra_cf_morsitans_JJ-2011
-
-Species 139 (support = 0.876)
-     JN004008_Scolopendra_cf_morsitans_JJ-2011
-
-Species 140 (support = 0.596)
-     LC628875_Scolopendra_japonica_S3SJ,LC628873_Scolopendra_japonica_F496SJ,LC628855_Scolopendra_japonica_F61SJ,KR705679_Scolopendra_subspinipes_japonica,LC628872_Scolopendra_japonica_F286SJ,LC628833_Scolopendra_japonica_C533SJ,AB672741_Scolopendra_japonica,AB614400_Scolopendra_japonica,AB672740_Scolopendra_japonica,LC628847_Scolopendra_japonica_C659SJ,LC628840_Scolopendra_japonica_C629SJ,LC628823_Scolopendra_japonica_F15SJ,LC628824_Scolopendra_japonica_F16SJ,LC628825_Scolopendra_japonica_F22SJ,LC628837_Scolopendra_japonica_C609SJ,LC628842_Scolopendra_japonica_C633SJ,LC628831_Scolopendra_japonica_C530SJ,LC628856_Scolopendra_japonica_F96SJ,LC628830_Scolopendra_japonica_C528SJ,LC628829_Scolopendra_japonica_C526SJ,LC628852_Scolopendra_japonica_C769SJ,LC628836_Scolopendra_japonica_C602SJ,LC628841_Scolopendra_japonica_C632SJ,LC628845_Scolopendra_japonica_C651SJ,LC628850_Scolopendra_japonica_C698SJ,LC628848_Scolopendra_japonica_C696SJ,LC628822_Scolopendra_japonica_C523SJ,LC628843_Scolopendra_japonica_C642SJ,LC628826_Scolopendra_japonica_C515SJ,LC628827_Scolopendra_japonica_C516SJ,LC628849_Scolopendra_japonica_C697SJ,LC628834_Scolopendra_japonica_C586SJ,LC628828_Scolopendra_japonica_C522SJ
-
-Species 141 (support = 0.683)
-     LC628832_Scolopendra_japonica_C532SJ
-
-Species 142 (support = 0.943)
+Species 131 (support = 0.946)
      MK273231_Scolopendra_hardwickei
 
-Species 143 (support = 0.943)
+Species 132 (support = 0.946)
      KF676523_Scolopendra_hardwickei
 
-Species 144 (support = 0.521)
-     MN447233_Scolopendra_cingulata
+Species 133 (support = 0.926)
+     KX525646_Scolopendra_negrocapitis
 
-Species 145 (support = 0.505)
-     MN447232_Scolopendra_cingulata,KU497147_Scolopendra_cingulata,KJ812075_Scolopendra_cingulata,KJ812072_Scolopendra_cingulata,KJ812071_Scolopendra_cingulata,KJ812067_Scolopendra_cingulata,KJ812069_Scolopendra_cingulata,KJ812074_Scolopendra_cingulata,KJ812068_Scolopendra_cingulata,KJ812070_Scolopendra_cingulata,KJ812073_Scolopendra_cingulata
+Species 134 (support = 0.926)
+     KX525645_Scolopendra_negrocapitis
 
-Species 146 (support = 0.615)
+Species 135 (support = 0.875)
+     JN004009_Scolopendra_cf_morsitans_JJ-2011
+
+Species 136 (support = 0.875)
+     JN004008_Scolopendra_cf_morsitans_JJ-2011
+
+Species 137 (support = 0.786)
+     JN688440_Scolopendra_cretica
+
+Species 138 (support = 0.786)
+     JN688439_Scolopendra_cretica
+
+Species 139 (support = 0.619)
      LC628868_Scolopendra_mutilans_F69SM,LC628866_Scolopendra_mutilans_C801SM,LC628867_Scolopendra_mutilans_F68SM,LC628864_Scolopendra_mutilans_C772SM,KF676526_Scolopendra_mutilans,LC628865_Scolopendra_mutilans_C800SM
 
-Species 147 (support = 0.643)
-     OR548113_Scolopendra_morsitans
+Species 140 (support = 0.960)
+     LC628846_Scolopendra_japonica_C654SJ
 
-Species 148 (support = 0.643)
-     OR548112_Scolopendra_morsitans
+Species 141 (support = 0.757)
+     LC628839_Scolopendra_japonica_C620SJ,LC628838_Scolopendra_japonica_C618SJ
 
-Species 149 (support = 0.345)
+Species 142 (support = 0.559)
+     KR705689_Scolopendra_subspinipes_dehaani,KR705658_Scolopendra_subspinipes_dehaani,KR705657_Scolopendra_subspinipes_dehaani,KR705656_Scolopendra_subspinipes_dehaani,KR705630_Scolopendra_subspinipes_dehaani,KR705632_Scolopendra_subspinipes_dehaani
+
+Species 143 (support = 0.970)
+     KR705631_Scolopendra_subspinipes_dehaani
+
+Species 144 (support = 0.340)
      OR860338_Scolopendra_mutilans,OM791811_Scolopendra_mutilans,MG991723_Scolopendra_subspinipes,LC628874_Scolopendra_mutilans_S1SM,MG991732_Scolopendra_subspinipes,KX525600_Scolopendra_subspinipes,MT093845_Scolopendra_mutilans,MT175377_Scolopendra_mutilans,KX525607_Scolopendra_subspinipes,MG991719_Scolopendra_subspinipes,KX525601_Scolopendra_subspinipes,KX525609_Scolopendra_subspinipes,KX525590_Scolopendra_subspinipes,MN317390_Scolopendra_mutilans,KX525599_Scolopendra_subspinipes,KX525598_Scolopendra_subspinipes,KX525611_Scolopendra_subspinipes,JF700178_Scolopendra_subspinipes,JF700179_Scolopendra_subspinipes,MG991694_Scolopendra_subspinipes,KX525604_Scolopendra_subspinipes,KX525595_Scolopendra_subspinipes,KX525596_Scolopendra_subspinipes,KX525589_Scolopendra_subspinipes,KX525614_Scolopendra_subspinipes,KX525608_Scolopendra_subspinipes,KX525617_Scolopendra_subspinipes,KX525592_Scolopendra_subspinipes,KX525591_Scolopendra_subspinipes,KX525618_Scolopendra_subspinipes,KX525593_Scolopendra_subspinipes,KX525594_Scolopendra_subspinipes,MG991683_Scolopendra_subspinipes,MG991722_Scolopendra_subspinipes,KX525613_Scolopendra_subspinipes,KX525597_Scolopendra_subspinipes,KX525606_Scolopendra_subspinipes,KX525610_Scolopendra_subspinipes,KX525605_Scolopendra_subspinipes,KX525603_Scolopendra_subspinipes,KX525612_Scolopendra_subspinipes,MG991720_Scolopendra_subspinipes,KX525602_Scolopendra_subspinipes,MG991696_Scolopendra_subspinipes,LC628862_Scolopendra_mutilans_C684SM,MG991724_Scolopendra_subspinipes,LC628861_Scolopendra_mutilans_C615SM,LC628860_Scolopendra_mutilans_C608SM,MG991721_Scolopendra_subspinipes,MG991699_Scolopendra_subspinipes,MG991680_Scolopendra_subspinipes,MG991681_Scolopendra_subspinipes,MG991682_Scolopendra_subspinipes,MG991698_Scolopendra_subspinipes,MG991697_Scolopendra_subspinipes,MG991691_Scolopendra_subspinipes,MG991742_Scolopendra_subspinipes,MG991706_Scolopendra_subspinipes,MG991695_Scolopendra_subspinipes,MG991689_Scolopendra_subspinipes,MG991686_Scolopendra_subspinipes,MG991708_Scolopendra_subspinipes,MG991705_Scolopendra_subspinipes,MG991726_Scolopendra_subspinipes,MG991702_Scolopendra_subspinipes,MG991704_Scolopendra_subspinipes,MG991711_Scolopendra_subspinipes,MG991707_Scolopendra_subspinipes,MG991740_Scolopendra_subspinipes,LC628859_Scolopendra_mutilans_C592SM,KT945240_Scolopendra_mutilans,MG991727_Scolopendra_subspinipes,MG991692_Scolopendra_subspinipes,MG991741_Scolopendra_subspinipes,MG991739_Scolopendra_subspinipes,MG991710_Scolopendra_subspinipes,MG991703_Scolopendra_subspinipes,MG991709_Scolopendra_subspinipes,MG991737_Scolopendra_subspinipes,MG991725_Scolopendra_subspinipes,MG991688_Scolopendra_subspinipes,MG991713_Scolopendra_subspinipes,MG991687_Scolopendra_subspinipes,MG991712_Scolopendra_subspinipes,MG991685_Scolopendra_subspinipes,MG991735_Scolopendra_subspinipes,MG991728_Scolopendra_subspinipes,MG991693_Scolopendra_subspinipes,MG991690_Scolopendra_subspinipes,MG991736_Scolopendra_subspinipes,MG991700_Scolopendra_subspinipes,MG991717_Scolopendra_subspinipes,MG991701_Scolopendra_subspinipes,MG991729_Scolopendra_subspinipes,MG991730_Scolopendra_subspinipes,MG991716_Scolopendra_subspinipes,MG991734_Scolopendra_subspinipes,MG991684_Scolopendra_subspinipes,OR413629_Scolopendra_mutilans,MG991731_Scolopendra_subspinipes,MG991738_Scolopendra_subspinipes,MG991733_Scolopendra_subspinipes,LC628863_Scolopendra_mutilans_C709SM,LC628858_Scolopendra_mutilans_C513SM,LC504087_Scolopendra_subspinipes_MST08,MT093846_Scolopendra_mutilans,MG991718_Scolopendra_subspinipes,MG991714_Scolopendra_subspinipes,MG991715_Scolopendra_subspinipes,KX525616_Scolopendra_subspinipes,KX525615_Scolopendra_subspinipes
 
-Species 150 (support = 0.444)
+Species 145 (support = 0.451)
      AB612895_Scolopendra_subspinipes
 
-Species 151 (support = 0.727)
-     KJ812085_Scolopendra_cingulata
+Species 146 (support = 0.515)
+     MN447233_Scolopendra_cingulata
 
-Species 152 (support = 0.224)
-     KJ812084_Scolopendra_cingulata,JN688417_Scolopendra_cingulata,JN688412_Scolopendra_cingulata
+Species 147 (support = 0.496)
+     MN447232_Scolopendra_cingulata,KU497147_Scolopendra_cingulata,KJ812075_Scolopendra_cingulata,KJ812072_Scolopendra_cingulata,KJ812071_Scolopendra_cingulata,KJ812067_Scolopendra_cingulata,KJ812069_Scolopendra_cingulata,KJ812074_Scolopendra_cingulata,KJ812068_Scolopendra_cingulata,KJ812070_Scolopendra_cingulata,KJ812073_Scolopendra_cingulata
 
-Species 153 (support = 0.653)
-     AB612892_Scolopendra_subspinipes
+Species 148 (support = 0.501)
+     MT178762_Scolopendra_cataracta
 
-Species 154 (support = 0.653)
-     KF676527_Scolopendra_mutilans
+Species 149 (support = 0.501)
+     MT178761_Scolopendra_cataracta
 
-Species 155 (support = 0.497)
-     OR906071_Scolopendra_pinguis
-
-Species 156 (support = 0.497)
-     OR906070_Scolopendra_pinguis
-
-Species 157 (support = 0.661)
+Species 150 (support = 0.651)
      KR705680_Scolopendra_dawydoffi
 
-Species 158 (support = 0.317)
+Species 151 (support = 0.328)
      KR705635_Scolopendra_dawydoffi,KR705634_Scolopendra_dawydoffi
 
-Species 159 (support = 0.511)
+Species 152 (support = 0.638)
+     AB612892_Scolopendra_subspinipes
+
+Species 153 (support = 0.638)
+     KF676527_Scolopendra_mutilans
+
+Species 154 (support = 0.727)
+     KJ812085_Scolopendra_cingulata
+
+Species 155 (support = 0.501)
+     OR906071_Scolopendra_pinguis
+
+Species 156 (support = 0.501)
+     OR906070_Scolopendra_pinguis
+
+Species 157 (support = 0.499)
+     KJ812084_Scolopendra_cingulata
+
+Species 158 (support = 0.395)
+     JN688417_Scolopendra_cingulata,JN688412_Scolopendra_cingulata
+
+Species 159 (support = 0.512)
      PX245691_Scolopendra_morsitans,PX245689_Scolopendra_morsitans,PX245690_Scolopendra_morsitans,ON923747_Scolopendra_morsitans,KR705663_Scolopendra_morsitans,KR705664_Scolopendra_morsitans,KR705666_Scolopendra_morsitans,KR705662_Scolopendra_morsitans,KR705660_Scolopendra_morsitans
 
-Species 160 (support = 0.566)
+Species 160 (support = 0.576)
      OR906059_Scolopendra_morsitans
 
-Species 161 (support = 0.499)
-     KR705675_Scolopendra_subspinipes_japonica
+Species 161 (support = 0.591)
+     LC628875_Scolopendra_japonica_S3SJ,LC628873_Scolopendra_japonica_F496SJ,LC628855_Scolopendra_japonica_F61SJ,KR705679_Scolopendra_subspinipes_japonica,LC628872_Scolopendra_japonica_F286SJ,LC628833_Scolopendra_japonica_C533SJ,AB672741_Scolopendra_japonica,AB614400_Scolopendra_japonica,AB672740_Scolopendra_japonica,LC628847_Scolopendra_japonica_C659SJ,LC628840_Scolopendra_japonica_C629SJ,LC628823_Scolopendra_japonica_F15SJ,LC628824_Scolopendra_japonica_F16SJ,LC628825_Scolopendra_japonica_F22SJ,LC628837_Scolopendra_japonica_C609SJ,LC628842_Scolopendra_japonica_C633SJ,LC628831_Scolopendra_japonica_C530SJ,LC628856_Scolopendra_japonica_F96SJ,LC628830_Scolopendra_japonica_C528SJ,LC628829_Scolopendra_japonica_C526SJ,LC628852_Scolopendra_japonica_C769SJ,LC628836_Scolopendra_japonica_C602SJ,LC628841_Scolopendra_japonica_C632SJ,LC628845_Scolopendra_japonica_C651SJ,LC628850_Scolopendra_japonica_C698SJ,LC628848_Scolopendra_japonica_C696SJ,LC628822_Scolopendra_japonica_C523SJ,LC628843_Scolopendra_japonica_C642SJ,LC628826_Scolopendra_japonica_C515SJ,LC628827_Scolopendra_japonica_C516SJ,LC628849_Scolopendra_japonica_C697SJ,LC628834_Scolopendra_japonica_C586SJ,LC628828_Scolopendra_japonica_C522SJ
 
-Species 162 (support = 0.499)
-     KR705674_Scolopendra_subspinipes_japonica
+Species 162 (support = 0.682)
+     LC628832_Scolopendra_japonica_C532SJ
 

@@ -39,8 +39,10 @@ if corre 2; then
   cd bptp
   [ -f COI_clean.treefile ] || sed -E 's/\)[0-9.]+\/[0-9.]+:/):/g' ../arboles/COI_trim.fasta.treefile > COI_clean.treefile
   [ -f resultados_bPTP_16S.PTPMLPartition.txt ] || bptp -t 16S_clean.treefile -o resultados_bPTP_16S -s 1234 -r -g Outgroup_Rhysida -i 500000 -b 0.1
-  [ -f resultados_bPTP_COI.PTPMLPartition.txt ] || bptp -t COI_clean.treefile -o resultados_bPTP_COI -s 1234 -r -g Outgroup_Rhysida -i 500000 -b 0.1
-  "$PTP_PY" -W ignore "$S/convergencia_bPTP.py" resultados_bPTP_16S resultados_bPTP_28Sa resultados_bPTP_28Sb resultados_bPTP_COI
+  # COI: 2,000,000 generations (500,000 gave ESS 141); same ML partition, copied under the name used by the reconciliation
+  [ -f resultados_bPTP_COI_2M.PTPMLPartition.txt ] || bptp -t COI_clean.treefile -o resultados_bPTP_COI_2M -s 1234 -r -g Outgroup_Rhysida -i 2000000 -b 0.1
+  cp -f resultados_bPTP_COI_2M.PTPMLPartition.txt resultados_bPTP_COI.PTPMLPartition.txt
+  "$PTP_PY" -W ignore "$S/convergencia_bPTP.py" resultados_bPTP_16S resultados_bPTP_28Sa resultados_bPTP_28Sb resultados_bPTP_COI_2M
   echo "Si algún marcador sale REVISAR (ESS < 200), repítalo con -i 2000000 y prefijo _2M, como se hizo con 28S-1 en v3."
   cd ..
 fi
