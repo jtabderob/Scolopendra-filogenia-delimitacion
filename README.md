@@ -96,5 +96,5 @@ MIT (see `LICENSE`). GenBank sequences keep their original terms.
 
 ## Citation
 
-Tabullo-de Robles J., Sánchez-Reyes A. (2026). Scolopendra-filogenia-delimitacion, v4. GitHub: https://github.com/jtabderob/Scolopendra-filogenia-delimitacion
 Tabullo-de Robles J., Sánchez-Reyes A. (2026). Scolopendra-filogenia-delimitacion (v4). Zenodo. https://doi.org/10.5281/zenodo.25466241
+
